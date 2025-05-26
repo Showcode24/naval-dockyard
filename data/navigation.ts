@@ -190,24 +190,24 @@ export const navData = [
     title: "Procurement",
     href: "/procurement",
     subItems: [
-      {
-        key: "procurement-vendor",
-        title: "Vendor Registration",
-        href: "/procurement/vendor-registration",
-        description: "Register as a supplier or contractor",
-      },
+      // {
+      //   key: "procurement-vendor",
+      //   title: "Vendor Registration",
+      //   href: "/procurement/vendor-registration",
+      //   description: "Register as a supplier or contractor",
+      // },
       {
         key: "procurement-tenders",
         title: "Current Tenders",
         href: "/procurement/tenders",
         description: "View and bid on current procurement opportunities",
       },
-      {
-        key: "procurement-portal",
-        title: "Vendor Portal",
-        href: "/procurement/portal",
-        description: "Access the secure vendor management portal",
-      },
+      // {
+      //   key: "procurement-portal",
+      //   title: "Vendor Portal",
+      //   href: "/procurement/portal",
+      //   description: "Access the secure vendor management portal",
+      // },
     ],
   },
   {
