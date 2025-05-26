@@ -1,4 +1,4 @@
-// Navigation data for the Header
+// Navigation Data for the Header
 export const navData = [
   {
     key: "about",
