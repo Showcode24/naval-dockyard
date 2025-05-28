@@ -1,3 +1,4 @@
+//data structure for the News Page
 type Article = {
   title: string;
   slug: string;
@@ -419,6 +420,26 @@ export const newsData = {
       "author": "Info",
       "category": "Community Relations",
     },
+    {
+      "title": "Relaunch of BNS Couffo at Naval Dockyard Limited",
+      "slug": "relaunch-bns-couffo-naval-dockyard",
+      "excerpt":
+        "The Republic of Benin Navy Ship (BNS) Couffo was successfully relaunched at Naval Dockyard Limited, marking a milestone in regional maritime collaboration.",
+      "content":
+        "On Tuesday, 27 May 2025, the Republic of Benin Navy Ship (BNS) Couffo was successfully relaunched at Naval Dockyard Limited (NDL) in a grand ceremony. The event was attended by representatives of the Chief of Naval Staff (CNS) of the Republic of Benin Navy and Nigeria’s CNS, Vice Admiral EI Ogalla (Admiralty Medal), alongside the Admiral Superintendent of NDL, Rear Admiral IE Shehu, Flag Officer Commanding (FOC) Western Naval Command, FOC Naval Doctrine Command (NAVDOC), General Officer Commanding (GOC) 81 Division, captains of industry, General Managers of NDL, top-ranking officers, and invited guests.\n\nThe ceremony marked the re-commissioning of BNS Couffo following an extensive overhaul and repair, restoring the vessel to a sea-worthy and service-ready state—demonstrating NDL’s technical expertise and dedication. In his remarks, the CNS expressed deep confidence in the Dockyard's team, stating, “The relaunch gives me an opportunity to once again reaffirm my confidence in the competence and commitment of the officers, ratings and civilian staffs at Naval Dockyard Limited.”\n\nThe Chief of Naval Staff of the Republic of Benin also praised NDL for its world-class service delivery, diligence, and professionalism, while reaffirming the commitment to a strengthened partnership with the Nigerian Navy and NDL. The ceremony underscored regional cooperation and represented another significant milestone for NDL in its role of advancing and safeguarding the maritime sector.",
+      "image": "/images/news/Cuoffo-1.JPG",
+      "additionalImages": [
+        "/images/news/Cuoffo-2.JPG",
+        "/images/news/Cuoffo-3.JPG",
+        "/images/news/Cuoffo-5.JPG",
+        "/images/news/Cuoffo-6.JPG",
+        "/images/news/Cuoffo-7.JPG",
+      ],
+      "date": "May 27, 2025",
+      "author": "Info",
+      "category": "Community Relations",
+    },
+
     {
       "title": "Successful Undocking of Jascon 3 at Naval Dockyard Limited",
       "slug": "jascon3-undocking-ndl",
