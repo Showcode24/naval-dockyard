@@ -13,7 +13,7 @@ export const leadershipData = {
       position: "General Manager Plans",
       bio:
         "As General Manager Plans, they oversee all planning and strategic aspects of our facilities. With extensive experience in maritime planning and operations, they ensure maximum efficiency while maintaining our high quality standards.",
-      image: "/images/executives/gm-plans.png",
+      image: "/images/executives/",
     },
     {
       name: "Commodore A.O. Obisesan",

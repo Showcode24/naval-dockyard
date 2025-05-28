@@ -1,4 +1,4 @@
-//Data Structure for the News Page
+//data structure for the News Page
 type Article = {
   title: string;
   slug: string;
