@@ -180,7 +180,7 @@ export default function NewsContent() {
               <p className="mb-4">For media inquiries, please contact our communications department:</p>
               <ul className="space-y-2 mb-6">
                 <li>Email: info@navaldockyardltd.com</li>
-                <li>Phone: +1 (234) 567-8910</li>
+                <li>Phone: +234 913 9381 685</li>
               </ul>
               <Button variant="secondary" asChild>
                 <Link href="/contact">Contact Media Relations</Link>
