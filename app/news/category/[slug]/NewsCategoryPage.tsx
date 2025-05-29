@@ -139,7 +139,7 @@ export default function NewsCategoryPage({ params }: { params: { slug: string } 
                 <h3 className="text-xl font-bold mb-4">Media Contact</h3>
                 <p className="mb-4">For media inquiries, please contact our communications department:</p>
                 <ul className="space-y-2 mb-6">
-                  <li>Email: media@navaldockyard.com</li>
+                  <li>Email: info@navaldockyard.com</li>
                   <li>Phone: +234 913 9381 685</li>
                 </ul>
                 <Button variant="secondary" asChild>
