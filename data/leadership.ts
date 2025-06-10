@@ -1,4 +1,4 @@
-//Leadership List Data
+//Leadership Data
 export const leadershipData = {
   executives: [
     {
