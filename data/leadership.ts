@@ -13,14 +13,14 @@ export const leadershipData = {
       position: "General Manager Plans",
       bio:
         "As General Manager Plans, they oversee all planning and strategic aspects of our facilities. With extensive experience in maritime planning and operations, they ensure maximum efficiency while maintaining our high quality standards.",
-      image: "/images/executives/",
+      image: "/images/executives/gm-plans-02.png",
     },
     {
       name: "Commodore A.O. Obisesan",
       position: "General Manager Production",
       bio:
         "The General Manager Production brings years of leadership in maritime manufacturing and production. Their expertise in production strategy has been instrumental in our sustainable growth and operational excellence.",
-      image: "/images/executives/production-1.png",
+      image: "/images/executives/gm-production-02.png",
     },
     {
       name: "Captain A.F. Adewuyi",
@@ -34,14 +34,14 @@ export const leadershipData = {
       position: "General Manager Arsenal",
       bio:
         "The General Manager Arsenal oversees all aspects of naval weaponry and defense systems integration. Their extensive background in naval armaments ensures our vessels are equipped with state-of-the-art defense capabilities.",
-      image: "/images/executives/arsenal.png",
+      image: "/images/executives/gm-arsnal-02.png",
     },
     {
       name: "Captain M.W. Gana",
       position: "Ag.General Manager Yard Services",
       bio:
         "Leading our comprehensive yard services division, they ensure all dockyard facilities operate at peak efficiency. Their expertise in shipyard operations has been vital to our ability to service vessels of all classes.",
-      image: "/images/executives/yard_services_1.png",
+      image: "/images/executives/gm-yard-services-02.png",
     },
     {
       name: "Captain D. Shehu",
@@ -49,6 +49,21 @@ export const leadershipData = {
       bio:
         "As General Manager Finance, they provide strategic oversight of all financial operations and ensure fiscal discipline across departments. Their financial acumen and commitment to transparency support the dockyard’s long-term sustainability and growth.",
       image: "/images/executives/finance.png",
+    },
+    {
+      name: "Captain M.T. Abdullahi",
+      position: "General Manager Special Projects",
+      bio:
+        "As General Manager Special Projects, they oversee the execution of high-impact initiatives and specialized programs critical to the dockyard’s strategic development. Their leadership and project management skills drive innovation and ensure the successful delivery of complex naval undertakings.",
+      image: "/images/executives/gm-special-services-02.png",
+    },
+    {
+      name: "Captain C.O. Obute",
+      position:
+        "Deputy General Manager Production & Project Coordinator SDB IV & V",
+      bio:
+        "As Deputy General Manager Production & Project Coordinator SDB IV & V, they provide vital support in overseeing production operations and managing key strategic projects. Their technical expertise and leadership ensure timely execution and uphold our high standards of quality and efficiency.",
+      image: "/images/executives/obute.png",
     },
   ],
 };
