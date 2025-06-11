@@ -1,4 +1,4 @@
-import { Award, Anchor, Shield, Target } from "lucide-react"
+import { Anchor, Award, Shield, Target } from "lucide-react";
 
 export const historyData = {
   beginning:
@@ -30,13 +30,13 @@ export const historyData = {
       year: "1990",
       title: "Major Facility Upgrade",
       description:
-        "New facilities are partially commissioned to handle vessels of up to 10,000 tons, significantly improving in-country maintenance capacity.",
+        "Upgraded facilities were commissioned to handle vessels of up to 10,000 tons, significantly improving in-country maintenance capacity.",
     },
     {
       year: "1997",
-      title: "Commissioning of Twin Docks",
+      title: "Operational Integration of Twin Docks",
       description:
-        "Two additional docks are commissioned, each capable of handling up to 250-ton vessels, increasing operational efficiency.",
+        "Two docks designed for 250-ton vessels begin full-scale operations, significantly improving operational capabilities.",
     },
     {
       year: "2013",
@@ -46,9 +46,9 @@ export const historyData = {
     },
     {
       year: "Present",
-      title: "Expansion & Innovation",
+      title: "Development & Innovation",
       description:
-        "NDL has built naval vessels, tugboats, and barges for the Navy and private sector, and leads in metal fabrication for telecoms, oil & gas, and marine construction.",
+        "NDL has built naval vessels, tugboats, and barges for the Navy and private sector, and leads in metal fabrications for telecoms, oil & gas, and marine construction.",
     },
   ],
 
@@ -61,23 +61,27 @@ export const historyData = {
   achievements: [
     {
       title: "Naval Vessels",
-      description: "Successfully built and maintained naval vessels, tugboats, and barges for the Nigerian Navy.",
+      description:
+        "Successfully built and maintained naval vessels, tugboats, and barges for the Nigerian Navy.",
       icon: Shield,
     },
     {
       title: "Commercial Ships",
-      description: "Executed repair and refit services for a wide range of commercial and offshore support vessels.",
+      description:
+        "Executed repair and refit services for a wide range of commercial and offshore support vessels.",
       icon: Anchor,
     },
     {
       title: "Industry Recognition",
-      description: "Earned reputation as a key player in West Africa’s maritime industry with several industry accolades.",
+      description:
+        "Earned reputation as a key player in West Africa’s maritime industry with several industry accolades.",
       icon: Award,
     },
     {
       title: "Safety Record",
-      description: "Upheld an excellent safety record with rigorous standards in operational and workplace safety.",
+      description:
+        "Upheld an excellent safety record with rigorous standards in operational and workplace safety.",
       icon: Target,
     },
   ],
-}
+};
