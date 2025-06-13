@@ -27,7 +27,7 @@ export const leadershipData = {
       position: "General Manager Sea Trial",
       bio:
         "With specialized expertise in naval vessel testing and evaluation, the General Manager Sea Trial ensures all vessels meet rigorous performance standards before delivery. Their leadership has been crucial to maintaining our reputation for excellence.",
-      image: "/images/executives/seatrial-1.png",
+      image: "/images/executives/sea-trial.png",
     },
     {
       name: "Captain O. Teniola",
