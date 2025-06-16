@@ -48,7 +48,7 @@ export const leadershipData = {
       position: "General Manager Finance",
       bio:
         "As General Manager Finance, they provide strategic oversight of all financial operations and ensure fiscal discipline across departments. Their financial acumen and commitment to transparency support the dockyard’s long-term sustainability and growth.",
-      image: "/images/executives/finance.png",
+      image: "/images/executives/finance (2).png",
     },
     {
       name: "Captain M.T. Abdullahi",
