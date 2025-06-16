@@ -16,9 +16,9 @@ export const historyData = {
     },
     {
       year: "1969",
-      title: "Commissioning of NAVDOC",
+      title: "Commissioning of Nigerian Naval Dockyard",
       description:
-        "The facility is officially commissioned as the Nigerian Naval Dockyard (NAVDOC), providing ship repairs and limited shipbuilding services for the Nigerian Navy.",
+        "The facility is officially commissioned as the Nigerian Naval Dockyard, providing ship repairs and limited shipbuilding services for the Nigerian Navy.",
     },
     {
       year: "1973",
@@ -28,13 +28,13 @@ export const historyData = {
     },
     {
       year: "1990",
-      title: "Major Facility Upgrade",
+      title: "Commisioning of Major Facilities",
       description:
         "Upgraded facilities were commissioned to handle vessels of up to 10,000 tons, significantly improving in-country maintenance capacity.",
     },
     {
       year: "1997",
-      title: "Operational Integration of Twin Docks",
+      title: "Activation of Twin Docks",
       description:
         "Two docks designed for 250-ton vessels begin full-scale operations, significantly improving operational capabilities.",
     },
@@ -46,7 +46,7 @@ export const historyData = {
     },
     {
       year: "Present",
-      title: "Development & Innovation",
+      title: "Developments & Innovations",
       description:
         "NDL has built naval vessels, tugboats, and barges for the Navy and private sector, and leads in metal fabrications for telecoms, oil & gas, and marine construction.",
     },
