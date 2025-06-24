@@ -13,7 +13,8 @@ export const boatConstructionData = {
   services: [
     {
       title: "Custom Boat Construction",
-      description: "Design and construction of custom boats for commercial, military, and specialized applications.",
+      description:
+        "Design and construction of custom boats for commercial, military, and specialized applications.",
       image: "/images/barge/barge-08.webp",
       capabilities: [
         "Workboats and crew transfer vessels",
@@ -27,7 +28,12 @@ export const boatConstructionData = {
       description:
         "Fabrication of barges and floating platforms for cargo transport, work platforms, and specialized applications.",
       image: "/images/barge/barge-04.webp",
-      capabilities: ["Deck cargo barges", "Liquid cargo barges", "Accommodation barges", "Specialized work platforms"],
+      capabilities: [
+        "Deck cargo barges",
+        "Liquid cargo barges",
+        "Accommodation barges",
+        "Specialized work platforms",
+      ],
     },
     {
       title: "Vessel Outfitting",
@@ -50,15 +56,18 @@ export const boatConstructionData = {
     },
     {
       title: "Hull Construction",
-      description: "Precision fabrication of vessel hull using advanced welding and assembly techniques.",
+      description:
+        "Precision fabrication of vessel hull using advanced welding and assembly techniques.",
     },
     {
       title: "Systems Integration",
-      description: "Installation and integration of mechanical, electrical, and navigation systems.",
+      description:
+        "Installation and integration of mechanical, electrical, and navigation systems.",
     },
     {
       title: "Testing & Delivery",
-      description: "Comprehensive testing and sea trials to verify performance and compliance with all specifications.",
+      description:
+        "Comprehensive testing and sea trials to verify performance and compliance with all specifications.",
     },
   ],
   qualityAssurance: {
@@ -67,15 +76,18 @@ export const boatConstructionData = {
     standards: [
       {
         name: "Classification Society Standards",
-        description: "Construction to ABS, DNV-GL, Lloyd's Register, or other classification society standards.",
+        description:
+          "Construction to ABS, DNV-GL, Lloyd's Register, or other classification society standards.",
       },
       {
         name: "ISO 9001:2015",
-        description: "Certified quality management system for consistent manufacturing quality.",
+        description:
+          "Certified quality management system for consistent manufacturing quality.",
       },
       {
         name: "Regulatory Compliance",
-        description: "Adherence to USCG, MCA, or other relevant regulatory requirements.",
+        description:
+          "Adherence to USCG, MCA, or other relevant regulatory requirements.",
       },
       {
         name: "Welding Certification",
@@ -86,5 +98,5 @@ export const boatConstructionData = {
   qualityImage: "/images/barge/barge-01.webp",
   emergencyServices:
     "We offer expedited vessel repair and modification services for urgent operational needs. Our skilled team can provide rapid response to address critical issues and minimize downtime for your fleet.",
-  emergencyPhone: "+1-800-555-6789",
-}
+  emergencyPhone: "+234 913 9381 685",
+};

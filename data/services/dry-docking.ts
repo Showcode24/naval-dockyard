@@ -99,7 +99,12 @@ export const dryDockingData = {
       description:
         "Our largest dry dock facility, capable of accommodating vessels up to 300 meters in length, including naval destroyers, commercial tankers, and container ships.",
       image: "/images/dry-docking/dry-dock-09.webp",
-      specifications: ["Length: 300 meters", "Width: 45 meters", "Depth: 15 meters", "Lifting capacity: 40,000 tons"],
+      specifications: [
+        "Length: 300 meters",
+        "Width: 45 meters",
+        "Depth: 15 meters",
+        "Lifting capacity: 40,000 tons",
+      ],
       capabilities: [
         "Naval vessels up to destroyer class",
         "Commercial vessels up to Panamax size",
@@ -176,5 +181,5 @@ export const dryDockingData = {
   emergencyServices:
     "We understand that vessel emergencies require immediate attention. Our dry dock facilities can be made available for emergency situations with expedited scheduling and 24/7 operations to minimize vessel downtime and commercial impact.",
 
-  emergencyPhone: "+1 (234) 567-8999",
-}
+  emergencyPhone: "+234 913 9381 685",
+};

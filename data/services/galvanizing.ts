@@ -54,9 +54,11 @@ export const galvanizingData = {
   ],
 
   heroImage: "/images/electroplating/electroplating-03.webp",
-  overviewImage: "https://www.dormanlongeng.com/wp-content/uploads/2024/09/image00036-scaled.jpeg",
-  qualityImage: "https://www.dormanlongeng.com/wp-content/uploads/2024/09/image00034-scaled.jpeg",
-  
+  overviewImage:
+    "https://www.dormanlongeng.com/wp-content/uploads/2024/09/image00036-scaled.jpeg",
+  qualityImage:
+    "https://www.dormanlongeng.com/wp-content/uploads/2024/09/image00034-scaled.jpeg",
+
   process: [
     {
       title: "Surface Preparation",
@@ -86,11 +88,13 @@ export const galvanizingData = {
     standards: [
       {
         name: "ASTM A123/A123M",
-        description: "Standard specification for zinc coatings on iron and steel products.",
+        description:
+          "Standard specification for zinc coatings on iron and steel products.",
       },
       {
         name: "ISO 1461",
-        description: "International standard for hot-dip galvanized coatings on fabricated iron and steel articles.",
+        description:
+          "International standard for hot-dip galvanized coatings on fabricated iron and steel articles.",
       },
       {
         name: "BS EN ISO 14713",
@@ -99,12 +103,13 @@ export const galvanizingData = {
       },
       {
         name: "Quality Control Inspection",
-        description: "100% visual inspection plus statistical sampling for detailed coating analysis.",
+        description:
+          "100% visual inspection plus statistical sampling for detailed coating analysis.",
       },
     ],
   },
 
   emergencyServices:
     "We understand that project timelines can be critical. Our facility maintains capacity for expedited processing of urgent galvanizing requirements to minimize project delays.",
-  emergencyPhone: "+234-800-555-8901",
-}
+  emergencyPhone: "+234 913 9381 685",
+};

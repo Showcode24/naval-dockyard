@@ -91,7 +91,8 @@ export const electroplatingData = {
       },
       {
         name: "ISO 9001:2015",
-        description: "Our quality management system ensures consistent process control and documentation.",
+        description:
+          "Our quality management system ensures consistent process control and documentation.",
       },
       {
         name: "NADCAP Certification",
@@ -108,5 +109,5 @@ export const electroplatingData = {
 
   emergencyServices:
     "We understand that equipment downtime can be costly. Our expedited electroplating services are available for urgent projects, with dedicated capacity for emergency situations.",
-  emergencyPhone: "+234-800-555-7890",
-}
+  emergencyPhone: "+234 913 9381 685",
+};

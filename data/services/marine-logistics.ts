@@ -13,7 +13,8 @@ export const marineLogisticsData = {
       title: "Supply Chain Management",
       description:
         "Comprehensive maritime supply chain solutions ensuring timely delivery of parts, equipment, and consumables to vessels.",
-      image: "https://maritimafrica.com/en/wp-content/uploads/2022/12/HvueudKo.jpg",
+      image:
+        "https://maritimafrica.com/en/wp-content/uploads/2022/12/HvueudKo.jpg",
       capabilities: [
         "Inventory management systems",
         "Just-in-time delivery services",
@@ -37,7 +38,8 @@ export const marineLogisticsData = {
       title: "Crew Logistics",
       description:
         "End-to-end crew logistics services including transportation, accommodation, and documentation support.",
-      image: "https://upload.wikimedia.org/wikipedia/commons/3/38/Shipprovisioning.jpg",
+      image:
+        "https://upload.wikimedia.org/wikipedia/commons/3/38/Shipprovisioning.jpg",
       capabilities: [
         "Crew transportation services",
         "Accommodation arrangements",
@@ -49,19 +51,23 @@ export const marineLogisticsData = {
   process: [
     {
       title: "Requirements Assessment",
-      description: "Detailed analysis of your vessel's logistics requirements to develop a tailored support plan.",
+      description:
+        "Detailed analysis of your vessel's logistics requirements to develop a tailored support plan.",
     },
     {
       title: "Resource Allocation",
-      description: "Strategic allocation of resources, equipment, and personnel to meet your specific needs.",
+      description:
+        "Strategic allocation of resources, equipment, and personnel to meet your specific needs.",
     },
     {
       title: "Implementation",
-      description: "Seamless execution of logistics operations with real-time monitoring and adjustments.",
+      description:
+        "Seamless execution of logistics operations with real-time monitoring and adjustments.",
     },
     {
       title: "Continuous Improvement",
-      description: "Regular evaluation and optimization of logistics processes to enhance efficiency and reduce costs.",
+      description:
+        "Regular evaluation and optimization of logistics processes to enhance efficiency and reduce costs.",
     },
   ],
   qualityAssurance: {
@@ -70,23 +76,27 @@ export const marineLogisticsData = {
     standards: [
       {
         name: "ISO 9001:2015",
-        description: "Certified quality management system ensuring consistent service delivery.",
+        description:
+          "Certified quality management system ensuring consistent service delivery.",
       },
       {
         name: "ISO 28000:2007",
-        description: "Supply chain security management standards for maritime operations.",
+        description:
+          "Supply chain security management standards for maritime operations.",
       },
       {
         name: "ISPS Code Compliance",
-        description: "Full compliance with International Ship and Port Facility Security Code requirements.",
+        description:
+          "Full compliance with International Ship and Port Facility Security Code requirements.",
       },
       {
         name: "Environmental Management",
-        description: "Adherence to ISO 14001 standards for environmentally responsible operations.",
+        description:
+          "Adherence to ISO 14001 standards for environmentally responsible operations.",
       },
     ],
   },
   emergencyServices:
     "We offer 24/7 emergency logistics support for vessels in distress or requiring urgent assistance. Our rapid response team can mobilize resources quickly to address critical situations and minimize operational disruptions.",
-  emergencyPhone: "+1-800-555-1234",
-}
+  emergencyPhone: "+234 913 9381 685",
+};
