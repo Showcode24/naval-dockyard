@@ -82,7 +82,7 @@ export default function LeadershipPage() {
   return (
     <div onMouseMove={handleMouseMove}>
       <AnimatedHero
-        title="Leadership Team"
+        title="Membership Team"
         subtitle="Meet the experienced professionals guiding Naval Dockyard"
         backgroundImage="/contact-us.jpg"
       />
@@ -96,7 +96,7 @@ export default function LeadershipPage() {
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
           >
-            Our leadership team brings decades of experience in naval engineering, shipbuilding, and maritime
+            Our membership team brings decades of experience in naval engineering, shipbuilding, and maritime
             operations. With diverse backgrounds spanning military and commercial sectors, they guide our company with
             expertise and vision.
           </motion.p>
