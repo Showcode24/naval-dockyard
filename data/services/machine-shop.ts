@@ -12,7 +12,7 @@ export const machineShopData = {
     {
       title: "CNC Machining",
       description:
-        "Precision machining services using advanced CNC equipment for the production of complex components.",
+        "Precision Fabrication services using advanced CNC equipment for the production of complex components.",
       image:
         "https://www.metalockengineering.com/media/4h1d0m0j/cnc-mill-press-machining-2.jpg?mode=crop&width=800&height=600&format=webp&quality=75",
       capabilities: [

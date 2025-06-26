@@ -1,4 +1,12 @@
-import { Wrench, Droplets, Hammer, Ruler, Cog, Zap, Shield } from 'lucide-react'
+import {
+  Cog,
+  Droplets,
+  Hammer,
+  Ruler,
+  Shield,
+  Wrench,
+  Zap,
+} from "lucide-react";
 
 export const serviceData = {
   categories: [
@@ -86,7 +94,7 @@ export const serviceData = {
             "Manufacturing and installation of complex piping systems for all vessel applications, including fuel, water, and hydraulic systems.",
         },
         {
-          title: "Precision Machining",
+          title: "Precision Fabrication",
           description:
             "CNC machining services for high-precision components, ensuring exact specifications for critical parts.",
         },
@@ -212,4 +220,4 @@ export const serviceData = {
     //   ],
     // },
   ],
-}
+};

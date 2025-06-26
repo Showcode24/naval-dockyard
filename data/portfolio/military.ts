@@ -9,9 +9,9 @@ export const militaryProjectsData = {
   projects: [
     {
       id: "mil-001",
-      title: "Construction of NNS Oji – Indigenous Warship",
+      title: "Construction of NNS OJI– Indigenous Warship",
       description:
-        "Commissioned in 2021, NNS Oji (P-275) is a 43-meter Seaward Defence Boat built entirely by Nigerian Navy engineers at NDL. It features a 30mm remote-operated naval gun, three 12.7mm machine guns, and can be fitted with a 40mm grenade launcher.",
+        "Commissioned in 2021, NNS OJI(P-275) is a 43-meter Seaward Defence Boat built entirely by Nigerian Navy engineers at NDL. It features a 30mm remote-operated naval gun, three 12.7mm machine guns, and can be fitted with a 40mm grenade launcher.",
       image: "https://tribuneonlineng.com/wp-content/uploads/2023/05/av.jpg",
       category: "construction",
       tags: ["Indigenous Warship", "Seaward Defence Boat", "Naval Engineering"],
@@ -23,7 +23,7 @@ export const militaryProjectsData = {
       id: "mil-002",
       title: "Refurbishment of Benin Republic Navy Warships",
       description:
-        "NDL signed an agreement in 2024 to refurbish six naval vessels for the Benin Republic Navy to enhance maritime security in the Gulf of Guinea. The ships include BNS Pendjari, Oueme, Alibori, Zou, Matelot Brice Kpomasse, and Couffo.",
+        "NDL signed an agreement in 2024 to refurbish six naval vessels for the Benin Republic Navy to enhance maritime security in the Gulf of Guinea. The ships include BNS PENDJARI, Oueme, Alibori, Zou, Matelot Brice Kpomasse, and Couffo.",
       image: "/images/commercial/benin-navy-ship/benin-ship-20.JPG",
       category: "refurbishment",
       tags: ["Regional Cooperation", "Fleet Maintenance", "Maritime Security"],
@@ -33,9 +33,9 @@ export const militaryProjectsData = {
     },
     {
       id: "mil-003",
-      title: "Construction of NNS Karaduwa (P-102)",
+      title: "Construction of NNS KARADUWA (P-102)",
       description:
-        "Completed in 2016, NNS Karaduwa is a 38-meter SDB with enhanced speed and firepower. This second-generation vessel highlighted Nigeria's growing naval manufacturing capacity.",
+        "Completed in 2016, NNS KARADUWA is a 38-meter SDB with enhanced speed and firepower. This second-generation vessel highlighted Nigeria's growing naval manufacturing capacity.",
       image: "https://pbs.twimg.com/media/EXv2KaPWAAE01YP.jpg",
       category: "construction",
       tags: ["Naval Architecture", "Second-Gen SDB", "Defense"],
@@ -84,9 +84,9 @@ export const militaryProjectsData = {
     },
     {
       id: "mil-007",
-      title: "Construction of NNS Andoni – Nigeria's First Indigenous Warship",
+      title: "Construction of NNS ANDONI – Nigeria's First Indigenous Warship",
       description:
-        "NNS Andoni (P-100), launched in 2012, was the first warship designed and constructed locally at NDL. This pioneering 31-meter SDB laid the foundation for future indigenous shipbuilding efforts.",
+        "NNS ANDONI (P-100), launched in 2012, was the first warship designed and constructed locally at NDL. This pioneering 31-meter SDB laid the foundation for future indigenous shipbuilding efforts.",
       image:
         "https://beegeagle.wordpress.com/wp-content/uploads/2013/02/lagos-20120414-00187.jpg?w=300",
       category: "construction",
@@ -124,9 +124,9 @@ export const militaryProjectsData = {
   ],
 
   featuredCase: {
-    title: "Commissioning of NNS Oji – Third-Generation Indigenous Warship",
+    title: "Commissioning of NNS OJI– Third-Generation Indigenous Warship",
     description:
-      "The commissioning of NNS Oji marked a major milestone in Nigeria's maritime self-sufficiency. Built entirely by Naval Dockyard engineers, it boasts advanced firepower, navigation, and durability. The project exemplifies NDL's expertise and dedication to homegrown naval excellence.",
+      "The commissioning of NNS OJImarked a major milestone in Nigeria's maritime self-sufficiency. Built entirely by Naval Dockyard engineers, it boasts advanced firepower, navigation, and durability. The project exemplifies NDL's expertise and dedication to homegrown naval excellence.",
     image:
       "https://defence.gov.ng/wp-content/uploads/2021/12/Commissioning-of-Ships-5.jpeg",
     category: "Indigenous Warship Construction",
@@ -135,7 +135,7 @@ export const militaryProjectsData = {
       "Commissioned by President Muhammadu Buhari in December 2021",
       "Equipped with advanced weaponry including 30mm remote naval gun",
       "Demonstrates Nigeria's capacity for self-reliant defense",
-      "Third in the series after NNS Andoni and NNS Karaduwa",
+      "Third in the series after NNS ANDONI and NNS KARADUWA",
       "Elevated NDL's status as a regional naval hub",
     ],
   },

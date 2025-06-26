@@ -34,9 +34,9 @@ export const facilitiesData = {
       ],
       specs: [
         "Length: 180m",
-        "Width: 45m",
-        "Depth: 15m",
-        "Lifting Capacity: 40,000 tons",
+        "Width: 24m",
+        "Depth: 12m",
+        "Load Capacity: 10,000 tons",
       ],
     },
     {
@@ -55,7 +55,7 @@ export const facilitiesData = {
       ],
       specs: [
         "Workshop Area: 15,000 sq.m",
-        "Overhead Crane Capacity: 50 tons",
+        "Overhead Crane Capacity: 25 tons",
         "Maximum Plate Thickness: 100mm",
         "Welding Certifications: All major classifications",
       ],

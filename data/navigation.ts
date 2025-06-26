@@ -13,7 +13,7 @@ export const navData = [
       },
       {
         key: "about-leadership",
-        title: "Leadership Team",
+        title: "Management Team",
         href: "/about/leadership",
         description: "Meet our experienced management and engineering team",
       },
@@ -110,7 +110,7 @@ export const navData = [
         title: "Machine Shop & Foundry Services",
         href: "/services/machine-shop",
         description:
-          "Precision machining, foundry, and component manufacturing services",
+          "Precision Fabrication, foundry, and component manufacturing services",
       },
       {
         key: "services-electrical",

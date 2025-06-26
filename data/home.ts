@@ -104,7 +104,7 @@ export const serviceSummaryData: ServiceSummary[] = [
       "Custom metal fabrication",
       "Welding & structural engineering",
       "Pipe fitting and production",
-      "Precision machining",
+      "Precision Fabrication",
     ],
   },
   {

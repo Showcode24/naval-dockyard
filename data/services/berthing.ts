@@ -2,7 +2,8 @@ export const berthingData = {
   // Adding hero image from existing images
   heroImage: "/images/commercial/mv-stark/mc-stark-01.jpg",
   heroTitle: "Berthing & Jetty Services",
-  heroSubtitle: "Secure and efficient vessel mooring solutions for commercial and military vessels",
+  heroSubtitle:
+    "Secure and efficient vessel mooring solutions for commercial and military vessels",
 
   overview:
     "Our Berthing & Jetty Services provide comprehensive vessel mooring, docking, and support facilities for commercial and military vessels. With strategic waterfront locations and modern infrastructure, we offer secure berthing solutions with access to a full range of vessel support services.",
@@ -12,6 +13,7 @@ export const berthingData = {
     "Shore power and freshwater connections",
     "24/7 security and monitoring",
     "Integrated vessel support services",
+    "Minimum of 250m",
   ],
   // Adding overview image from existing images
   overviewImage: "/images/commercial/mv-stark/mc-stark-02.jpg",
@@ -19,7 +21,8 @@ export const berthingData = {
   services: [
     {
       title: "Vessel Berthing",
-      description: "Secure berthing facilities for commercial vessels, naval ships, and specialized watercraft.",
+      description:
+        "Secure berthing facilities for commercial vessels, naval ships, and specialized watercraft.",
       image: "/images/commercial/mv-stark/mc-stark-05.jpg",
       capabilities: [
         "Deep water berths for large vessels",
@@ -30,7 +33,8 @@ export const berthingData = {
     },
     {
       title: "Jetty Operations",
-      description: "Comprehensive jetty services including cargo handling, vessel servicing, and crew support.",
+      description:
+        "Comprehensive jetty services including cargo handling, vessel servicing, and crew support.",
       image: "/images/commercial/mv-stark/mc-stark-01.jpg",
       capabilities: [
         "Cargo loading and unloading",
@@ -55,19 +59,23 @@ export const berthingData = {
   process: [
     {
       title: "Berthing Request",
-      description: "Simple and efficient process for requesting berthing space and associated services.",
+      description:
+        "Simple and efficient process for requesting berthing space and associated services.",
     },
     {
       title: "Arrival Planning",
-      description: "Comprehensive planning for vessel arrival, including berth allocation and service coordination.",
+      description:
+        "Comprehensive planning for vessel arrival, including berth allocation and service coordination.",
     },
     {
       title: "Berthing Operations",
-      description: "Professional handling of mooring operations and connection to shore services.",
+      description:
+        "Professional handling of mooring operations and connection to shore services.",
     },
     {
       title: "Ongoing Support",
-      description: "Continuous support throughout the vessel's stay, with regular monitoring and service provision.",
+      description:
+        "Continuous support throughout the vessel's stay, with regular monitoring and service provision.",
     },
   ],
   qualityAssurance: {
@@ -76,19 +84,23 @@ export const berthingData = {
     standards: [
       {
         name: "ISPS Code Compliance",
-        description: "Full compliance with International Ship and Port Facility Security Code requirements.",
+        description:
+          "Full compliance with International Ship and Port Facility Security Code requirements.",
       },
       {
         name: "ISO 9001:2015",
-        description: "Certified quality management system for consistent service delivery.",
+        description:
+          "Certified quality management system for consistent service delivery.",
       },
       {
         name: "Environmental Management",
-        description: "Adherence to ISO 14001 standards for environmentally responsible operations.",
+        description:
+          "Adherence to ISO 14001 standards for environmentally responsible operations.",
       },
       {
         name: "OCIMF Guidelines",
-        description: "Compliance with Oil Companies International Marine Forum mooring guidelines.",
+        description:
+          "Compliance with Oil Companies International Marine Forum mooring guidelines.",
       },
     ],
   },
@@ -98,4 +110,4 @@ export const berthingData = {
   emergencyServices:
     "We offer priority berthing services for vessels requiring emergency docking or support. Our rapid response team can provide immediate assistance for vessels in distress or requiring urgent services.",
   emergencyPhone: "+234 913 9381 685",
-}
+};

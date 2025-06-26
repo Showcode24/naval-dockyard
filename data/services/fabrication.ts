@@ -8,7 +8,7 @@ export const fabricationData = {
     "Certified welding for all marine applications and materials",
     "Custom design and engineering services for specialized components",
     "Quality control and testing throughout the fabrication process",
-    "Compliance with all major classification society requirements",
+    "Compliance with major classification society requirements",
     "Rapid response capabilities for emergency repairs and replacements",
   ],
 
@@ -53,7 +53,7 @@ export const fabricationData = {
       ],
     },
     {
-      title: "Precision Machining",
+      title: "Precision Fabrication",
       description:
         "CNC machining services for high-precision components, ensuring exact specifications for critical parts used in marine applications.",
       image: "/images/fabrication/fabrication-04.webp",
@@ -115,7 +115,8 @@ export const fabricationData = {
       name: "CNC Water Jet Cutting System",
       description:
         "Ultra-high pressure water jet cutting system for precision cutting of various materials without thermal effects, ideal for specialized alloys.",
-      image: "https://fibrefusion.com/wp-content/uploads/Driver-Waterjet-Cutting.jpg",
+      image:
+        "https://fibrefusion.com/wp-content/uploads/Driver-Waterjet-Cutting.jpg",
       specifications: [
         "Cutting area: 6m x 3m",
         "Pressure: 90,000 PSI",
@@ -141,7 +142,8 @@ export const fabricationData = {
       name: "Welding Systems",
       description:
         "Advanced automated welding systems for consistent, high-quality welds in various materials and joint configurations.",
-      image: "https://www.crown.co.za/images/magazines/african-fusion/2025/Reeflex_Welding_machines_made_in_SA_for_African_mines.jpg",
+      image:
+        "https://www.crown.co.za/images/magazines/african-fusion/2025/Reeflex_Welding_machines_made_in_SA_for_African_mines.jpg",
       specifications: [
         "Processes: MIG, TIG, SAW, FCAW",
         "Materials: carbon steel, stainless steel, aluminum, exotic alloys",
@@ -157,37 +159,43 @@ export const fabricationData = {
       name: "Marine-Grade Steel",
       description:
         "High-quality steel grades specifically designed for marine applications, offering excellent corrosion resistance and structural integrity.",
-      applications: "Hull structures, deck equipment, structural components, tanks",
+      applications:
+        "Hull structures, deck equipment, structural components, tanks",
     },
     {
       name: "Marine-Grade Aluminum",
       description:
         "Lightweight, corrosion-resistant aluminum alloys designed for marine environments, offering excellent strength-to-weight ratio.",
-      applications: "Superstructures, lightweight components, high-speed vessel structures",
+      applications:
+        "Superstructures, lightweight components, high-speed vessel structures",
     },
     {
       name: "Stainless Steel",
       description:
         "Corrosion-resistant stainless steel grades suitable for marine applications where exposure to saltwater is a concern.",
-      applications: "Fasteners, railings, deck fittings, exhaust systems, heat exchangers",
+      applications:
+        "Fasteners, railings, deck fittings, exhaust systems, heat exchangers",
     },
     {
       name: "Copper-Nickel Alloys",
       description:
         "Specialized alloys offering excellent corrosion resistance in seawater and biofouling resistance for critical marine applications.",
-      applications: "Seawater piping, heat exchangers, condensers, desalination equipment",
+      applications:
+        "Seawater piping, heat exchangers, condensers, desalination equipment",
     },
     {
       name: "Titanium",
       description:
         "Lightweight, extremely corrosion-resistant metal for specialized marine applications where weight and durability are critical.",
-      applications: "Heat exchangers, propeller shafts, underwater equipment, high-performance components",
+      applications:
+        "Heat exchangers, propeller shafts, underwater equipment, high-performance components",
     },
     {
       name: "Composite Materials",
       description:
         "Advanced composite materials offering high strength, light weight, and corrosion resistance for specialized marine applications.",
-      applications: "Non-structural components, covers, enclosures, specialized equipment",
+      applications:
+        "Non-structural components, covers, enclosures, specialized equipment",
     },
   ],
 
@@ -222,4 +230,4 @@ export const fabricationData = {
       },
     ],
   },
-}
+};

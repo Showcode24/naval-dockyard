@@ -194,7 +194,7 @@ export default function MachineShopPage() {
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6, delay: 0.4 }}
             >
-              Precision machining, metal casting, and fabrication solutions for maritime and industrial applications
+              Precision Fabrication, metal casting, and fabrication solutions for maritime and industrial applications
             </motion.p>
           </div>
         </div>

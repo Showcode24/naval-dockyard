@@ -8,7 +8,7 @@ export const dryDockingData = {
     "Comprehensive hull inspection, cleaning, and coating services",
     "Complete vessel overhaul capabilities",
     "Experienced team of engineers and technicians",
-    "Compliance with all major classification society requirements",
+    "Compliance with major classification society requirements",
     "Environmental containment systems for responsible operations",
   ],
 

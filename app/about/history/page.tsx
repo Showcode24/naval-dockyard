@@ -349,7 +349,7 @@ export default function HistoryPage() {
                   className="transition-all duration-300 hover:shadow-md relative z-10 overflow-hidden group"
                 >
                   <Link href="/about/leadership" className="inline-flex items-center">
-                    <span className="relative z-10">Meet Our Leadership Team</span>
+                    <span className="relative z-10">Meet Our Management Team</span>
                     <motion.div
                       className="absolute inset-0 bg-primary/20 -z-10"
                       initial={{ x: "-100%" }}
