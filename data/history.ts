@@ -24,7 +24,7 @@ export const historyData = {
       year: "1973",
       title: "Feasibility Study for Expansion",
       description:
-        "A Nigerian consultancy firm is commissioned to conduct feasibility studies to expand the Dockyard's capabilities beyond 200-ton crafts.",
+        "A Nigerian consultancy firm was commissioned to conduct feasibility studies to expand the Dockyard's capabilities beyond 200-ton crafts.",
     },
     {
       year: "1990",
@@ -42,7 +42,7 @@ export const historyData = {
       year: "2013",
       title: "Rebranded as Naval Dockyard Limited",
       description:
-        "The dockyard is incorporated as a Limited Liability Company to enhance its commercial operations and industry competitiveness.",
+        "The dockyard was incorporated as a Limited Liability Company to enhance its commercial operations and industry competitiveness.",
     },
     {
       year: "Present",
@@ -53,10 +53,10 @@ export const historyData = {
   ],
 
   today:
-    "Today, Naval Dockyard Limited stands as a premier maritime engineering facility in West Africa, providing top-tier services in construction, maintenance and ship repair. With a highly skilled workforce and advanced equipment, the Yard caters to the Nigerian Navy and a growing list of commercial clients in the maritime, oil, and gas sectors.",
+    "Today, Naval Dockyard Limited stands as a premier maritime engineering facility in West Africa, providing top-tier services in construction, maintenance and ship repair. With a highly skilled workforce and advanced equipment, the Yard caters for the Nigerian Navy and a growing list of merchant clients in the maritime, oil, and gas sectors.",
 
   future:
-    "Looking ahead, NDL is committed to expanding its global footprint by partnering with international shipbuilding firms. This will boost funding, technology transfer, and capacity building—positioning NDL as a global player in the shipbuilding and repair industry while supporting Nigeria's economic and maritime security goals.",
+    "Looking ahead, NDL is committed to expanding its global footprint by partnering with international shipbuilding firms. This will boost funding, technology transfer, and capacity building—positioning NDL as one of the global players in the shipbuilding and repair industry while supporting Nigeria's economic and maritime security goals.",
 
   achievements: [
     {

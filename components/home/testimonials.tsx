@@ -88,7 +88,7 @@ export default function Testimonials() {
         >
           <h2 className="text-3xl md:text-4xl font-bold mb-4">What Our Clients Say</h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Read testimonials from our satisfied naval and commercial clients
+            Read testimonials from our satisfied naval and merchant clients
           </p>
         </motion.div>
 

@@ -19,7 +19,7 @@ interface JobOpeningsDataType {
 
 export const jobOpeningsData: JobOpeningsDataType = {
   overview:
-    "At Naval Dockyard, we offer rewarding careers in the maritime industry. Join our team of skilled professionals working on challenging projects for naval and commercial clients. We value innovation, expertise, and commitment to excellence.",
+    "At Naval Dockyard, we offer rewarding careers in the maritime industry. Join our team of skilled professionals working on challenging projects for naval and merchant clients. We value innovation, expertise, and commitment to excellence.",
 
   recruitmentProcess: [
     "Application review by our HR team",
@@ -254,11 +254,9 @@ export const jobOpeningsData: JobOpeningsDataType = {
   */
 };
 
-
-
 // export const jobOpeningsData = {
 //   overview:
-//     "At Naval Dockyard, we offer rewarding careers in the maritime industry. Join our team of skilled professionals working on challenging projects for naval and commercial clients. We value innovation, expertise, and commitment to excellence.",
+//     "At Naval Dockyard, we offer rewarding careers in the maritime industry. Join our team of skilled professionals working on challenging projects for naval and merchant clients. We value innovation, expertise, and commitment to excellence.",
 
 //   recruitmentProcess: [
 //     "Application review by our HR team",

@@ -1,4 +1,12 @@
-import { Shield, Anchor, GanttChart, Award, Wrench, Users, Clock } from "lucide-react"
+import {
+  Anchor,
+  Award,
+  Clock,
+  GanttChart,
+  Shield,
+  Users,
+  Wrench,
+} from "lucide-react";
 
 export const aboutData = {
   story:
@@ -17,7 +25,7 @@ export const aboutData = {
     {
       title: "Commercial Maritime",
       description:
-        "Our commercial clients include major shipping companies operating in West African waters, requiring regular maintenance and repair for their vessels.",
+        "Our merchant clients include major shipping companies operating in West African waters, requiring regular maintenance and repair for their vessels.",
       icon: Anchor,
     },
     {
@@ -77,5 +85,4 @@ export const aboutData = {
       logo: "/images/accreditations/iso.png",
     },
   ],
-}
-
+};
