@@ -16,7 +16,7 @@ export const historyData = {
     },
     {
       year: "1969",
-      title: "Commissioning of Nigerian Naval Dockyard",
+      title: "Upgrade of Nigerian Naval Dockyard",
       description:
         "The facility is officially commissioned as the Nigerian Naval Dockyard, providing ship repairs and limited shipbuilding services for the Nigerian Navy.",
     },
@@ -48,7 +48,7 @@ export const historyData = {
       year: "Present",
       title: "Developments & Innovations",
       description:
-        "NDL has built naval vessels, tugboats, and barges for the Navy and private sector, and leads in metal fabrications for marine construction, oil & gas, and telecoms.",
+        "NDL has built naval vessels, tugboats, and barges for the Nigerian Navy and private sector, and leads in metal fabrications for marine construction, oil & gas, and telecoms.",
     },
   ],
 
@@ -66,9 +66,9 @@ export const historyData = {
       icon: Shield,
     },
     {
-      title: "Commercial Ships",
+      title: "Merchant Ships",
       description:
-        "Executed repair and refit services for a wide range of commercial and offshore support vessels.",
+        "Executed repair and refit services for a wide range of merchant and offshore support vessels.",
       icon: Anchor,
     },
     {
