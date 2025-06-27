@@ -271,7 +271,7 @@ const allArticles: Article[] = [
   },
   {
     title:
-      "MV Ajemisan & MV United Traders Successfully Docked at Naval Dockyard Limited",
+      "MV AJEMISAN & MV UNITED TRADERS Successfully Docked at Naval Dockyard Limited",
     slug: "mv-ajemisan-united-traders-docking-ndl",
     excerpt:
       "Naval Dockyard Limited has successfully docked MV Ajemisan and MV United Traders, showcasing its expertise in ship maintenance and reinforcing its reputation in the maritime sector.",
@@ -408,7 +408,7 @@ const allArticles: Article[] = [
     category: "Community Relations",
   },
   {
-    title: "Relaunch of BNS Couffo at Naval Dockyard Limited",
+    title: "Relaunch of BNS COUFFO at Naval Dockyard Limited",
     slug: "relaunch-bns-couffo-naval-dockyard",
     excerpt:
       "The Republic of Benin Navy Ship (BNS) Couffo was successfully relaunched at Naval Dockyard Limited, marking a milestone in regional maritime collaboration.",
@@ -427,7 +427,7 @@ const allArticles: Article[] = [
     category: "International Relations",
   },
   {
-    title: "Successful Undocking of Jascon 3 at Naval Dockyard Limited",
+    title: "Successful Undocking of JASCON 3 at Naval Dockyard Limited",
     slug: "jascon3-undocking-ndl",
     excerpt:
       "NDL successfully undocked MV Jascon 3, showcasing precision, technical excellence, and safety in marine engineering.",
@@ -511,7 +511,7 @@ const allArticles: Article[] = [
     category: "Projects",
   },
   {
-    title: "NDL Successfully Undocks MV Stark and TMC Evolution",
+    title: "NDL Successfully Undocks MV STARK and TMC EVOLUTION",
     slug: "ndl-undocks-mv-stark-tmc-evolution",
     excerpt:
       "In October 2024, NDL demonstrated its capabilities by successfully docking and repairing MV Stark and TMC Evolution, vessels with a combined tonnage of about 8,600 tons, restoring them to optimal operational efficiency.",
