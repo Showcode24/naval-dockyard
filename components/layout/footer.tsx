@@ -11,7 +11,7 @@ export default function Footer() {
             <h3 className="text-xl font-bold mb-4">Naval Dockyard Ltd</h3>
             <p className="text-gray-300 mb-6">
               Precision engineering, trusted by the Navy, open to the world. We provide ship repair, maintenance, and
-              engineering services for naval and commercial vessels.
+              engineering services for naval and merchant vessels.
             </p>
             <div className="flex space-x-4">
               <a href="https://www.facebook.com/NavalDockYardLimited/" className="hover:text-accent transition-colors">
