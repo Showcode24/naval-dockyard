@@ -18,7 +18,7 @@ export const historyData = {
       year: "1969",
       title: "Upgrade of Nigerian Naval Dockyard",
       description:
-        "The facility is officially commissioned as the Nigerian Naval Dockyard, providing ship repairs and limited shipbuilding services for the Nigerian Navy.",
+        "The facility was officially commissioned as the Nigerian Naval Dockyard, providing ship repairs and limited shipbuilding services for the Nigerian Navy.",
     },
     {
       year: "1973",
