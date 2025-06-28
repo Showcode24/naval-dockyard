@@ -717,7 +717,7 @@ export default function ContactPage() {
               <p className="text-muted-foreground mb-4">
                 Naval Dockyard Limited
                 <br />
-                Ahmadu Bello Way, Victoria Island
+                Ahmadu Bello Wy, Victoria Island
                 <br />
                 Lagos, Nigeria
               </p>

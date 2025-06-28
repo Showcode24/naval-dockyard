@@ -71,7 +71,7 @@ export default function ClientsSection() {
         >
           <h2 className="text-3xl font-bold mb-4">Trusted By</h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            We provide services to leading naval forces and commercial shipping companies worldwide
+            We provide services to leading naval forces and merchant shipping companies worldwide
           </p>
         </motion.div>
 

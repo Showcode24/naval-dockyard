@@ -24,7 +24,7 @@ export const facilitiesData = {
     {
       title: "Main Graving Dock & Twin Dock",
       description:
-        "Our largest dry docking facility, capable of handling vessels up to 180 meters in length. Suitable for naval destroyers, commercial tankers, and large container ships, the dock is engineered for precision, safety, and efficiency.",
+        "Our largest dry docking facility, capable of handling vessels up to 180 meters in length. Suitable for naval destroyers, merchant tankers, and large container ships, the dock is engineered for precision, safety, and efficiency.",
       image: "/images/img/dry-docking-2.webp",
       features: [
         "Computer-controlled pumping system for accurate docking.",

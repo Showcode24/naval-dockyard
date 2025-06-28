@@ -1,9 +1,9 @@
 export const dryDockingData = {
   overview:
-    "Naval Dockyard operates state-of-the-art dry dock facilities capable of accommodating vessels of various sizes, from small patrol boats to large commercial ships. Our comprehensive dry docking services include vessel inspection, hull cleaning and painting, propulsion system maintenance, and complete vessel overhauls.",
+    "Naval Dockyard operates state-of-the-art dry dock facilities capable of accommodating vessels of various sizes, from small patrol boats to large merchant ships. Our comprehensive dry docking services include vessel inspection, hull cleaning and painting, propulsion system maintenance, and complete vessel overhauls.",
 
   keyFeatures: [
-    "Multiple dry dock facilities to accommodate vessels up to 300 meters in length",
+    "Dock can accommodate vessels up to 170 meters in length and 10,000 tons in capacity",
     "Advanced docking and undocking procedures ensuring vessel safety",
     "Comprehensive hull inspection, cleaning, and coating services",
     "Complete vessel overhaul capabilities",
@@ -19,9 +19,9 @@ export const dryDockingData = {
         "Safe and efficient docking and undocking procedures for vessels of all sizes, with precise control and monitoring throughout the process.",
       image: "/images/dry-docking/dry-dock-03.webp",
       capabilities: [
-        "Computer-controlled pumping systems for precise water level management",
+        "Eficient pumping systems and water level management",
         "Experienced docking masters overseeing all operations",
-        "Custom blocking arrangements for various hull configurations",
+        "Block arrangements for various hull configurations",
         "Comprehensive pre-docking surveys and planning",
         "Continuous monitoring during the docking process",
       ],
@@ -32,7 +32,7 @@ export const dryDockingData = {
         "Thorough cleaning and preparation of hull surfaces for inspection and coating application, using environmentally responsible methods.",
       image: "/images/dry-docking/dry-dock-04.webp",
       capabilities: [
-        "High-pressure water blasting up to 40,000 PSI",
+        "High-pressure water blasting",
         "Abrasive blasting with various media types",
         "Mechanical cleaning and scaling",
         "Environmental containment and waste collection systems",
@@ -97,17 +97,17 @@ export const dryDockingData = {
     {
       name: "Main Graving Dock",
       description:
-        "Our largest dry dock facility, capable of accommodating vessels up to 300 meters in length, including naval destroyers, commercial tankers, and container ships.",
+        "Our largest dry dock facility, capable of accommodating vessels up to 180 meters in length, including naval destroyers, merchant tankers, and container ships.",
       image: "/images/dry-docking/dry-dock-09.webp",
       specifications: [
-        "Length: 300 meters",
-        "Width: 45 meters",
-        "Depth: 15 meters",
-        "Lifting capacity: 40,000 tons",
+        "Length: 180 meters",
+        "Width: 24 meters",
+        "Depth: 12 meters",
+        "Lifting capacity: 10,000 tons",
       ],
       capabilities: [
         "Naval vessels up to destroyer class",
-        "Commercial vessels up to Panamax size",
+        "Merchant vessels up to Panamax size",
         "Multiple smaller vessels simultaneously",
         "Year-round operation",
       ],
@@ -118,16 +118,15 @@ export const dryDockingData = {
         "Versatile floating dry dock that can be positioned as needed and provides flexibility for various vessel types and sizes.",
       image: "/images/dry-docking/dry-dock-10.webp",
       specifications: [
-        "Length: 150 meters",
-        "Width: 30 meters",
-        "Lifting capacity: 20,000 tons",
+        "Length: 50 meters",
+        "Width: 15 meters",
+        "Lifting capacity: 200 tons",
         "Submergence depth: 12 meters",
       ],
       capabilities: [
-        "Medium-sized commercial vessels",
+        "Small-Medium-sized merchant vessels",
         "Offshore support vessels",
         "Rapid deployment capability",
-        "Flexible positioning",
       ],
     },
   ],
@@ -179,7 +178,7 @@ export const dryDockingData = {
   },
 
   emergencyServices:
-    "We understand that vessel emergencies require immediate attention. Our dry dock facilities can be made available for emergency situations with expedited scheduling and 24/7 operations to minimize vessel downtime and commercial impact.",
+    "We understand that vessel emergencies require immediate attention. Our dry dock facilities can be made available for emergency situations with expedited scheduling and 24/7 operations to minimize vessel downtime and merchant impact.",
 
   emergencyPhone: "+234 913 9381 685",
 };

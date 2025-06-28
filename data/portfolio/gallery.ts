@@ -1,6 +1,6 @@
 export const galleryData = {
   overview:
-    "Our project gallery showcases the transformation of vessels through our repair, maintenance, and modernization services. Browse through before-and-after images of our work on military and commercial vessels.",
+    "Our project gallery showcases the transformation of vessels through our repair, maintenance, and modernization services. Browse through before-and-after images of our work on military and merchant vessels.",
 
   images: [
     {
@@ -16,7 +16,7 @@ export const galleryData = {
       title: "Tanker Propeller Replacement",
       description: "Replacement of damaged propeller on a 120,000 DWT oil tanker",
       image: "/images/portfolio/gallery/tanker-propeller.jpg",
-      category: "commercial",
+      category: "merchant",
       type: "before-after",
     },
     {
@@ -32,7 +32,7 @@ export const galleryData = {
       title: "Cruise Ship Interior Renovation",
       description: "Renovation of public spaces on a 2,500-passenger cruise ship",
       image: "/images/portfolio/gallery/cruise-interior.jpg",
-      category: "commercial",
+      category: "merchant",
       type: "before-after",
     },
     {
@@ -48,7 +48,7 @@ export const galleryData = {
       title: "Container Ship Structural Repair",
       description: "Major structural repairs following cargo shift damage",
       image: "/images/portfolio/gallery/container-structural.jpg",
-      category: "commercial",
+      category: "merchant",
       type: "before-after",
     },
     {
@@ -64,7 +64,7 @@ export const galleryData = {
       title: "LNG Carrier Containment System",
       description: "Specialized repairs to cargo containment system",
       image: "/images/portfolio/gallery/lng-containment.jpg",
-      category: "commercial",
+      category: "merchant",
       type: "project",
     },
     {
@@ -80,7 +80,7 @@ export const galleryData = {
       title: "Ferry Propulsion Conversion",
       description: "Conversion from conventional diesel to diesel-electric propulsion",
       image: "/images/portfolio/gallery/ferry-propulsion.jpg",
-      category: "commercial",
+      category: "merchant",
       type: "before-after",
     },
     {
@@ -96,7 +96,7 @@ export const galleryData = {
       title: "Bulk Carrier Blasting & Painting",
       description: "Hull preparation and painting for a bulk carrier",
       image: "/images/portfolio/gallery/bulker-painting.jpg",
-      category: "commercial",
+      category: "merchant",
       type: "before-after",
     },
     {
@@ -112,7 +112,7 @@ export const galleryData = {
       title: "Offshore Platform Support Vessel",
       description: "Maintenance of dynamic positioning systems on a PSV",
       image: "/images/portfolio/gallery/psv-maintenance.jpg",
-      category: "commercial",
+      category: "merchant",
       type: "project",
     },
     {

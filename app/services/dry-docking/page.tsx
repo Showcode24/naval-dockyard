@@ -20,7 +20,7 @@ export default function DryDocking() {
         <div className="absolute inset-0 bg-black opacity-60"></div>
         <div className="relative z-10 text-center">
           <h1 className="text-4xl font-bold">Dry Docking Services</h1>
-          <p className="mt-2 text-lg">Complete vessel overhauls and dry docking for military and commercial vessels</p>
+          <p className="mt-2 text-lg">Complete vessel overhauls and dry docking for military and merchant vessels</p>
         </div>
       </div>
 

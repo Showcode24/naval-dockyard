@@ -142,9 +142,9 @@ export const navData = [
       },
       {
         key: "portfolio-commercial",
-        title: "Commercial Projects",
+        title: "Merchant Projects",
         href: "/portfolio/commercial",
-        description: "Explore our commercial vessel projects",
+        description: "Explore our merchant vessel projects",
       },
       // {
       //   key: "portfolio-gallery",

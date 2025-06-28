@@ -27,7 +27,7 @@ export const commercialProjectsData = {
         "Comprehensive safety equipment inspection",
       ],
       significance:
-        "This project demonstrates our capability to service high-end luxury vessels with the same precision and quality as our naval and commercial ship work. The successful completion reinforces our position as a versatile maritime service provider capable of meeting diverse client needs.",
+        "This project demonstrates our capability to service high-end luxury vessels with the same precision and quality as our naval and merchant ship work. The successful completion reinforces our position as a versatile maritime service provider capable of meeting diverse client needs.",
       outcome:
         "The successful completion of this project resulted in a fully restored luxury yacht with enhanced performance, improved aesthetics, and extended service life. The client was able to resume operations with minimal downtime.",
     },
@@ -56,9 +56,9 @@ export const commercialProjectsData = {
         "Sea chest valve servicing and testing",
       ],
       significance:
-        "This project highlights our capacity to handle large commercial vessels efficiently, ensuring minimal downtime for shipping operations. Our comprehensive approach to vessel maintenance contributes to maritime safety and operational reliability in the Gulf of Guinea region.",
+        "This project highlights our capacity to handle large merchant vessels efficiently, ensuring minimal downtime for shipping operations. Our comprehensive approach to vessel maintenance contributes to maritime safety and operational reliability in the Gulf of Guinea region.",
       outcome:
-        "This project successfully restored two high-tonnage vessels to optimal operating condition, ensuring their continued safe and efficient operation in commercial shipping. The comprehensive maintenance will significantly extend the vessels' service life.",
+        "This project successfully restored two high-tonnage vessels to optimal operating condition, ensuring their continued safe and efficient operation in merchant shipping. The comprehensive maintenance will significantly extend the vessels' service life.",
     },
     {
       id: "com-003",
@@ -115,7 +115,7 @@ export const commercialProjectsData = {
     },
     cargo: {
       significance:
-        "Our cargo vessel services are designed to minimize downtime while ensuring structural integrity and operational reliability. We understand the commercial pressures of shipping operations and work efficiently to return vessels to service.",
+        "Our cargo vessel services are designed to minimize downtime while ensuring structural integrity and operational reliability. We understand the merchant pressures of shipping operations and work efficiently to return vessels to service.",
       outcome:
         "Our cargo vessel projects deliver improved operational efficiency, enhanced safety, and extended service intervals, helping shipping companies maintain competitive operations.",
     },

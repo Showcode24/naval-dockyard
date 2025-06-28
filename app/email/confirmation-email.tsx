@@ -133,7 +133,7 @@ export default function ConfirmationEmail({
               {/* Footer */}
               <Section className="px-8 py-6 bg-gray-50 text-center text-sm text-gray-600">
                 <Text>© {new Date().getFullYear()} Naval Dockyard Limited. All rights reserved.</Text>
-                <Text>Ahmadu Bello Way, Victoria Island, Lagos, Nigeria</Text>
+                <Text>Ahmadu Bello Wy, Victoria Island, Lagos, Nigeria</Text>
                 <Text className="mt-4">
                   <Link href="https://navaldockyard.com/privacy" className="text-blue-600 hover:underline">
                     Privacy Policy

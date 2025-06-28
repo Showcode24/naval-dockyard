@@ -20,7 +20,7 @@ export default function ServicesPage() {
           <div className="max-w-3xl">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">Our Services</h1>
             <p className="text-xl text-gray-200">
-              Comprehensive ship repair, maintenance, and engineering services for naval and commercial vessels
+              Comprehensive ship repair, maintenance, and engineering services for naval and merchant vessels
             </p>
           </div>
         </div>
@@ -29,7 +29,7 @@ export default function ServicesPage() {
       <section className="py-16">
         <div className="container mx-auto px-4">
           <p className="text-xl text-muted-foreground mb-16 max-w-3xl">
-            At Naval Dockyard, we offer a comprehensive range of services for both military and commercial
+            At Naval Dockyard, we offer a comprehensive range of services for both military and merchant
             vessels. Our experienced team combines technical expertise with state-of-the-art facilities to deliver
             exceptional quality.
           </p>

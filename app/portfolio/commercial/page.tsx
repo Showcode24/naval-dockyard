@@ -12,8 +12,8 @@ export default function CommercialPortfolioPage() {
   return (
     <>
       <AnimatedHero
-        title="Commercial Projects"
-        subtitle="Our portfolio of commercial vessel projects showcasing our expertise across the maritime industry"
+        title="Merchant Projects"
+        subtitle="Our portfolio of merchant vessel projects showcasing our expertise across the maritime industry"
         backgroundImage="/contact-us.jpg"
       />
 
@@ -21,9 +21,9 @@ export default function CommercialPortfolioPage() {
         <div className="absolute inset-0 bg-black/70 z-0"></div>
         <div className="container mx-auto page-header-content">
           <div className="max-w-3xl">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6">Commercial Projects</h1>
+            <h1 className="text-4xl md:text-5xl font-bold mb-6">Merchant Projects</h1>
             <p className="text-xl text-gray-300">
-              Our portfolio of commercial vessel projects showcasing our expertise across the maritime industry
+              Our portfolio of merchant vessel projects showcasing our expertise across the maritime industry
             </p>
           </div>
         </div>
@@ -32,7 +32,7 @@ export default function CommercialPortfolioPage() {
       <section className="py-16 md:py-24">
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto text-center mb-16">
-            <h2 className="text-3xl font-bold mb-6">Commercial Excellence</h2>
+            <h2 className="text-3xl font-bold mb-6">Merchant Excellence</h2>
             <p className="text-lg text-muted-foreground">{commercialProjectsData.overview}</p>
           </div>
 
@@ -140,7 +140,7 @@ export default function CommercialPortfolioPage() {
               </div>
               <h3 className="text-xl font-bold mb-3">Global Fleet Support</h3>
               <p className="text-muted-foreground">
-                We provide services to commercial vessels from around the world, with experience working with all major
+                We provide services to merchant vessels from around the world, with experience working with all major
                 shipping companies and vessel types.
               </p>
             </div>
@@ -193,9 +193,9 @@ export default function CommercialPortfolioPage() {
 
       <section className="py-16 bg-primary text-white mx-auto container mb-10 rounded-2xl">
         <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl font-bold mb-6">Ready to Discuss Your Commercial Fleet Needs?</h2>
+          <h2 className="text-3xl font-bold mb-6">Ready to Discuss Your Merchant Fleet Needs?</h2>
           <p className="text-lg mb-8 max-w-2xl mx-auto">
-            Our commercial vessel experts are ready to help you optimize your fleet's performance and minimize downtime.
+            Our merchant vessel experts are ready to help you optimize your fleet's performance and minimize downtime.
           </p>
           <Button variant="secondary" size="lg" asChild>
             <Link href="/contact">Request a Consultation</Link>

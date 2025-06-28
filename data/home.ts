@@ -15,7 +15,7 @@ import {
 export const heroData = {
   headline: "Naval Dockyard Limited: Excellence in Maritime Engineering",
   subheadline:
-    "Providing world-class ship repair, maintenance, and engineering services to the Nigerian Navy and commercial maritime sector across West Africa.",
+    "Providing world-class ship repair, maintenance, and engineering services to the Nigerian Navy and merchant maritime sector across West Africa.",
   primaryCTA: "Request Our Services",
   secondaryCTA: "Explore Our Capabilities",
 };
@@ -33,7 +33,7 @@ export const statsData: StatItem[] = [
   {
     value: 24,
     label: "Ships Serviced Annually",
-    description: "Naval and commercial vessels maintained each year",
+    description: "Naval and merchant vessels maintained each year",
     icon: Ship,
     link: "/portfolio/military",
   },
@@ -47,7 +47,7 @@ export const statsData: StatItem[] = [
   {
     value: 10,
     label: "Civilian Vessels Completed",
-    description: "Commercial vessels successfully serviced",
+    description: "Merchant vessels successfully serviced",
     icon: Anchor,
     link: "/portfolio/commercial",
   },
@@ -67,9 +67,9 @@ export const serviceSummaryData: ServiceSummary[] = [
   {
     title: "Ship Repair & Maintenance",
     description:
-      "Comprehensive repair services for naval and commercial vessels",
+      "Comprehensive repair services for naval and merchant vessels",
     extendedDescription:
-      "Our ship repair and maintenance services cover everything from hull repairs to complex propulsion system servicing for both military and commercial vessels.",
+      "Our ship repair and maintenance services cover everything from hull repairs to complex propulsion system servicing for both military and merchant vessels.",
     image: "/images/img/ship-repair.webp",
     icon: Wrench,
     features: [
@@ -184,7 +184,7 @@ export const testimonialData: Testimonial[] = [
     name: "Mrs. Amina Okonkwo",
     position: "Managing Director, Westfield",
     quote:
-      "We've been working with Naval Dockyard Limited for over 5 years, and they've never let us down. Their team's expertise and efficiency have saved us both time and money on our commercial fleet maintenance.",
+      "We've been working with Naval Dockyard Limited for over 5 years, and they've never let us down. Their team's expertise and efficiency have saved us both time and money on our merchant fleet maintenance.",
   },
   {
     name: "Captain Albert Ezin Badou",
@@ -283,7 +283,7 @@ export const heroSlidesData = [
   {
     headline: "Excellence in Naval Engineering & Ship Repair",
     subheadline:
-      "Providing comprehensive maintenance, repair, and overhaul services for naval and commercial vessels with precision and reliability.",
+      "Providing comprehensive maintenance, repair, and overhaul services for naval and merchant vessels with precision and reliability.",
     primaryCTA: "Request a Quote",
     primaryCTALink: "/contact",
     secondaryCTA: "Explore Services",

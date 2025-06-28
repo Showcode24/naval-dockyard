@@ -51,7 +51,7 @@ export const serviceData = {
         {
           title: "Full Docking & Undocking Services",
           description:
-            "Safe and efficient docking operations for vessels of various sizes, from small patrol boats to large commercial ships.",
+            "Safe and efficient docking operations for vessels of various sizes, from small patrol boats to large merchant ships.",
         },
         {
           title: "Blasting & Painting",

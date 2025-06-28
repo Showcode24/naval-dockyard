@@ -11,7 +11,7 @@ export default function AboutPage() {
           <div className="max-w-3xl">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">About Naval Dockyard</h1>
             <p className="text-xl text-gray-300">
-              Precision engineering, trusted by navies and commercial fleets worldwide since 1978
+              Precision engineering, trusted by navies and merchant fleets worldwide since 1978
             </p>
           </div>
         </div>

@@ -17,13 +17,14 @@ export const certificationsData = {
       description:
         "Environmental Management System certification demonstrating our commitment to minimizing environmental impact.",
       logo: "/images/certifications/iso14001.png",
-      validUntil: "Valid until 2024",
+      validUntil: "Valid until 2025",
       verificationLink: "#",
       certificateLink: "#",
     },
     {
       name: "ISO 45001:2018",
-      description: "Occupational Health and Safety Management System certification ensuring a safe workplace.",
+      description:
+        "Occupational Health and Safety Management System certification ensuring a safe workplace.",
       logo: "/images/certifications/iso45001.png",
       validUntil: "Valid until 2025",
       verificationLink: "#",
@@ -34,13 +35,14 @@ export const certificationsData = {
       description:
         "Approved service provider for vessels classified by Lloyd's Register, meeting their stringent quality standards.",
       logo: "/images/certifications/lloyds.png",
-      validUntil: "Valid until 2024",
+      validUntil: "Valid until 2025",
       verificationLink: "#",
       certificateLink: "#",
     },
     {
       name: "ABS Certification",
-      description: "Certified by the American Bureau of Shipping for repair and maintenance of ABS-classed vessels.",
+      description:
+        "Certified by the American Bureau of Shipping for repair and maintenance of ABS-classed vessels.",
       logo: "/images/certifications/abs.png",
       validUntil: "Valid until 2025",
       verificationLink: "#",
@@ -51,7 +53,7 @@ export const certificationsData = {
       description:
         "Approved service provider for vessels classified by DNV GL, meeting their quality and safety standards.",
       logo: "/images/certifications/dnv.png",
-      validUntil: "Valid until 2024",
+      validUntil: "Valid until 2025",
       verificationLink: "#",
       certificateLink: "#",
     },
@@ -132,5 +134,4 @@ export const certificationsData = {
       logo: "/images/accreditations/veritas.png",
     },
   ],
-}
-
+};

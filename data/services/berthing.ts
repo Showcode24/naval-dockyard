@@ -3,10 +3,10 @@ export const berthingData = {
   heroImage: "/images/commercial/mv-stark/mc-stark-01.jpg",
   heroTitle: "Berthing & Jetty Services",
   heroSubtitle:
-    "Secure and efficient vessel mooring solutions for commercial and military vessels",
+    "Secure and efficient vessel mooring solutions for military and merchant vessels",
 
   overview:
-    "Our Berthing & Jetty Services provide comprehensive vessel mooring, docking, and support facilities for commercial and military vessels. With strategic waterfront locations and modern infrastructure, we offer secure berthing solutions with access to a full range of vessel support services.",
+    "Our Berthing & Jetty Services provide comprehensive vessel mooring, docking, and support facilities for military and merchant vessels. With strategic waterfront locations and modern infrastructure, we offer secure berthing solutions with access to a full range of vessel support services.",
   keyFeatures: [
     "Deep water berths for vessels of all sizes",
     "Secure mooring systems and fendering",
@@ -22,7 +22,7 @@ export const berthingData = {
     {
       title: "Vessel Berthing",
       description:
-        "Secure berthing facilities for commercial vessels, naval ships, and specialized watercraft.",
+        "Secure berthing facilities for merchant vessels, naval ships, and specialized watercraft.",
       image: "/images/commercial/mv-stark/mc-stark-05.jpg",
       capabilities: [
         "Deep water berths for large vessels",

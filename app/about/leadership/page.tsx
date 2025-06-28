@@ -97,7 +97,7 @@ export default function LeadershipPage() {
             viewport={{ once: true }}
           >
             Our management team brings decades of experience in naval engineering, shipbuilding, and maritime
-            operations. With diverse backgrounds spanning military and commercial sectors, they guide our company with
+            operations. With diverse backgrounds spanning military and merchant sectors, they guide our company with
             expertise and vision.
           </motion.p>
 

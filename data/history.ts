@@ -5,7 +5,7 @@ export const historyData = {
     "In 1965, the Federal Government of Nigeria acquired the Elder Dempster Lines Shipyard and transferred it to the Nigerian Navy, marking the origin of what would become the Naval Dockyard Limited (NDL). Initially built to support ship repairs and maintenance for naval operations, the facility was officially commissioned in 1969 as the Nigerian Naval Dockyard (NND).",
 
   vision:
-    "Our vision is to be a quality-oriented organization that harnesses key competencies to reduce Nigerian vessels’ dependence on foreign shipyards. We aim to provide sustainable, innovative product solutions for the shipbuilding and maintenance market, serving both military and commercial maritime sectors.",
+    "Our vision is to be a quality-oriented organization that harnesses key competencies to reduce Nigerian vessels’ dependence on foreign shipyards. We aim to provide sustainable, innovative product solutions for the shipbuilding and maintenance market, serving both military and merchant maritime sectors, as we stand as a formidable stakeholder in Nigeria's Blue Economy initiative.",
 
   timeline: [
     {
@@ -36,13 +36,13 @@ export const historyData = {
       year: "1997",
       title: "Activation of Twin Docks",
       description:
-        "Two docks designed for 250-ton vessels begin full-scale operations, significantly improving operational capabilities.",
+        "Twin docks designed to handle vessels up to 250-ton commences full-scale operations, significantly improving operational capabilities.",
     },
     {
       year: "2013",
-      title: "Rebranded as Naval Dockyard Limited",
+      title: "Incorporated as a Limited Liability Company",
       description:
-        "The dockyard was incorporated as a Limited Liability Company to enhance its commercial operations and industry competitiveness.",
+        "The dockyard was incorporated as a Limited Liability Company to enhance its merchant operations and industry competitiveness.",
     },
     {
       year: "Present",
@@ -56,7 +56,7 @@ export const historyData = {
     "Today, Naval Dockyard Limited stands as a premier maritime engineering facility in West Africa, providing top-tier services in construction, maintenance and ship repair. With a highly skilled workforce and advanced equipment, the Yard caters for the Nigerian Navy and a growing list of merchant clients in the maritime, oil, and gas sectors.",
 
   future:
-    "Looking ahead, NDL is committed to expanding its global footprint by partnering with international shipbuilding firms. This will boost funding, technology transfer, and capacity building—positioning NDL as one of the global players in the shipbuilding and repair industry while supporting Nigeria's economic and maritime security goals.",
+    "Looking ahead, NDL is committed to expanding its global footprint by partnering with international shipbuilding firms. This will boost funding, technology transfer, and capacity building—positioning NDL as one of the global players in the shipbuilding and repair industry while supporting Nigeria's Blue Economy and maritime security goals.",
 
   achievements: [
     {

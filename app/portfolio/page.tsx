@@ -4,7 +4,7 @@ export default function PortfolioPage() {
       <div className="container mx-auto page-header-content">
         <div className="max-w-3xl">
           <h1 className="text-4xl md:text-5xl font-bold mb-6">Our Project Portfolio</h1>
-          <p className="text-xl text-gray-300">Explore our completed projects for naval and commercial vessels</p>
+          <p className="text-xl text-gray-300">Explore our completed projects for naval and merchant vessels</p>
         </div>
       </div>
     </section>

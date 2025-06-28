@@ -71,8 +71,8 @@ export default function GalleryPage() {
       setFilteredImages(galleryData.images.filter((image) => image.type === "before-after"))
     } else if (activeFilter === "military") {
       setFilteredImages(galleryData.images.filter((image) => image.category === "military"))
-    } else if (activeFilter === "commercial") {
-      setFilteredImages(galleryData.images.filter((image) => image.category === "commercial"))
+    } else if (activeFilter === "merchant") {
+      setFilteredImages(galleryData.images.filter((image) => image.category === "merchant"))
     }
   }, [activeFilter])
 
@@ -112,9 +112,9 @@ export default function GalleryPage() {
                     <Shield className="h-4 w-4" />
                     <span>Military</span>
                   </TabsTrigger>
-                  <TabsTrigger value="commercial" className="flex items-center gap-2">
+                  <TabsTrigger value="merchant" className="flex items-center gap-2">
                     <Ship className="h-4 w-4" />
-                    <span>Commercial</span>
+                    <span>Merchant</span>
                   </TabsTrigger>
                 </TabsList>
               </div>

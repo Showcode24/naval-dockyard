@@ -40,7 +40,7 @@ type CommercialProject = {
 // Union type for either project type
 type Project = MilitaryProject | CommercialProject
 
-// Type guard to check if a project is a commercial project
+// Type guard to check if a project is a merchant project
 function isCommercialProject(project: Project): project is CommercialProject {
   return "vesselType" in project && "services" in project
 }
@@ -71,7 +71,7 @@ export default function ProjectDetailPage({ params }: { params: { id: string } }
   // Set project and related data based on project type
   const project: Project = isCommercialId ? commercialProject! : militaryProject!
   const portfolioPath = isCommercialId ? "/portfolio/commercial" : "/portfolio/military"
-  const portfolioTitle = isCommercialId ? "Commercial Projects" : "Military Projects"
+  const portfolioTitle = isCommercialId ? "Merchant Projects" : "Military Projects"
 
   // Find related projects (same category/vesselType, excluding current project)
   const relatedProjects = isCommercialId
@@ -251,11 +251,11 @@ export default function ProjectDetailPage({ params }: { params: { id: string } }
                 <h3 className="text-2xl font-bold mb-6">Request More Information</h3>
                 <p className="text-muted-foreground mb-6">
                   {isCommercialId
-                    ? "For detailed information about this project or similar commercial vessel services, please contact our commercial division."
+                    ? "For detailed information about this project or similar merchant vessel services, please contact our merchant division."
                     : "For detailed information about this project or similar services, please contact our military division. All inquiries are subject to appropriate security clearance."}
                 </p>
                 <Button asChild>
-                  <Link href="/contact">Contact Our {isCommercialId ? "Commercial" : "Military"} Division</Link>
+                  <Link href="/contact">Contact Our {isCommercialId ? "Merchant" : "Military"} Division</Link>
                 </Button>
               </div>
             </div>
