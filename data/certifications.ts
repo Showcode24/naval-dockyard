@@ -12,6 +12,7 @@ export const certificationsData = {
       verificationLink: "#",
       certificateLink: "#",
     },
+    
     {
       name: "ISO 14001:2015",
       description:

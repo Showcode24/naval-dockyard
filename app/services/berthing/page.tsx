@@ -6,7 +6,7 @@ export default function BerthingPage() {
   const pageData = {
     heroImage: berthingData.heroImage,
     heroTitle: "Berthing Services",
-    heroSubtitle: "Advanced metal finishing solutions for marine applications",
+    heroSubtitle: "Advanced solutions for marine applications",
     overview: berthingData.overview,
     keyFeatures: berthingData.keyFeatures,
     overviewImage: berthingData.overviewImage,

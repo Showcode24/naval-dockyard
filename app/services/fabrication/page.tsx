@@ -161,7 +161,7 @@ export default function FabricationPage() {
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6, delay: 0.4 }}
             >
-              Custom metal fabrication and engineering solutions for marine applications
+              Metal fabrication and engineering solutions for marine applications
             </motion.p>
           </div>
         </div>

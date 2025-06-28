@@ -95,21 +95,21 @@ export const serviceSummaryData: ServiceSummary[] = [
   },
   {
     title: "Fabrication & Engineering",
-    description: "Custom metal fabrication and engineering solutions",
+    description: "Metal fabrication and engineering solutions",
     extendedDescription:
       "Our fabrication and engineering team can create custom solutions for any vessel requirements, utilizing locally sourced materials where possible.",
     image: "/images/img/fabrication.webp",
     icon: Hammer,
     features: [
-      "Custom metal fabrication",
+      "Metal fabrication",
       "Welding & structural engineering",
       "Pipe fitting and production",
       "Precision Fabrication",
     ],
   },
   {
-    title: "Ship Design & Construction",
-    description: "Expert Ship Design & Construction and design services",
+    title: "Ship Design, Construction & Marine Engineering",
+    description: "Expert Ship Design, Construction & Marine Engineering and design services",
     extendedDescription:
       "Our naval architects provide consultation for new builds, modifications, and vessel performance analysis tailored to West African maritime conditions.",
     image: "/images/img/ship-design.webp",

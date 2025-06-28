@@ -74,14 +74,14 @@ export const serviceData = {
       title: "Fabrication & Engineering",
       slug: "fabrication",
       description:
-        "Our fabrication team specializes in custom metal fabrication and engineering solutions for marine applications. We combine traditional craftsmanship with advanced technology to deliver precision components for any vessel type.",
+        "Our fabrication team specializes in metal fabrication and engineering solutions for marine applications. We combine traditional craftsmanship with advanced technology to deliver precision components for any vessel type.",
       icon: Hammer,
       image: "/images/img/fabrication.webp",
       features: [
         {
-          title: "Custom Metal Fabrication",
+          title: "Metal Fabrication",
           description:
-            "Design and fabrication of custom metal components, structures, and systems for marine applications.",
+            "Design and fabrication of metal components, structures, and systems for marine applications.",
         },
         {
           title: "Welding & Structural Engineering",
@@ -101,7 +101,7 @@ export const serviceData = {
       ],
     },
     {
-      title: "Ship Design & Construction & Marine Engineering",
+      title: "Ship Design, Construction & Marine Engineering & Marine Engineering",
       slug: "naval-architecture",
       description:
         "Our experienced naval architects and marine engineers provide expert consultation for new builds, modifications, and performance analysis to optimize your vessel's operation and compliance with regulations.",

@@ -12,7 +12,7 @@ export const footerLinks = {
     { label: "Dry Docking & Vessel Overhauls", href: "/services/dry-docking" },
     { label: "Fabrication & Engineering", href: "/services/fabrication" },
     {
-      label: "Ship Design & Construction",
+      label: "Ship Design, Construction & Marine Engineering",
       href: "/services/naval-architecture",
     },
     // { label: "Offshore Support", href: "/services/offshore-support" },
