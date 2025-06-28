@@ -16,7 +16,7 @@ export const electroplatingData = {
       title: "Copper, Nickel & Chrome Plating",
       description:
         "Multi-layer plating processes that provide both decorative finishes and enhanced corrosion protection for marine components.",
-      image: "/images/electroplating/electroplating-01.webp",
+      image: "/images/electroplating/electroplating-05.webp",
       capabilities: [
         "Decorative chrome finishes for hardware and fittings",
         "Engineering chrome for wear-resistant applications",
