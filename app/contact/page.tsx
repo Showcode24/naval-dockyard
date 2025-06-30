@@ -13,7 +13,8 @@ import { contactData } from "@/data/contact"
 import { MapPin, Phone, Mail, Clock, CheckCircle2, Ship, FileText, Calendar, Loader2 } from "lucide-react"
 import { submitContactForm } from "@/lib/actions"
 import { useToast } from "@/components/ui/use-toast"
-import { supabase } from "@/supabaseClient"
+import { collection, addDoc } from "firebase/firestore"
+import { db } from "@/firebaseClient"
 
 type TabType = "quote" | "support" | "info"
 
@@ -76,28 +77,21 @@ export default function ContactPage() {
     try {
       const { name, email, phone, company, serviceType, vesselType, projectTimeline, message } = formState
 
-      // Step 1: Save to Supabase directly
-      const { data, error: supabaseError } = await supabase.from("quote_requests").insert([
-        {
-          name,
-          email,
-          phone,
-          company,
-          service_type: serviceType,
-          vessel_type: vesselType,
-          project_timeline: projectTimeline,
-          message,
-          projectId: formState.projectId,
-          issueType: formState.issueType,
-          issueDetails: formState.issueDetails,
-        },
-      ])
-
-      if (supabaseError) {
-        console.error("Error saving to database:", supabaseError)
-        setError("Failed to submit your request. Please try again later.")
-        return
-      }
+      //  Step 1: Save to Firestore (instead of Supabase)
+      await addDoc(collection(db, "quote_requests"), {
+        name,
+        email,
+        phone,
+        company,
+        service_type: serviceType,
+        vessel_type: vesselType,
+        project_timeline: projectTimeline,
+        message,
+        projectId: formState.projectId,
+        issueType: formState.issueType,
+        issueDetails: formState.issueDetails,
+        createdAt: new Date().toISOString(),
+      })
 
       // Step 2: Send email notification via server action
       const emailResult = await submitContactForm({
@@ -146,6 +140,7 @@ export default function ContactPage() {
       setIsSubmitting(false)
     }
   }
+
 
   return (
     <>

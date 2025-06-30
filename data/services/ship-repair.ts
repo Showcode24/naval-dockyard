@@ -35,7 +35,7 @@ export const shipRepairData = {
       title: "Electrical Systems Repair",
       description:
         "Diagnosis and repair of electrical systems, ensuring safe and efficient operation of all onboard equipment.",
-      image: "/images/img/electrical-repair.jpg",
+      image: "/images/fabrication/fabrication-01.webp",
       capabilities: [
         "Wiring and cable repairs",
         "Generator and motor repairs",
@@ -47,7 +47,7 @@ export const shipRepairData = {
       description:
         "Repair and maintenance of piping systems, including hydraulic, cooling, and fuel lines, to prevent leaks and ensure optimal performance.",
       image:
-        "https://maritimedevelopments.com/media/pagecontent/MDL-RDS-mob-2.jpg",
+        "/images/fabrication/fabrication-09.webp",
       capabilities: [
         "Pipe welding and fabrication",
         "Valve and pump repairs",
@@ -59,7 +59,7 @@ export const shipRepairData = {
       description:
         "Maintenance and repair of navigation and communication systems to ensure safe and reliable vessel operation.",
       image:
-        "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa25fde6f-acaa-426f-b3c8-5e11d4d9ac2f_1417x1054.jpeg",
+        "/images/fabrication/fabrication-02.webp",
       capabilities: [
         "Radar and GPS repairs",
         "Radio and satellite communication repairs",
@@ -71,7 +71,7 @@ export const shipRepairData = {
       description:
         "Repair and maintenance of heating, ventilation, and air conditioning systems to ensure crew comfort and equipment reliability.",
       image:
-        "https://img.freepik.com/free-photo/worker-refilling-hvac-system-refrigerant_482257-90516.jpg?semt=ais_hybrid&w=740",
+        "/images/fabrication/fabrication-10.webp",
       capabilities: [
         "Refrigeration system repairs",
         "Ductwork cleaning and repair",
