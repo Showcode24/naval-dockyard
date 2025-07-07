@@ -6,7 +6,7 @@ export default function ElectroplatingPage() {
   const pageData = {
     heroImage: electroplatingData.heroImage,
     heroTitle: "Electroplating Services",
-    heroSubtitle: "Advanced metal finishing solutions for marine applications",
+    heroSubtitle: "Advanced solutions for marine applications",
     overview: electroplatingData.overview,
     keyFeatures: electroplatingData.keyFeatures,
     overviewImage: electroplatingData.overviewImage,
@@ -171,7 +171,7 @@ export default function ElectroplatingPage() {
 //               stiffness: 100,
 //             }}
 //           >
-//             Advanced metal finishing solutions for marine applications
+//             Advanced solutions for marine applications
 //           </motion.p>
 
 //           {/* Animated wave icon */}

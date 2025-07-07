@@ -38,7 +38,7 @@ export const machineShopData = {
     {
       title: "Fabrication & Welding",
       description:
-        "Custom metal fabrication and welding services for maritime and industrial applications.",
+        "Metal fabrication and welding services for maritime and industrial applications.",
       image: "/images/img/welding.PNG",
       capabilities: [
         "Structural steel fabrication",

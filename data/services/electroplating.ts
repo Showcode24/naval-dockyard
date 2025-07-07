@@ -16,7 +16,7 @@ export const electroplatingData = {
       title: "Copper, Nickel & Chrome Plating",
       description:
         "Multi-layer plating processes that provide both decorative finishes and enhanced corrosion protection for marine components.",
-      image: "/images/electroplating/electroplating-03.webp",
+      image: "/images/electroplating/electroplating-01.webp",
       capabilities: [
         "Decorative chrome finishes for hardware and fittings",
         "Engineering chrome for wear-resistant applications",
@@ -29,7 +29,7 @@ export const electroplatingData = {
       title: "Precious Metal Plating",
       description:
         "Gold, silver, and other precious metal plating for specialized applications requiring superior conductivity and corrosion resistance.",
-      image: "/images/electroplating/electroplating-04.webp",
+      image: "/images/electroplating/electroplating-06.webp",
       capabilities: [
         "Gold plating for electrical contacts and connectors",
         "Silver plating for enhanced conductivity",
@@ -54,7 +54,7 @@ export const electroplatingData = {
   ],
 
   heroImage: "/images/electroplating/electroplating-01.webp",
-  overviewImage: "/images/electroplating/electroplating-02.webp",
+  overviewImage: "/images/electroplating/electroplating-05.webp",
   qualityImage: "/images/electroplating/electroplating-06.webp",
 
   process: [

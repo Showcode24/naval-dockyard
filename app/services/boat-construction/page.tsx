@@ -7,7 +7,7 @@ export default function BoatConstructionPage() {
   const pageData = {
     heroImage: boatConstructionData.heroImage,
     heroTitle: "Boat Construction Services",
-    heroSubtitle: "Advanced metal finishing solutions for marine applications",
+    heroSubtitle: "Advanced solutions for marine applications",
     overview: boatConstructionData.overview,
     keyFeatures: boatConstructionData.keyFeatures,
     overviewImage: boatConstructionData.overviewImage,

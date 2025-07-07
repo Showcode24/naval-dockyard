@@ -21,7 +21,7 @@ export const militaryProjectsData = {
     },
     {
       id: "mil-002",
-      title: "Refurbishment of Benin Republic Navy Warships",
+      title: "Refurbishment of Republic of Benin Navy Warships",
       description:
         "NDL signed an agreement in 2024 to refurbish six naval vessels for the Benin Republic Navy to enhance maritime security in the GULF OF GUINEA. The ships include BNS PENDJARI, OUEME, ALIBORI, ZOU, MATELOT BRICE KPOMASSE, and COUFFO.",
       image: "/images/commercial/benin-navy-ship/benin-ship-20.JPG",

@@ -1,9 +1,13 @@
 export const fabricationData = {
   overview:
-    "Our fabrication and engineering team specializes in custom metal fabrication and engineering solutions for marine applications. We combine traditional craftsmanship with advanced technology to deliver precision components for any vessel type, from small parts to large structural elements.",
+    "Our fabrication and engineering team specializes in metal fabrication and engineering solutions for marine applications. We combine traditional craftsmanship with advanced technology to deliver precision components for any vessel type, from small parts to large structural elements.",
 
   keyFeatures: [
+<<<<<<< HEAD
     "Comprehensive metal fabrication capabilities for steel, aluminum, and other alloys",
+=======
+    "Comprehensive metal fabrication capabilities for steel, aluminum, and special alloys",
+>>>>>>> 9bb25e5a876e3b89f2cbbaca77db91ed9fbbe6d1
     "Advanced CNC cutting and machining equipment for precision manufacturing",
     "Certified welding for all marine applications and materials",
     "Custom design and engineering services for specialized components",
@@ -14,9 +18,9 @@ export const fabricationData = {
 
   services: [
     {
-      title: "Custom Metal Fabrication",
+      title: "Metal Fabrication",
       description:
-        "Design and fabrication of custom metal components, structures, and systems for marine applications, tailored to specific vessel requirements.",
+        "Design and fabrication of metal components, structures, and systems for marine applications, tailored to specific vessel requirements.",
       image: "/images/fabrication/fabrication-01.webp",
       capabilities: [
         "Hull and structural components",
@@ -32,7 +36,7 @@ export const fabricationData = {
         "Specialized welding services for all marine metals, including aluminum, steel, and exotic alloys, with full structural engineering capabilities.",
       image: "/images/fabrication/fabrication-02.webp",
       capabilities: [
-        "ABS, Lloyd's, and DNV certified welding procedures",
+        "ABS, Lloyd's, BVI and DNV amongst the IACS certfied welding procedures",
         "Structural analysis and design",
         "Weld inspection and testing",
         "Specialized welding for high-stress applications",
@@ -58,7 +62,7 @@ export const fabricationData = {
         "CNC machining services for high-precision components, ensuring exact specifications for critical parts used in marine applications.",
       image: "/images/fabrication/fabrication-04.webp",
       capabilities: [
-        "CNC milling and turning",
+        "Milling and turning",
         "Multi-axis machining for complex geometries",
         "Large capacity machining capabilities",
         "Precision tolerance machining",
@@ -111,33 +115,33 @@ export const fabricationData = {
         "Materials: carbon steel, stainless steel, aluminum",
       ],
     },
-    {
-      name: "CNC Water Jet Cutting System",
-      description:
-        "Ultra-high pressure water jet cutting system for precision cutting of various materials without thermal effects, ideal for specialized alloys.",
-      image:
-        "https://fibrefusion.com/wp-content/uploads/Driver-Waterjet-Cutting.jpg",
-      specifications: [
-        "Cutting area: 6m x 3m",
-        "Pressure: 90,000 PSI",
-        "Positioning accuracy: ±0.05mm",
-        "Materials: all metals, composites, ceramics",
-        "Thickness capacity: up to 200mm depending on material",
-      ],
-    },
-    {
-      name: "CNC Machining Center",
-      description:
-        "5-axis CNC machining center for complex component manufacturing with high precision and repeatability.",
-      image: "/images/img/cnc-machine.webp",
-      specifications: [
-        "Work envelope: 2m x 1m x 1m",
-        "5-axis simultaneous machining",
-        "Spindle speed: up to 15,000 RPM",
-        "Positioning accuracy: ±0.01mm",
-        "Tool capacity: 60 tools",
-      ],
-    },
+    // {
+    //   name: "CNC Water Jet Cutting System",
+    //   description:
+    //     "Ultra-high pressure water jet cutting system for precision cutting of various materials without thermal effects, ideal for specialized alloys.",
+    //   image:
+    //     "https://fibrefusion.com/wp-content/uploads/Driver-Waterjet-Cutting.jpg",
+    //   specifications: [
+    //     "Cutting area: 6m x 3m",
+    //     "Pressure: 90,000 PSI",
+    //     "Positioning accuracy: ±0.05mm",
+    //     "Materials: all metals, composites, ceramics",
+    //     "Thickness capacity: up to 200mm depending on material",
+    //   ],
+    // },
+    // {
+    //   name: "CNC Machining Center",
+    //   description:
+    //     "5-axis CNC machining center for complex component manufacturing with high precision and repeatability.",
+    //   image: "/images/img/cnc-machine.webp",
+    //   specifications: [
+    //     "Work envelope: 2m x 1m x 1m",
+    //     "5-axis simultaneous machining",
+    //     "Spindle speed: up to 15,000 RPM",
+    //     "Positioning accuracy: ±0.01mm",
+    //     "Tool capacity: 60 tools",
+    //   ],
+    // },
     {
       name: "Welding Systems",
       description:

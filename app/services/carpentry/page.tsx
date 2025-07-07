@@ -6,7 +6,7 @@ export default function CarpentryPage() {
   const pageData = {
     heroImage: carpentryData.heroImage,
     heroTitle: "Carpentry Services",
-    heroSubtitle: "Advanced metal finishing solutions for marine applications",
+    heroSubtitle: "Advanced solutions for marine applications",
     overview: carpentryData.overview,
     keyFeatures: carpentryData.keyFeatures,
     overviewImage: carpentryData.overviewImage,

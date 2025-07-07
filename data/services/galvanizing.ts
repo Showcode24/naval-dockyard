@@ -5,7 +5,6 @@ export const galvanizingData = {
   keyFeatures: [
     "Complete protection including edges, welds, and recessed areas",
     "Metallurgical bond that won't peel, flake, or chip like paint",
-    "50+ years of corrosion protection in marine environments",
     "Abrasion and impact resistance for demanding applications",
     "Environmentally sustainable and 100% recyclable coating",
     "No maintenance required after application",

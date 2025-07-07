@@ -52,13 +52,13 @@ export const navData = [
         key: "services-fabrication",
         title: "Fabrication & Engineering",
         href: "/services/fabrication",
-        description: "Custom metal fabrication and engineering solutions",
+        description: "Metal fabrication and engineering solutions",
       },
       {
         key: "services-architecture",
-        title: "Ship Design & Construction",
+        title: "Ship Design, Construction & Marine Engineering",
         href: "/services/naval-architecture",
-        description: "Expert ship design and construction services",
+        description: "Expert] ship design, construction and marine engineering",
       },
       {
         key: "services-vessel-construction",

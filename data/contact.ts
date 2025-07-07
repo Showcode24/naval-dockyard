@@ -10,7 +10,7 @@ export const contactData = {
     "Ship Repair & Maintenance",
     "Dry Docking & Vessel Overhauls",
     "Fabrication & Engineering",
-    "Ship Design & Construction & Marine Engineering",
+    "Ship Design, Construction & Marine Engineering & Marine Engineering",
     "Offshore & Oil & Gas Support",
     "Emergency Repairs",
     "Preventative Maintenance Programs",
