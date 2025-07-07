@@ -243,7 +243,7 @@ export default function Hero() {
                 initial={{ y: 50, opacity: 0 }}
                 animate={{
                   y: 0,
-                  opacity: 1,
+                  opacity: 0.8,
                   transition: {
                     duration: 0.6,
                     ease: [0.22, 1, 0.36, 1],

@@ -297,7 +297,7 @@ export default function HistoryPage() {
               style={{ transformStyle: "preserve-3d" }}
             >
               <Image
-                src="/images/img/history-today.webp"
+                src="/images/facilities/facilities-02.webp"
                 alt="Naval Dockyard Today"
                 width={600}
                 height={400}

@@ -9,7 +9,7 @@ import {
 
 export const facilitiesData = {
   overview:
-    "Naval Dockyard operates one of the most advanced ship repair and maintenance facilities on the East Coast. Our 75-acre waterfront complex includes multiple dry docks, fabrication shops, and specialized repair facilities equipped with state-of-the-art technology.",
+    "Naval Dockyard operates one of the most advanced ship repair and maintenance facilities on the West Coast. Our 75-acre waterfront complex includes multiple dry docks, fabrication workshops, and specialized repair facilities equipped with state-of-the-art technology.",
 
   highlights: [
     "75-acre waterfront facility with deep-water access.",
@@ -22,9 +22,9 @@ export const facilitiesData = {
 
   facilities: [
     {
-      title: "Main Graving Dock & Twin Dock",
+      title: "Main Graving Dock",
       description:
-        "Our largest dry docking facility, capable of handling vessels up to 180 meters in length. Suitable for naval destroyers, merchant tankers, and large container ships, the dock is engineered for precision, safety, and efficiency.",
+        "Our primary dry docking facility, designed to accommodate large vessels up to 180 meters in length. Ideal for naval destroyers, merchant tankers, and container ships, this dock ensures operational efficiency and safety.",
       image: "/images/img/dry-docking-2.webp",
       features: [
         "Computer-controlled pumping system for accurate docking.",
@@ -40,9 +40,28 @@ export const facilitiesData = {
       ],
     },
     {
+      title: "Twin Dock",
+      description:
+        "A facility mirroring the capabilities of the Main Graving Dock, offering additional capacity for simultaneous vessel servicing. Ideal for managing maintenance demands efficiently.",
+      image: "/images/img/dry-docking-2.webp",
+      features: [
+        "Parallel configuration for simultaneous operations.",
+        "Independent pumping and safety control systems.",
+        "Equipped for medium to large vessel maintenance.",
+        "Supports rapid turnaround with dedicated access lanes.",
+      ],
+      specs: [
+        "Length: 180m",
+        "Width: 24m",
+        "Depth: 12m",
+        "Load Capacity: 10,000 tons",
+      ],
+    },
+
+    {
       title: "Mechanical & Fabrication Workshop",
       description:
-        "A combined state-of-the-art mechanical and fabrication facility, offering high-precision work with steel, aluminum, and specialty alloys. It is equipped with modern machines and skilled professionals capable of fabricating complex components and delivering high-end engineering services.",
+        "A combined state-of-the-art mechanical and fabrication facility, offering high-precision work with steel, aluminum, and other alloys. It is equipped with modern machines and skilled professionals capable of fabricating complex components and delivering high-end engineering services.",
       image: "/images/facilities/heavy-engineering.JPG",
       features: [
         "Turning, Milling, Shaping, and Boring (vertical & horizontal).",

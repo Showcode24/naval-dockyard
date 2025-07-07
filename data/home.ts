@@ -46,7 +46,7 @@ export const statsData: StatItem[] = [
   },
   {
     value: 10,
-    label: "Civilian Vessels Completed",
+    label: "Merchant Vessels Completed",
     description: "Merchant vessels successfully serviced",
     icon: Anchor,
     link: "/portfolio/commercial",
@@ -66,8 +66,7 @@ export interface ServiceSummary {
 export const serviceSummaryData: ServiceSummary[] = [
   {
     title: "Ship Repair & Maintenance",
-    description:
-      "Comprehensive repair services for naval and merchant vessels",
+    description: "Comprehensive repair services for naval and merchant vessels",
     extendedDescription:
       "Our ship repair and maintenance services cover everything from hull repairs to complex propulsion system servicing for both military and merchant vessels.",
     image: "/images/img/ship-repair.webp",
@@ -288,12 +287,12 @@ export const heroSlidesData = [
     primaryCTALink: "/contact",
     secondaryCTA: "Explore Services",
     secondaryCTALink: "/services",
-    image: "/hero.jpg",
+    image: "/images/img/main_hero.JPG",
   },
   {
     headline: "State-of-the-Art Dry Docking Facilities",
     subheadline:
-      "Our modern facilities can accommodate vessels of all sizes, ensuring efficient and timely maintenance and repairs.",
+      "Our modern facilities can accommodate vessels of all types, ensuring efficient and timely maintenance and repairs.",
     primaryCTA: "Schedule Inspection",
     primaryCTALink: "/schedule",
     secondaryCTA: "View Facilities",
