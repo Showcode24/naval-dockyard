@@ -144,7 +144,7 @@ export default function Hero() {
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}
     >
-      {/* Background image with parallax effect */}
+      {/* Background Image with parallax effect */}
       <AnimatePresence initial={false} mode="wait">
         <motion.div
           key={`bg-${currentSlide}`}
