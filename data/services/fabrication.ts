@@ -3,11 +3,7 @@ export const fabricationData = {
     "Our fabrication and engineering team specializes in metal fabrication and engineering solutions for marine applications. We combine traditional craftsmanship with advanced technology to deliver precision components for any vessel type, from small parts to large structural elements.",
 
   keyFeatures: [
-<<<<<<< HEAD
-    "Comprehensive metal fabrication capabilities for steel, aluminum, and other alloys",
-=======
     "Comprehensive metal fabrication capabilities for steel, aluminum, and special alloys",
->>>>>>> 9bb25e5a876e3b89f2cbbaca77db91ed9fbbe6d1
     "Advanced CNC cutting and machining equipment for precision manufacturing",
     "Certified welding for all marine applications and materials",
     "Custom design and engineering services for specialized components",
