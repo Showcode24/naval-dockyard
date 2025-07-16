@@ -6,9 +6,9 @@ export const carpentryData = {
   qualityImage:
     "https://www.rmmarine.it/wp-content/uploads/2020/12/Sea-water-intake-RM-Marine-Carpentry.jpg",
   overview:
-    "Our Carpentry & Furniture Works provide custom woodworking solutions for maritime and merchant applications. From vessel interiors to custom furniture, our skilled craftsmen combine traditional woodworking techniques with modern technology to create beautiful, functional, and durable wooden components and furnishings.",
+    "Our Carpentry & Furniture Works provide customized woodworking solutions for maritime and merchant applications. From vessel interiors to custom furniture, our skilled craftsmen combine traditional woodworking techniques with modern technology to create beautiful, functional, and durable wooden components and furnishings.",
   keyFeatures: [
-    "Custom design and fabrication capabilities",
+    "Customized design and fabrication capabilities",
     "Marine-grade materials and finishes",
     "Traditional and modern woodworking techniques",
     "Comprehensive interior outfitting services",
@@ -22,14 +22,14 @@ export const carpentryData = {
       image:
         "https://img.freepik.com/premium-photo/african-american-carpenter-drills-piece-wood-carpentry-workshop_720544-564.jpg",
       capabilities: [
-        "Custom cabinetry and built-ins",
+        "Customized cabinetry and built-ins",
         "Teak decking and trim work",
         "Helm stations and navigation consoles",
         "Interior paneling and ceiling systems",
       ],
     },
     {
-      title: "Custom Furniture",
+      title: "Customized Furniture",
       description:
         "Design and fabrication of custom furniture pieces for maritime and merchant applications.",
       image:
@@ -59,7 +59,7 @@ export const carpentryData = {
     {
       title: "Design Consultation",
       description:
-        "Collaborative design process to develop custom woodworking solutions that meet your specific needs.",
+        "Collaborative design process to develop customized woodworking solutions that meet your specific needs.",
     },
     {
       title: "Material Selection",

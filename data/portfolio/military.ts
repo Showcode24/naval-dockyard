@@ -43,19 +43,19 @@ export const militaryProjectsData = {
       duration: "16 months",
       year: 2016,
     },
-    {
-      id: "mil-004",
-      title: "Support to Federal Ministry of Agriculture",
-      description:
-        "NDL constructed six Glass Reinforced Plastic (GRP) boats for the Federal Ministry of Agriculture to improve inland waterway and coastal agricultural logistics.",
-      image:
-        "https://nationalwire.com.ng/wp-content/uploads/2023/08/IMG-20230817-WA0069.jpg",
-      category: "construction",
-      tags: ["GRP Boats", "Inter-agency Support", "Agricultural Logistics"],
-      client: "Federal Ministry of Agriculture",
-      duration: "3 months",
-      year: 2023,
-    },
+    // {
+    //   id: "mil-004",
+    //   title: "Support to Federal Ministry of Agriculture",
+    //   description:
+    //     "NDL constructed six Glass Reinforced Plastic (GRP) boats for the Federal Ministry of Agriculture to improve inland waterway and coastal agricultural logistics.",
+    //   image:
+    //     "https://nationalwire.com.ng/wp-content/uploads/2023/08/IMG-20230817-WA0069.jpg",
+    //   category: "construction",
+    //   tags: ["GRP Boats", "Inter-agency Support", "Agricultural Logistics"],
+    //   client: "Federal Ministry of Agriculture",
+    //   duration: "3 months",
+    //   year: 2023,
+    // },
     {
       id: "mil-005",
       title: "Repair of NIMASA Patrol Vessels",
@@ -108,25 +108,25 @@ export const militaryProjectsData = {
       duration: "Ongoing",
       year: 2023,
     },
-    {
-      id: "mil-009",
-      title: "Upgrades to Naval Dockyard Facilities",
-      description:
-        "To support its expanding role, NDL has continually upgraded its dockyard facilities, including CNC workshops, secured ship sheds, and modular build zones, aligning with global shipbuilding standards.",
-      image:
-        "https://www.dormanlongeng.com/wp-content/uploads/2024/06/0048-scaled.jpg",
-      category: "infrastructure",
-      tags: ["Facility Upgrade", "Shipyard Modernization", "Naval Support"],
-      client: "Naval Dockyard Limited",
-      duration: "Multi-year",
-      year: 2022,
-    },
+    // {
+    //   id: "mil-009",
+    //   title: "Upgrades to Naval Dockyard Facilities",
+    //   description:
+    //     "To support its expanding role, NDL has continually upgraded its dockyard facilities, including CNC workshops, secured ship sheds, and modular build zones, aligning with global shipbuilding standards.",
+    //   image:
+    //     "https://www.dormanlongeng.com/wp-content/uploads/2024/06/0048-scaled.jpg",
+    //   category: "infrastructure",
+    //   tags: ["Facility Upgrade", "Shipyard Modernization", "Naval Support"],
+    //   client: "Naval Dockyard Limited",
+    //   duration: "Multi-year",
+    //   year: 2022,
+    // },
   ],
 
   featuredCase: {
     title: "Commissioning of NNS OJI– Third-Generation Indigenous Warship",
     description:
-      "The commissioning of NNS OJI marked a major milestone in Nigeria's maritime self-sufficiency. Built entirely by Naval Dockyard engineers, it boasts advanced firepower, navigation, and durability. The project exemplifies NDL's expertise and dedication to homegrown naval excellence.",
+      "The commissioning of NNS OJI marked a major milestone in Nigeria's maritime self-sufficiency. Built entirely by Naval Dockyard engineers, it boasts advanced firepower, navigation, and durability. The project exemplifies NDL's expertise and dedication to homegrown naval excellence. The ship is deployed for patrol operations in Nigerian maritime space and other naval engagements.",
     image:
       "https://defence.gov.ng/wp-content/uploads/2021/12/Commissioning-of-Ships-5.jpeg",
     category: "Indigenous Warship Construction",

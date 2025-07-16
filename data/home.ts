@@ -146,7 +146,7 @@ export const serviceSummaryData: ServiceSummary[] = [
       "Copper, nickel & chrome plating",
       "Precious metal plating (gold, silver)",
       "Corrosion-resistant coatings",
-      "Custom specifications for marine environments",
+      "Customized specifications for marine environments",
     ],
   },
   {

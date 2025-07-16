@@ -117,7 +117,7 @@ export const facilitiesData = {
     {
       title: "Carpentry Workshop",
       description:
-        "Well-equipped carpentry facility for joinery and refurbishing of wooden decks, deckheads, offices, and vessel interiors. Staffed with craftsmen and architects for custom projects.",
+        "Well-equipped carpentry facility for joinery and refurbishing of wooden decks, deckheads, offices, and vessel interiors. Staffed with craftsmen and architects for customized projects.",
       image: "/images/facilities/carpentry-facility.JPG",
       features: [
         "Sawmill with overhead crane.",

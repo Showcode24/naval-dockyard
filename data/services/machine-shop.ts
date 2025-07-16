@@ -1,6 +1,6 @@
 export const machineShopData = {
   overview:
-    "Our Machine Shop & Foundry Services provide comprehensive metal fabrication, machining, and casting solutions for maritime and industrial applications. With state-of-the-art equipment and skilled craftsmen, we deliver precision components and custom fabrications to meet your exact specifications.",
+    "Our Machine Shop & Foundry Services provide comprehensive metal fabrication, machining, and casting solutions for maritime and industrial applications. With state-of-the-art equipment and skilled craftsmen, we deliver precision components and customized fabrications to meet your exact specifications.",
   keyFeatures: [
     "Advanced CNC machining capabilities",
     "Comprehensive metal casting and foundry services",
@@ -25,7 +25,7 @@ export const machineShopData = {
     {
       title: "Foundry Services",
       description:
-        "Comprehensive metal casting services for the production of custom components in various alloys.",
+        "Comprehensive metal casting services for the production of customized components in various alloys.",
       image:
         "https://www.kaytek.es/wp-content/uploads/2022/02/fundicion-vizcaya.jpg",
       capabilities: [

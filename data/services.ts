@@ -154,7 +154,7 @@ export const serviceData = {
             "Specialized electroplating solutions designed specifically for the marine environment, providing maximum protection against saltwater corrosion.",
         },
         {
-          title: "Custom Specifications for Marine Environments",
+          title: "Customized Specifications for Marine Environments",
           description:
             "Tailored electroplating services to meet specific requirements for thickness, hardness, and performance in challenging marine conditions.",
         },

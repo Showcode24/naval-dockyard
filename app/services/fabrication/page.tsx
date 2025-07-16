@@ -496,7 +496,7 @@ export default function FabricationPage() {
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
           >
-            Custom Fabrication Projects
+            Customized Fabrication Projects
           </motion.h2>
           <motion.p
             className="text-lg mb-8 max-w-2xl mx-auto"

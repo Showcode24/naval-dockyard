@@ -23,7 +23,7 @@ export const motorRewindingData = {
         "https://media.istockphoto.com/id/910154416/photo/rewinding-an-electric-motor-african-man-at-work.jpg?s=612x612&w=0&k=20&c=Jaj6BiEjRrcm6xf_H8qOQqWgmp-qMuRan-w8cGzyzDI=",
       capabilities: [
         "Stator and rotor rewinding",
-        "Custom coil manufacturing",
+        "Customized coil manufacturing",
         "Insulation system upgrades",
         "Vacuum pressure impregnation (VPI)",
       ],
