@@ -43,7 +43,7 @@ export const facilitiesData = {
       title: "Twin Dock",
       description:
         "A facility mirroring the capabilities of the Main Graving Dock, offering additional capacity for simultaneous vessel servicing. Ideal for managing maintenance demands efficiently.",
-      image: "/images/img/dry-docking-2.webp",
+      image: "/images/img/twin-dock.JPG",
       features: [
         "Parallel configuration for simultaneous operations.",
         "Independent pumping and safety control systems.",
