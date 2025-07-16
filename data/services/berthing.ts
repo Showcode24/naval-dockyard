@@ -16,14 +16,14 @@ export const berthingData = {
     "Minimum of 250m",
   ],
   // Adding overview image from existing images
-  overviewImage: "/images/commercial/mv-stark/mc-stark-02.jpg",
+  overviewImage: "/images/img/Berthing3.JPG",
 
   services: [
     {
       title: "Vessel Berthing",
       description:
         "Secure berthing facilities for merchant vessels, naval ships, and specialized watercraft.",
-      image: "/images/commercial/mv-stark/mc-stark-05.jpg",
+      image: "/images/img/Berthing.JPG",
       capabilities: [
         "Deep water berths for large vessels",
         "Alongside berthing with modern fendering",
@@ -35,7 +35,7 @@ export const berthingData = {
       title: "Jetty Operations",
       description:
         "Comprehensive jetty services including cargo handling, vessel servicing, and crew support.",
-      image: "/images/commercial/mv-stark/mc-stark-01.jpg",
+      image: "/images/img/Berthing1.JPG",
       capabilities: [
         "Cargo loading and unloading",
         "Bunkering services",
@@ -47,7 +47,7 @@ export const berthingData = {
       title: "Support Services",
       description:
         "Integrated support services for berthed vessels, including technical assistance and logistics support.",
-      image: "/images/commercial/mv-stark/mc-stark-02.jpg",
+      image: "/images/img/Berthing3.JPG",
       capabilities: [
         "Shore power connections",
         "Technical support and maintenance",
