@@ -2,7 +2,7 @@ export const carpentryData = {
   heroImage:
     "/images/facilities/carpentry-facility.JPG",
   overviewImage:
-    "/images/img/electrical-repair.jpg",
+    "/images/carpentry/carpentry1.jpg",
   qualityImage:
     "/images/carpentry/carpentry2.jpg",
   overview:
