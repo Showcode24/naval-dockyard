@@ -27,7 +27,7 @@ export const boatConstructionData = {
       title: "Barge Construction",
       description:
         "Fabrication of barges and floating platforms for cargo transport, work platforms, and specialized applications.",
-      image: "/images/barge/barge-04.webp",
+      image: "/images/barge/barge-06.webp",
       capabilities: [
         "Deck cargo barges",
         "Liquid cargo barges",
@@ -39,7 +39,7 @@ export const boatConstructionData = {
       title: "Vessel Outfitting",
       description:
         "Comprehensive outfitting services including mechanical systems, electrical systems, and interior accommodations.",
-      image: "/images/barge/barge-06.webp",
+      image: "/images/barge/barge-04.webp",
       capabilities: [
         "Propulsion system installation",
         "Electrical and control systems",
@@ -95,7 +95,7 @@ export const boatConstructionData = {
       },
     ],
   },
-  qualityImage: "/images/barge/barge-01.webp",
+  qualityImage: "/images/barge/GRP.JPG",
   emergencyServices:
     "We offer expedited vessel repair and modification services for urgent operational needs. Our skilled team can provide rapid response to address critical issues and minimize downtime for your fleet.",
   emergencyPhone: "+234 913 9381 685",

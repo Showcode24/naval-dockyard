@@ -277,14 +277,14 @@ export default function MachineShopPage() {
                     boxShadow: "0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)",
                   }}
                 >
-                  <div className="relative h-48">
+                  {/* <div className="relative h-48">
                     <Image
                       src={service.image || `/images/img/machine-shop-${index + 1}.webp`}
                       alt={service.title}
                       fill
                       className="object-cover"
                     />
-                  </div>
+                  </div> */}
                   <div className="p-6 flex-grow">
                     <h3 className="text-xl font-bold mb-3">{service.title}</h3>
                     <p className="text-muted-foreground mb-4">{service.description}</p>

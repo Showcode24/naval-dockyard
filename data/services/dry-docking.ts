@@ -30,7 +30,7 @@ export const dryDockingData = {
       title: "Hull Cleaning & Surface Preparation",
       description:
         "Thorough cleaning and preparation of hull surfaces for inspection and coating application, using environmentally responsible methods.",
-      image: "/images/dry-docking/dry-dock-04.webp",
+      image: "/images/img/SandBlasting.JPG",
       capabilities: [
         "High-pressure water blasting",
         "Abrasive blasting with various media types",
@@ -43,7 +43,7 @@ export const dryDockingData = {
       title: "Hull Coating & Painting",
       description:
         "Application of marine-grade coating systems to protect hull surfaces from corrosion and marine growth, improving vessel performance and longevity.",
-      image: "/images/dry-docking/dry-dock-05.webp",
+      image: "/images/img/painting (1).jpg",
       capabilities: [
         "Application of anti-corrosion coating systems",
         "Anti-fouling coating application",
@@ -56,7 +56,7 @@ export const dryDockingData = {
       title: "Underwater Equipment Servicing",
       description:
         "Maintenance and repair of underwater equipment including propellers, rudders, thrusters, and sea chests while the vessel is in dry dock.",
-      image: "/images/dry-docking/dry-dock-06.webp",
+      image: "/images/img/painting (1).jpg",
       capabilities: [
         "Propeller removal, repair, and installation",
         "Rudder and steering gear maintenance",
