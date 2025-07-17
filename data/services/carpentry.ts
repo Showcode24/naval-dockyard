@@ -1,10 +1,10 @@
 export const carpentryData = {
   heroImage:
-    "https://img.freepik.com/premium-photo/african-american-carpenter-drills-piece-wood-carpentry-workshop_720544-564.jpg",
+    "/images/facilities/carpentry-facility.JPG",
   overviewImage:
-    "https://media.defense.gov/2017/Aug/14/2001792565/-1/-1/0/170811-M-UA291-0042D.JPG",
+    "/images/img/electrical-repair.jpg",
   qualityImage:
-    "https://www.rmmarine.it/wp-content/uploads/2020/12/Sea-water-intake-RM-Marine-Carpentry.jpg",
+    "/images/carpentry/carpentry2.jpg",
   overview:
     "Our Carpentry & Furniture Works provide customized woodworking solutions for maritime and merchant applications. From vessel interiors to custom furniture, our skilled craftsmen combine traditional woodworking techniques with modern technology to create beautiful, functional, and durable wooden components and furnishings.",
   keyFeatures: [
@@ -20,7 +20,7 @@ export const carpentryData = {
       description:
         "Specialized woodworking services for vessels, including interior outfitting, cabinetry, and structural components.",
       image:
-        "https://img.freepik.com/premium-photo/african-american-carpenter-drills-piece-wood-carpentry-workshop_720544-564.jpg",
+        "/images/carpentry/carpentry-one.JPG",
       capabilities: [
         "Customized cabinetry and built-ins",
         "Teak decking and trim work",
@@ -33,7 +33,7 @@ export const carpentryData = {
       description:
         "Design and fabrication of custom furniture pieces for maritime and merchant applications.",
       image:
-        "https://media.defense.gov/2017/Aug/14/2001792565/-1/-1/0/170811-M-UA291-0042D.JPG",
+        "/images/carpentry/carpentry-two.JPG",
       capabilities: [
         "Fixed and freestanding furniture",
         "Ergonomic designs for marine environments",
@@ -46,7 +46,7 @@ export const carpentryData = {
       description:
         "Expert repair and restoration services for wooden components, antique furniture, and historic vessels.",
       image:
-        "https://www.rmmarine.it/wp-content/uploads/2020/12/Sea-water-intake-RM-Marine-Carpentry.jpg",
+        "/images/carpentry/carpentry-three.JPG",
       capabilities: [
         "Structural wood repairs",
         "Finish restoration and refinishing",
