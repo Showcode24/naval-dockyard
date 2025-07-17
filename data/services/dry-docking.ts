@@ -69,7 +69,7 @@ export const dryDockingData = {
       title: "Hull Structural Repairs",
       description:
         "Comprehensive structural repairs to vessel hulls, including steel replacement, crack repairs, and reinforcement of critical areas.",
-      image: "/images/dry-docking/dry-dock-07.webp",
+      image: "/images/dry-docking/HallRepair.JPG",
       capabilities: [
         "Steel plate replacement and insert installation",
         "Weld crack detection and repair",
