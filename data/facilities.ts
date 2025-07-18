@@ -82,7 +82,7 @@ export const facilitiesData = {
     {
       title: "Electrical Workshop",
       description:
-        "This workshop provides high-quality services including electric motor and alternator rewinding, electrical installations, and repairs of communication and navigation equipment. Staffed with skilled technicians, it handles diagnostics and precision repairs efficiently.",
+        "This workshop provides high-quality services including electric motor and alternator rewinding, electrical installations. Staffed with skilled technicians, it handles diagnostics and precision repairs efficiently.",
       image: "/images/img/electrical-repair.jpg",
       features: [
         "Electric motor rewinding up to 1000kW.",

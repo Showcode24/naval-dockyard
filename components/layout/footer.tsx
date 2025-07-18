@@ -14,7 +14,7 @@ export default function Footer() {
               engineering services for naval and merchant vessels.
             </p>
             <div className="flex space-x-4">
-              <a href="https://www.facebook.com/NavalDockYardLimited/" className="hover:text-accent transition-colors">
+              <a href="https://www.facebook.com/profile.php?id=61574739467124&_rdc=2&_rdr#" className="hover:text-accent transition-colors">
                 <Facebook className="h-5 w-5" />
               </a>
               <a href="https://x.com/navaldockyard01" className="hover:text-accent transition-colors">

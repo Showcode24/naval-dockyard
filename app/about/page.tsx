@@ -6,7 +6,7 @@ import { aboutData } from "@/data/about"
 export default function AboutPage() {
   return (
     <>
-      <section className="pt-32 pb-16 page-header text-white">
+      {/* <section className="pt-32 pb-16 page-header text-white">
         <div className="container mx-auto page-header-content">
           <div className="max-w-3xl">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">About Naval Dockyard</h1>
@@ -15,7 +15,7 @@ export default function AboutPage() {
             </p>
           </div>
         </div>
-      </section>
+      </section> */}
 
       <section className="py-16 md:py-24">
         <div className="container mx-auto px-4">

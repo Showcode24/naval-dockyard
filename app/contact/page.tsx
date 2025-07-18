@@ -180,14 +180,14 @@ export default function ContactPage() {
                   <div className="space-y-6">
                     <div className="flex items-start space-x-4">
                       <Ship className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
-                      <div>
+                      {/* <div>
                         <h3 className="font-medium">Services We Quote</h3>
                         <ul className="text-muted-foreground text-sm mt-1 space-y-1">
                           {contactData.serviceTypes.slice(0, 5).map((service, index) => (
                             <li key={index}>• {service}</li>
                           ))}
                         </ul>
-                      </div>
+                      </div> */}
                     </div>
 
                     <div className="flex items-start space-x-4">
@@ -712,7 +712,7 @@ export default function ContactPage() {
               <p className="text-muted-foreground mb-4">
                 Naval Dockyard Limited
                 <br />
-                Ahmadu Bello Wy, Victoria Island
+                Ahmadu Bello Way, Victoria Island
                 <br />
                 Lagos, Nigeria
               </p>
@@ -721,7 +721,7 @@ export default function ContactPage() {
                 support.
               </p>
             </div>
-            <div className="bg-background p-6 rounded-lg shadow-md border border-border">
+            {/* <div className="bg-background p-6 rounded-lg shadow-md border border-border">
               <h3 className="text-xl font-bold mb-4">Technical Services</h3>
               <p className="text-muted-foreground mb-4">
                 Naval Dockyard Annex
@@ -747,7 +747,7 @@ export default function ContactPage() {
                 Hosts naval architects, marine engineers, and project planning teams for shipbuilding and design
                 projects.
               </p>
-            </div>
+            </div> */}
           </div>
         </div>
       </section>
