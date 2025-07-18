@@ -25,6 +25,7 @@ interface FormState {
   company: string
   serviceType: string
   vesselType: string
+  vesselLocation: string
   projectTimeline: string
   message: string
   projectId: string
@@ -43,6 +44,7 @@ export default function ContactPage() {
     company: "",
     serviceType: "",
     vesselType: "",
+    vesselLocation: "",
     projectTimeline: "",
     message: "",
     projectId: "",
@@ -75,7 +77,7 @@ export default function ContactPage() {
     setError("")
 
     try {
-      const { name, email, phone, company, serviceType, vesselType, projectTimeline, message } = formState
+      const { name, email, phone, company, serviceType, vesselType, vesselLocation, projectTimeline, message } = formState
 
       //  Step 1: Save to Firestore (instead of Supabase)
       await addDoc(collection(db, "quote_requests"), {
@@ -85,6 +87,7 @@ export default function ContactPage() {
         company,
         service_type: serviceType,
         vessel_type: vesselType,
+        vessel_location: vesselLocation,
         project_timeline: projectTimeline,
         message,
         projectId: formState.projectId,
@@ -127,6 +130,7 @@ export default function ContactPage() {
         company: "",
         serviceType: "",
         vesselType: "",
+        vesselLocation: "",
         projectTimeline: "",
         message: "",
         projectId: "",
@@ -329,7 +333,17 @@ export default function ContactPage() {
                             </Select>
                           </div>
                         </div>
-
+                                                  <div className="space-y-2">
+                            <Label htmlFor="phone">Vessel Location*</Label>
+                            <Input
+                              id="vesselLocation"
+                              name="vesselLocation"
+                              value={formState.vesselLocation}
+                              onChange={handleChange}
+                              placeholder="Enter your Vessel's location"
+                              required
+                            />
+                          </div>
                         <div className="space-y-2">
                           <Label htmlFor="projectTimeline">Project Timeline*</Label>
                           <Select
