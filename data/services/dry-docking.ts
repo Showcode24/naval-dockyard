@@ -3,7 +3,7 @@ export const dryDockingData = {
     "Naval Dockyard operates state-of-the-art dry dock facilities capable of accommodating vessels of various sizes, from small patrol boats to large merchant ships. Our comprehensive dry docking services include vessel inspection, hull cleaning and painting, propulsion system maintenance, and complete vessel overhauls.",
 
   keyFeatures: [
-    "Dock can accommodate vessels up to 170 meters in length and 10,000 tons in capacity",
+    "Dock can accommodate vessels up to 180 meters in length and 10,000 tons in capacity",
     "Advanced docking and undocking procedures ensuring vessel safety",
     "Comprehensive hull inspection, cleaning, and coating services",
     "Complete vessel overhaul capabilities",
@@ -19,7 +19,7 @@ export const dryDockingData = {
         "Safe and efficient docking and undocking procedures for vessels of all sizes, with precise control and monitoring throughout the process.",
       image: "/images/dry-docking/dry-dock-03.webp",
       capabilities: [
-        "Eficient pumping systems and water level management",
+        "Efficient pumping systems and water level management",
         "Experienced docking masters overseeing all operations",
         "Block arrangements for various hull configurations",
         "Comprehensive pre-docking surveys and planning",
@@ -103,7 +103,7 @@ export const dryDockingData = {
         "Length: 180 meters",
         "Width: 24 meters",
         "Depth: 12 meters",
-        "Lifting capacity: 10,000 tons",
+        "Tonnage: 10,000 tons",
       ],
       capabilities: [
         "Naval vessels up to destroyer class",
@@ -120,8 +120,8 @@ export const dryDockingData = {
       specifications: [
         "Length: 50 meters",
         "Width: 15 meters",
-        "Lifting capacity: 200 tons",
-        "Submergence depth: 12 meters",
+        "Tonnage: 250 tons",
+        "Depth: 6 meters",
       ],
       capabilities: [
         "Small-Medium-sized merchant vessels",

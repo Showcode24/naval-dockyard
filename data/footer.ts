@@ -9,10 +9,10 @@ export const footerLinks = {
   ],
   services: [
     { label: "Ship Repair & Maintenance", href: "/services/ship-repair" },
-    { label: "Dry Docking & Vessel Overhauls", href: "/services/dry-docking" },
+    { label: "Dry Docking", href: "/services/dry-docking" },
     { label: "Fabrication & Engineering", href: "/services/fabrication" },
     {
-      label: "Ship Design, Construction & Marine Engineering",
+      label: "Ship Design & Construction",
       href: "/services/naval-architecture",
     },
     // { label: "Offshore Support", href: "/services/offshore-support" },

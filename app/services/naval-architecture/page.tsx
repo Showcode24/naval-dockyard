@@ -153,7 +153,7 @@ export default function NavalArchitecturePage() {
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6, delay: 0.2 }}
             >
-              Ship Design, Construction & Marine Engineering & Marine Engineering
+              Ship Design & Construction
             </motion.h1>
             <motion.p
               className="text-xl text-gray-300"

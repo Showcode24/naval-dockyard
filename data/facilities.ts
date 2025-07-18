@@ -10,7 +10,7 @@ import {
 
 export const facilitiesData = {
   overview:
-    "Naval Dockyard operates one of the most advanced ship repair and maintenance facilities on the West Coast. Our 75-acre waterfront complex includes multiple dry docks, fabrication workshops, and specialized repair facilities equipped with state-of-the-art technology.",
+    "Naval Dockyard Limited operates one of the most advanced ship repair and maintenance facilities in West Africa. Our 75-acre waterfront complex includes multiple dry docks, fabrication workshops, and specialized repair facilities equipped with state-of-the-art technology.",
 
   highlights: [
     "75-acre waterfront facility with deep-water access.",
@@ -52,10 +52,10 @@ export const facilitiesData = {
         "Supports rapid turnaround with dedicated access lanes.",
       ],
       specs: [
-        "Length: 180m",
-        "Width: 24m",
-        "Depth: 12m",
-        "Load Capacity: 10,000 tons",
+        "Length: 50m",
+        "Width: 15m",
+        "Depth: 6m",
+        "Tonnage: 250 tons",
       ],
     },
 
@@ -68,7 +68,6 @@ export const facilitiesData = {
         "Turning, Milling, Shaping, and Boring (vertical & horizontal).",
         "Precision grinding for cylindrical surfaces.",
         "16m & 6m Lathe machines.",
-        "Computer-controlled shaping machines.",
         "Heavy engineering bays and certified electrical/mechanical sections.",
         "Automobile and electroplating divisions.",
         "Integrated foundry and galvanizing units.",
@@ -81,18 +80,18 @@ export const facilitiesData = {
       ],
     },
     {
-      title: "Electrical Electronics Workshop",
+      title: "Electrical Workshop",
       description:
-        "This workshop provides high-quality services including electric motor rewinding, electrical installations, and repairs of communication and navigation equipment. Staffed with skilled technicians, it handles diagnostics and precision repairs efficiently.",
+        "This workshop provides high-quality services including electric motor and alternator rewinding, electrical installations, and repairs of communication and navigation equipment. Staffed with skilled technicians, it handles diagnostics and precision repairs efficiently.",
       image: "/images/img/electrical-repair.jpg",
       features: [
-        "Electric motor rewinding over 400kW.",
+        "Electric motor rewinding up to 1000kW.",
         "Electrical installation and diagnostics.",
         "Repair of radar, echo sounders, EMLogs, and radios.",
         "General electronics and precision equipment servicing.",
       ],
       specs: [
-        "Rewinding Capacity: >400kW",
+        "Rewinding Capacity: Up to 1000kW",
         "Supported Systems: Communication, Navigation, Diagnostics",
         "Service Type: Installation, Repair, Diagnosis",
       ],
@@ -117,7 +116,7 @@ export const facilitiesData = {
     {
       title: "Carpentry Workshop",
       description:
-        "Well-equipped carpentry facility for joinery and refurbishing of wooden decks, deckheads, offices, and vessel interiors. Staffed with craftsmen and architects for customized projects.",
+        "Well-equipped carpentry facility for joinery and refurbishing of wooden decks, deckheads, offices, and vessel interiors. Staffed with competent craftsmen with delivery of customized projects.",
       image: "/images/facilities/carpentry-facility.JPG",
       features: [
         "Sawmill with overhead crane.",
@@ -188,7 +187,7 @@ export const facilitiesData = {
       description:
         "Fleet of mobile and fixed cranes for handling heavy components throughout the facility.",
       capabilities:
-        "Lifting capacity up to 300 tons, precision placement within 5mm.",
+        "Tonnage up to 300 tons, precision placement within 5mm.",
       icon: Crane,
     },
     {

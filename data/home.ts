@@ -31,7 +31,7 @@ export interface StatItem {
 
 export const statsData: StatItem[] = [
   {
-    value: 24,
+    value: 27,
     label: "Ships Serviced Annually",
     description: "Naval and merchant vessels maintained each year",
     icon: Ship,
@@ -79,17 +79,16 @@ export const serviceSummaryData: ServiceSummary[] = [
     ],
   },
   {
-    title: "Dry Docking & Vessel Overhauls",
-    description: "Complete vessel overhauls and dry docking services",
+    title: "Dry Docking",
+    description: "Complete dry docking services",
     extendedDescription:
-      "With advanced dry dock facilities, we provide full docking services for vessels of various sizes operating in West African waters.",
+      "With advanced dry dock facilities, we provide full docking services for vessels of various sizes operating by International Association of Classification Societies and International Maritime Organization in compliance with their regulations.",
     image: "/images/img/dry-docking.webp",
     icon: Droplets,
     features: [
       "Full docking & undocking services",
       "Blasting & painting",
       "Hull protection & anti-fouling coating",
-      "Complete vessel overhauls",
     ],
   },
   {
@@ -271,7 +270,7 @@ export const clientsData: Client[] = [
 export const ctaData = {
   headline: "Ready to Ensure Your Vessel's Peak Performance?",
   description:
-    "From routine maintenance to complete overhauls, our expert team is ready to keep your fleet operating at its best in West African waters.",
+    "From routine maintenance to complete overhauls, our expert team is ready to keep your fleet operating at its best.",
   primaryButtonText: "Request a Quote",
   primaryButtonLink: "/contact",
   secondaryButtonText: "Learn More",
@@ -296,7 +295,7 @@ export const heroSlidesData = [
     primaryCTA: "Schedule Inspection",
     primaryCTALink: "/schedule",
     secondaryCTA: "View Facilities",
-    secondaryCTALink: "/facilities",
+    secondaryCTALink: "/about/facilities",
     image: "/images/img/facilities.webp",
   },
   {
@@ -304,9 +303,9 @@ export const heroSlidesData = [
     subheadline:
       "Our highly skilled engineers and technicians bring decades of experience to every project, ensuring the highest quality standards.",
     primaryCTA: "Meet Our Team",
-    primaryCTALink: "/team",
+    primaryCTALink: "/about/leadership",
     secondaryCTA: "Our Expertise",
-    secondaryCTALink: "/expertise",
+    secondaryCTALink: "/services",
     image: "/images/img/team.webp",
   },
 ];

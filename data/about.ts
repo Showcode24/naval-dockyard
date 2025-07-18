@@ -25,7 +25,7 @@ export const aboutData = {
     {
       title: "Merchant Maritime",
       description:
-        "Our merchant clients include major shipping companies operating in West African waters, requiring regular maintenance and repair for their vessels.",
+        "Our merchant clients include major shipping companies operating globally, requiring regular maintenance and repair for their vessels.",
       icon: Anchor,
     },
     {
@@ -46,7 +46,7 @@ export const aboutData = {
     {
       title: "Strategic Facilities",
       description:
-        "Our strategically located dockyard facilities can accommodate vessels of various sizes, from small patrol boats to merchant cargo ships operating in West African waters.",
+        "Our strategically located dockyard facilities can accommodate vessels of various sizes, from small patrol boats to merchant cargo ships.",
       icon: Wrench,
     },
     {
