@@ -34,7 +34,7 @@ export default function Footer() {
                 <span>info@navaldockyardltd.com</span>
               </li>
             </ul>
-            <div className="flex space-x-4 mt-2">
+            <div className="flex space-x-4 mt-8">
               <a
                 href="https://www.facebook.com/profile.php?id=61574739467124&_rdc=2&_rdr#"
                 className="hover:text-accent transition-colors"
@@ -77,8 +77,24 @@ export default function Footer() {
 
           <div>
             <h3 className="text-xl font-bold mb-4">Services</h3>
-            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-y-3 gap-x-6">
+            <ul className="gap-y-3">
               {footerLinks.services.map((link, index) => (
+                <li key={index}>
+                  <Link
+                    href={link.href}
+                    className="hover:text-accent transition-colors inline-block"
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+                    <div>
+            <h3 className="text-xl font-bold mb-4">Services</h3>
+            <ul className="gap-y-3">
+              {footerLinks.services2.map((link, index) => (
                 <li key={index}>
                   <Link
                     href={link.href}
