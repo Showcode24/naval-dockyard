@@ -37,7 +37,7 @@ export const facilitiesData = {
         "Length: 180m",
         "Width: 24m",
         "Depth: 12m",
-        "Load Capacity: 10,000 tons",
+        "Tonnage: 10,000 tons",
       ],
     },
     {
@@ -85,14 +85,12 @@ export const facilitiesData = {
         "This workshop provides high-quality services including electric motor and alternator rewinding, electrical installations. Staffed with skilled technicians, it handles diagnostics and precision repairs efficiently.",
       image: "/images/img/electrical-repair.jpg",
       features: [
-        "Electric motor rewinding up to 1000kW.",
+        "Electric motor and alternator rewinding up to 1000kW.",
         "Electrical installation and diagnostics.",
-        "Repair of radar, echo sounders, EMLogs, and radios.",
-        "General electronics and precision equipment servicing.",
+        "General precision equipment servicing.",
       ],
       specs: [
         "Rewinding Capacity: Up to 1000kW",
-        "Supported Systems: Communication, Navigation, Diagnostics",
         "Service Type: Installation, Repair, Diagnosis",
       ],
     },
@@ -123,11 +121,9 @@ export const facilitiesData = {
         "Spindle moulder, surface & wood plainers.",
         "Band saw, pivot driller, lathe machines.",
         "Central dust extraction & spraying units.",
-        "500KVA standby generator.",
       ],
       specs: [
         "Core Services: Deck/cabin refurbishment, furniture",
-        "Machine Support: 15+ woodworking tools and chambers",
       ],
     },
     {

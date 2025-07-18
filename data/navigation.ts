@@ -56,7 +56,7 @@ export const navData = [
       },
       {
         key: "services-architecture",
-        title: "Ship Design, Construction & Marine Engineering",
+        title: "Ship Design & Construction",
         href: "/services/naval-architecture",
         description: "Expert] ship design, construction and marine engineering",
       },

@@ -1,5 +1,5 @@
 export const contactData = {
-  address: "Naval Dockyard Limited, Victoria Island, Lagos, Nigeria",
+  address: "Naval Dockyard Limited, 28, Ahmadu Bello Way, Victoria Island, Lagos, Nigeria",
   phone: "+234 913 9381 685",
   emergencyPhone: "+234 (0) 123 4567 999",
   email: "info@navaldockyardltd.com",

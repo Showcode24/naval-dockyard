@@ -106,8 +106,8 @@ export const serviceSummaryData: ServiceSummary[] = [
     ],
   },
   {
-    title: "Ship Design, Construction & Marine Engineering",
-    description: "Expert Ship Design, Construction & Marine Engineering and design services",
+    title: "Ship Design & Construction",
+    description: "Expert Ship Design & Construction and design services",
     extendedDescription:
       "Our naval architects provide consultation for new builds, modifications, and vessel performance analysis tailored to West African maritime conditions.",
     image: "/images/img/ship-design.webp",
@@ -142,7 +142,7 @@ export const serviceSummaryData: ServiceSummary[] = [
     image: "/images/electroplating/electroplating-05.webp",
     icon: Zap,
     features: [
-      "Copper, nickel & chrome plating",
+      "Brass, Copper, nickel & chrome plating",
       "Precious metal plating (gold, silver)",
       "Corrosion-resistant coatings",
       "Customized specifications for marine environments",

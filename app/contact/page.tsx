@@ -179,7 +179,7 @@ export default function ContactPage() {
 
                   <div className="space-y-6">
                     <div className="flex items-start space-x-4">
-                      <Ship className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
+                      {/* <Ship className="w-5 h-5 text-primary mt-1 flex-shrink-0" /> */}
                       {/* <div>
                         <h3 className="font-medium">Services We Quote</h3>
                         <ul className="text-muted-foreground text-sm mt-1 space-y-1">

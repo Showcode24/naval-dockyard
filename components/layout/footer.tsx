@@ -8,12 +8,22 @@ export default function Footer() {
       <div className="container mx-auto pt-16 pb-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-10">
           <div>
-            <h3 className="text-xl font-bold mb-4">Naval Dockyard Ltd</h3>
-            <p className="text-gray-300 mb-6">
-              Precision engineering, trusted by the Navy, open to the world. We provide ship repair, maintenance, and
-              engineering services for naval and merchant vessels.
-            </p>
-            <div className="flex space-x-4">
+            <h3 className="text-xl font-bold mb-4">Contact Us</h3>
+            <ul className="space-y-3 text-gray-300">
+              <li className="flex items-start space-x-3">
+                <MapPin className="h-5 w-5 mt-0.5 flex-shrink-0" />
+                <span>Naval Dockyard Limited, 28, Ahmadu Bello Way, Victoria Island, Lagos, Nigeria</span>
+              </li>
+              <li className="flex items-center space-x-3">
+                <Phone className="h-5 w-5 flex-shrink-0" />
+                <span>+234 913 9381 685</span>
+              </li>
+              <li className="flex items-center space-x-3">
+                <Mail className="h-5 w-5 flex-shrink-0" />
+                <span>info@navaldockyardltd.com</span>
+              </li>
+            </ul>
+                        <div className="flex space-x-4">
               <a href="https://www.facebook.com/profile.php?id=61574739467124&_rdc=2&_rdr#" className="hover:text-accent transition-colors">
                 <Facebook className="h-5 w-5" />
               </a>
@@ -26,7 +36,7 @@ export default function Footer() {
               <a href="https://www.instagram.com/navaldockyardlimitednigeria/" className="hover:text-accent transition-colors">
                 <Instagram className="h-5 w-5" />
               </a>
-            </div>
+            </div>  
           </div>
 
           <div>
@@ -55,23 +65,7 @@ export default function Footer() {
             </ul>
           </div>
 
-          <div>
-            <h3 className="text-xl font-bold mb-4">Contact Us</h3>
-            <ul className="space-y-3 text-gray-300">
-              <li className="flex items-start space-x-3">
-                <MapPin className="h-5 w-5 mt-0.5 flex-shrink-0" />
-                <span>Naval Dockyard Limited, Victoria Island, Lagos, Nigeria</span>
-              </li>
-              <li className="flex items-center space-x-3">
-                <Phone className="h-5 w-5 flex-shrink-0" />
-                <span>+234 913 9381 685</span>
-              </li>
-              <li className="flex items-center space-x-3">
-                <Mail className="h-5 w-5 flex-shrink-0" />
-                <span>info@navaldockyardltd.com</span>
-              </li>
-            </ul>
-          </div>
+
         </div>
 
         <div className="border-t border-gray-700 pt-8 pb-4">

@@ -71,7 +71,7 @@ export const dryDockingData = {
         "Comprehensive structural repairs to vessel hulls, including steel replacement, crack repairs, and reinforcement of critical areas.",
       image: "/images/dry-docking/HallRepair.JPG",
       capabilities: [
-        "Steel plate replacement and insert installation",
+        "Steel plate replacement",
         "Weld crack detection and repair",
         "Structural reinforcement of high-stress areas",
         "Non-destructive testing of repairs",
@@ -115,7 +115,7 @@ export const dryDockingData = {
     {
       name: "Twin Dock",
       description:
-        "Versatile floating dry dock that can be positioned as needed and provides flexibility for various vessel types and sizes.",
+        "A dry dock designed for efficiency in servicing small to medium-sized vessels. The Twin Dock offers enhanced stability and structural support for maintenance and repairs.",
       image: "/images/img/twin-dock.JPG",
       specifications: [
         "Length: 50 meters",
