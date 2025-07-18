@@ -82,11 +82,11 @@ export const serviceSummaryData: ServiceSummary[] = [
     title: "Dry Docking",
     description: "Complete dry docking services",
     extendedDescription:
-      "With advanced dry dock facilities, we provide full docking services for vessels of various sizes operating by International Association of Classification Societies and International Maritime Organization in compliance with their regulations.",
+      "With advanced dry dock facilities, we provide docking services for vessels of various sizes in compliance with the International Association of Classification Societies and International Maritime Organization regulations.",
     image: "/images/img/dry-docking.webp",
     icon: Droplets,
     features: [
-      "Full docking & undocking services",
+      "Docking & undocking services",
       "Blasting & painting",
       "Hull protection & anti-fouling coating",
     ],
@@ -101,7 +101,7 @@ export const serviceSummaryData: ServiceSummary[] = [
     features: [
       "Metal fabrication",
       "Welding & structural engineering",
-      "Pipe fitting and production",
+      "Pipe fitting",
       "Precision Fabrication",
     ],
   },
@@ -152,7 +152,7 @@ export const serviceSummaryData: ServiceSummary[] = [
     title: "Galvanizing",
     description: "Hot-dip galvanizing for superior corrosion protection",
     extendedDescription:
-      "We offer industrial-scale hot-dip galvanizing services that provide long-lasting protection against corrosion for steel components used in marine and offshore applications.",
+      "We offer industrial-scale hot-dip galvanizing services that provide long-lasting protection against corrosion of steel components used in marine and offshore applications.",
     image: "/images/electroplating/electroplating-03.webp",
     icon: Shield,
     features: [

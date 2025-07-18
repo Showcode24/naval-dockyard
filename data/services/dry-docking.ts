@@ -32,7 +32,6 @@ export const dryDockingData = {
         "Thorough cleaning and preparation of hull surfaces for inspection and coating application, using environmentally responsible methods.",
       image: "/images/img/SandBlasting.JPG",
       capabilities: [
-        "High-pressure water blasting",
         "Abrasive blasting with various media types",
         "Mechanical cleaning and scaling",
         "Environmental containment and waste collection systems",

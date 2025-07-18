@@ -53,7 +53,7 @@ export const historyData = {
   ],
 
   today:
-    "Today, Naval Dockyard Limited stands as a premier maritime engineering facility in West Africa, providing top-tier services in construction, maintenance and ship repair. With a highly skilled workforce and advanced equipment, the Yard caters for the Nigerian Navy and a growing list of merchant clients in the maritime, oil, and gas sectors.",
+    "Today, Naval Dockyard Limited stands as a premier maritime engineering facility in West Africa, providing top-tier services in construction, maintenance and ship repair. With a highly skilled workforce and advanced equipment, the Yard caters for the Nigerian Navy and a growing list of merchant clients in the maritime, oil and gas sectors.",
 
   future:
     "Looking ahead, NDL is committed to expanding its global footprint by partnering with international shipbuilding firms. This will boost funding, technology transfer, and capacity building—positioning NDL as one of the global players in the shipbuilding and repair industry while supporting Nigeria's Blue Economy and maritime security goals.",
