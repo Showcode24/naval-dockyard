@@ -85,7 +85,7 @@ export default function FacilitiesPage() {
               transition={{ duration: 0.6, delay: 0.5 }}
               style={{ x: mousePosition.x * 5, y: mousePosition.y * 5 }}
             >
-              Explore our state-of-the-art shipyard and dockyard facilities
+              Explore our state-of-the-art dockyard facilities
             </motion.p>
           </div>
         </div>
@@ -303,7 +303,7 @@ export default function FacilitiesPage() {
                           </div>
                         </div>
 
-                        <Button className="w-full sm:w-auto">Schedule a Tour</Button>
+                        {/* <Button className="w-full sm:w-auto">Schedule a Tour</Button> */}
                       </div>
                     </div>
                   </motion.div>

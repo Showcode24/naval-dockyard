@@ -41,10 +41,10 @@ export const serviceData = {
       ],
     },
     {
-      title: "Dry Docking & Vessel Overhauls",
+      title: "Dry Docking",
       slug: "dry-docking",
       description:
-        "Our advanced dry dock facilities enable complete vessel overhauls and thorough inspections. We provide comprehensive services to ensure your vessel meets all regulatory requirements and operates at maximum efficiency.",
+        "Our advanced dry dock facilities enable complete vessel repairs and thorough inspections. We provide comprehensive services to ensure your vessel meets all regulatory requirements and operates at maximum efficiency.",
       icon: Droplets,
       image: "/images/img/dry-docking.webp",
       features: [
@@ -101,7 +101,7 @@ export const serviceData = {
       ],
     },
     {
-      title: "Ship Design, Construction & Marine Engineering & Marine Engineering",
+      title: "Ship Design & Construction",
       slug: "naval-architecture",
       description:
         "Our experienced naval architects and marine engineers provide expert consultation for new builds, modifications, and performance analysis to optimize your vessel's operation and compliance with regulations.",
@@ -139,7 +139,7 @@ export const serviceData = {
       image: "/images/img/electroplating.webp",
       features: [
         {
-          title: "Copper, Nickel & Chrome Plating",
+          title: "Brass, Copper, Nickel & Chrome Plating",
           description:
             "Multi-layer plating processes that provide both decorative finishes and enhanced corrosion protection for marine components.",
         },

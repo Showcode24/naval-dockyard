@@ -1,5 +1,5 @@
 export const contactData = {
-  address: "Naval Dockyard Limited, Victoria Island, Lagos, Nigeria",
+  address: "Naval Dockyard Limited, 28, Ahmadu Bello Way, Victoria Island, Lagos, Nigeria",
   phone: "+234 913 9381 685",
   emergencyPhone: "+234 (0) 123 4567 999",
   email: "info@navaldockyardltd.com",
@@ -8,14 +8,14 @@ export const contactData = {
 
   serviceTypes: [
     "Ship Repair & Maintenance",
-    "Dry Docking & Vessel Overhauls",
+    "Dry Docking",
     "Fabrication & Engineering",
-    "Ship Design, Construction & Marine Engineering & Marine Engineering",
-    "Offshore & Oil & Gas Support",
+    "Ship Design & Construction",
+    "Offshore Oil & Gas Support",
     "Emergency Repairs",
     "Preventative Maintenance Programs",
     "Electrical & Electronic Systems",
-    "Propulsion System Servicing",
+    "Propulsion System Servicing and overhaul",
     "Hull & Structural Repairs",
     "Interior Outfitting & Renovation",
     "Ballast Water Treatment Installation",
@@ -24,8 +24,7 @@ export const contactData = {
 
   vesselTypes: [
     "Naval Patrol Vessel",
-    "Naval Frigate/Corvette",
-    "Coast Guard Vessel",
+    "Frigate/Corvette",
     "Oil/Chemical Tanker",
     "LNG/LPG Carrier",
     "Container Ship",

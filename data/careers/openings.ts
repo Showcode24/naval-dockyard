@@ -116,9 +116,9 @@ export const jobOpeningsData: JobOpeningsDataType = {
       description:
         "Naval Architect needed to provide design and engineering support for vessel modifications, repairs, and structural assessments. Responsibilities include creating technical drawings, performing calculations, and ensuring compliance with regulations.",
       requirements: [
-        "Bachelor's degree in Ship Design, Construction & Marine Engineering or Marine Engineering",
-        "5+ years of experience in Ship Design, Construction & Marine Engineering",
-        "Proficiency in CAD software and Ship Design, Construction & Marine Engineering software",
+        "Bachelor's degree in Ship Design & Construction or Marine Engineering",
+        "5+ years of experience in Ship Design & Construction",
+        "Proficiency in CAD software and Ship Design & Construction software",
         "Knowledge of classification society rules and regulations",
         "Experience with structural analysis and stability calculations",
         "Strong problem-solving and analytical skills",
@@ -350,9 +350,9 @@ export const jobOpeningsData: JobOpeningsDataType = {
 //       description:
 //         "Naval Architect needed to provide design and engineering support for vessel modifications, repairs, and structural assessments. Responsibilities include creating technical drawings, performing calculations, and ensuring compliance with regulations.",
 //       requirements: [
-//         "Bachelor's degree in Ship Design, Construction & Marine Engineering or Marine Engineering",
-//         "5+ years of experience in Ship Design, Construction & Marine Engineering",
-//         "Proficiency in CAD software and Ship Design, Construction & Marine Engineering software",
+//         "Bachelor's degree in Ship Design & Construction or Marine Engineering",
+//         "5+ years of experience in Ship Design & Construction",
+//         "Proficiency in CAD software and Ship Design & Construction software",
 //         "Knowledge of classification society rules and regulations",
 //         "Experience with structural analysis and stability calculations",
 //         "Strong problem-solving and analytical skills",

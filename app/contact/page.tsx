@@ -25,6 +25,7 @@ interface FormState {
   company: string
   serviceType: string
   vesselType: string
+  vesselLocation: string
   projectTimeline: string
   message: string
   projectId: string
@@ -43,6 +44,7 @@ export default function ContactPage() {
     company: "",
     serviceType: "",
     vesselType: "",
+    vesselLocation: "",
     projectTimeline: "",
     message: "",
     projectId: "",
@@ -75,7 +77,7 @@ export default function ContactPage() {
     setError("")
 
     try {
-      const { name, email, phone, company, serviceType, vesselType, projectTimeline, message } = formState
+      const { name, email, phone, company, serviceType, vesselType, vesselLocation, projectTimeline, message } = formState
 
       //  Step 1: Save to Firestore (instead of Supabase)
       await addDoc(collection(db, "quote_requests"), {
@@ -85,6 +87,7 @@ export default function ContactPage() {
         company,
         service_type: serviceType,
         vessel_type: vesselType,
+        vessel_location: vesselLocation,
         project_timeline: projectTimeline,
         message,
         projectId: formState.projectId,
@@ -127,6 +130,7 @@ export default function ContactPage() {
         company: "",
         serviceType: "",
         vesselType: "",
+        vesselLocation: "",
         projectTimeline: "",
         message: "",
         projectId: "",
@@ -179,15 +183,15 @@ export default function ContactPage() {
 
                   <div className="space-y-6">
                     <div className="flex items-start space-x-4">
-                      <Ship className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
-                      <div>
+                      {/* <Ship className="w-5 h-5 text-primary mt-1 flex-shrink-0" /> */}
+                      {/* <div>
                         <h3 className="font-medium">Services We Quote</h3>
                         <ul className="text-muted-foreground text-sm mt-1 space-y-1">
                           {contactData.serviceTypes.slice(0, 5).map((service, index) => (
                             <li key={index}>• {service}</li>
                           ))}
                         </ul>
-                      </div>
+                      </div> */}
                     </div>
 
                     <div className="flex items-start space-x-4">
@@ -329,7 +333,17 @@ export default function ContactPage() {
                             </Select>
                           </div>
                         </div>
-
+                                                  <div className="space-y-2">
+                            <Label htmlFor="phone">Vessel Location*</Label>
+                            <Input
+                              id="vesselLocation"
+                              name="vesselLocation"
+                              value={formState.vesselLocation}
+                              onChange={handleChange}
+                              placeholder="Enter your Vessel's location"
+                              required
+                            />
+                          </div>
                         <div className="space-y-2">
                           <Label htmlFor="projectTimeline">Project Timeline*</Label>
                           <Select
@@ -712,7 +726,7 @@ export default function ContactPage() {
               <p className="text-muted-foreground mb-4">
                 Naval Dockyard Limited
                 <br />
-                Ahmadu Bello Wy, Victoria Island
+                Ahmadu Bello Way, Victoria Island
                 <br />
                 Lagos, Nigeria
               </p>
@@ -721,7 +735,7 @@ export default function ContactPage() {
                 support.
               </p>
             </div>
-            <div className="bg-background p-6 rounded-lg shadow-md border border-border">
+            {/* <div className="bg-background p-6 rounded-lg shadow-md border border-border">
               <h3 className="text-xl font-bold mb-4">Technical Services</h3>
               <p className="text-muted-foreground mb-4">
                 Naval Dockyard Annex
@@ -747,7 +761,7 @@ export default function ContactPage() {
                 Hosts naval architects, marine engineers, and project planning teams for shipbuilding and design
                 projects.
               </p>
-            </div>
+            </div> */}
           </div>
         </div>
       </section>

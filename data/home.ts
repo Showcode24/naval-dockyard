@@ -31,7 +31,7 @@ export interface StatItem {
 
 export const statsData: StatItem[] = [
   {
-    value: 24,
+    value: 27,
     label: "Ships Serviced Annually",
     description: "Naval and merchant vessels maintained each year",
     icon: Ship,
@@ -79,17 +79,16 @@ export const serviceSummaryData: ServiceSummary[] = [
     ],
   },
   {
-    title: "Dry Docking & Vessel Overhauls",
-    description: "Complete vessel overhauls and dry docking services",
+    title: "Dry Docking",
+    description: "Complete dry docking services",
     extendedDescription:
-      "With advanced dry dock facilities, we provide full docking services for vessels of various sizes operating in West African waters.",
+      "With advanced dry dock facilities, we provide docking services for vessels of various sizes in compliance with the International Association of Classification Societies and International Maritime Organization regulations.",
     image: "/images/img/dry-docking.webp",
     icon: Droplets,
     features: [
-      "Full docking & undocking services",
+      "Docking & undocking services",
       "Blasting & painting",
       "Hull protection & anti-fouling coating",
-      "Complete vessel overhauls",
     ],
   },
   {
@@ -102,13 +101,13 @@ export const serviceSummaryData: ServiceSummary[] = [
     features: [
       "Metal fabrication",
       "Welding & structural engineering",
-      "Pipe fitting and production",
+      "Pipe fitting",
       "Precision Fabrication",
     ],
   },
   {
-    title: "Ship Design, Construction & Marine Engineering",
-    description: "Expert Ship Design, Construction & Marine Engineering and design services",
+    title: "Ship Design & Construction",
+    description: "Expert Ship Design & Construction and design services",
     extendedDescription:
       "Our naval architects provide consultation for new builds, modifications, and vessel performance analysis tailored to West African maritime conditions.",
     image: "/images/img/ship-design.webp",
@@ -143,7 +142,7 @@ export const serviceSummaryData: ServiceSummary[] = [
     image: "/images/electroplating/electroplating-05.webp",
     icon: Zap,
     features: [
-      "Copper, nickel & chrome plating",
+      "Brass, Copper, nickel & chrome plating",
       "Precious metal plating (gold, silver)",
       "Corrosion-resistant coatings",
       "Customized specifications for marine environments",
@@ -153,7 +152,7 @@ export const serviceSummaryData: ServiceSummary[] = [
     title: "Galvanizing",
     description: "Hot-dip galvanizing for superior corrosion protection",
     extendedDescription:
-      "We offer industrial-scale hot-dip galvanizing services that provide long-lasting protection against corrosion for steel components used in marine and offshore applications.",
+      "We offer industrial-scale hot-dip galvanizing services that provide long-lasting protection against corrosion of steel components used in marine and offshore applications.",
     image: "/images/electroplating/electroplating-03.webp",
     icon: Shield,
     features: [
@@ -271,7 +270,7 @@ export const clientsData: Client[] = [
 export const ctaData = {
   headline: "Ready to Ensure Your Vessel's Peak Performance?",
   description:
-    "From routine maintenance to complete overhauls, our expert team is ready to keep your fleet operating at its best in West African waters.",
+    "From routine maintenance to complete overhauls, our expert team is ready to keep your fleet operating at its best.",
   primaryButtonText: "Request a Quote",
   primaryButtonLink: "/contact",
   secondaryButtonText: "Learn More",
@@ -296,7 +295,7 @@ export const heroSlidesData = [
     primaryCTA: "Schedule Inspection",
     primaryCTALink: "/schedule",
     secondaryCTA: "View Facilities",
-    secondaryCTALink: "/facilities",
+    secondaryCTALink: "/about/facilities",
     image: "/images/img/facilities.webp",
   },
   {
@@ -304,9 +303,9 @@ export const heroSlidesData = [
     subheadline:
       "Our highly skilled engineers and technicians bring decades of experience to every project, ensuring the highest quality standards.",
     primaryCTA: "Meet Our Team",
-    primaryCTALink: "/team",
+    primaryCTALink: "/about/leadership",
     secondaryCTA: "Our Expertise",
-    secondaryCTALink: "/expertise",
+    secondaryCTALink: "/services",
     image: "/images/img/team.webp",
   },
 ];

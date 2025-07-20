@@ -153,7 +153,7 @@ export default function NavalArchitecturePage() {
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6, delay: 0.2 }}
             >
-              Ship Design, Construction & Marine Engineering & Marine Engineering
+              Ship Design & Construction
             </motion.h1>
             <motion.p
               className="text-xl text-gray-300"
@@ -161,7 +161,7 @@ export default function NavalArchitecturePage() {
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6, delay: 0.4 }}
             >
-              Expert Ship Design, Construction & Marine Engineering and design services for vessel modifications, repairs, and performance
+              Expert Ship Design & Construction and design services for vessel modifications, repairs, and performance
               optimization
             </motion.p>
           </div>
@@ -182,7 +182,7 @@ export default function NavalArchitecturePage() {
                 animate={overviewInView ? { opacity: 1, x: 0 } : {}}
                 transition={{ duration: 0.6 }}
               >
-                Ship Design, Construction & Marine Engineering Excellence
+                Ship Design & Construction Excellence
               </motion.h2>
               <motion.p
                 className="text-lg text-muted-foreground mb-6"
@@ -225,7 +225,7 @@ export default function NavalArchitecturePage() {
             >
               <Image
                 src="/images/ship-design/ship-design-2.webp"
-                alt="Ship Design, Construction & Marine Engineering"
+                alt="Ship Design & Construction"
                 width={600}
                 height={400}
                 className="w-full h-auto"
@@ -247,7 +247,7 @@ export default function NavalArchitecturePage() {
               animate={servicesInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.6 }}
             >
-              Our Ship Design, Construction & Marine Engineering Services
+              Our Ship Design & Construction Services
             </motion.h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {navalArchitectureData.services.map((service, index) => (
@@ -510,7 +510,7 @@ export default function NavalArchitecturePage() {
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
           >
-            Expert Ship Design, Construction & Marine Engineering Consultation
+            Expert Ship Design & Construction Consultation
           </motion.h2>
           <motion.p
             className="text-lg mb-8 max-w-2xl mx-auto"

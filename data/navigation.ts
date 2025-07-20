@@ -44,9 +44,9 @@ export const navData = [
       },
       {
         key: "services-drydock",
-        title: "Dry Docking & Vessel Overhauls",
+        title: "Dry Docking",
         href: "/services/dry-docking",
-        description: "Complete vessel overhauls and dry docking services",
+        description: "Complete dry docking services",
       },
       {
         key: "services-fabrication",
@@ -56,7 +56,7 @@ export const navData = [
       },
       {
         key: "services-architecture",
-        title: "Ship Design, Construction & Marine Engineering",
+        title: "Ship Design & Construction",
         href: "/services/naval-architecture",
         description: "Expert] ship design, construction and marine engineering",
       },
