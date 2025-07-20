@@ -174,28 +174,28 @@ export interface Testimonial {
 
 export const testimonialData: Testimonial[] = [
   {
-    name: "Capt. MV Stark",
-    position: "Capt. MV Stark",
+    name: "Lukman Conge",
+    position: "Coorperate Security Services Manager, Nigeria NLG limited",
     quote:
-      "Naval Dockyard Limited has consistently delivered exceptional repair and maintenance services for our naval vessels. Their attention to detail and commitment to quality is unmatched in the region.",
+      "We are quite impressed with the level of work that has been carried out at the yard. The personnel are quite competent and the partnership with the larger society is enormous. Thank you to the Rear Admiral Orderedu and his officers for the opportunity",
   },
   {
-    name: "Mrs. Amina Okonkwo",
-    position: "Managing Director, Westfield",
+    name: "Engr. Felicia Agubata PhD FNSE",
+    position: "Vice President, NSE",
     quote:
-      "We've been working with Naval Dockyard Limited for over 5 years, and they've never let us down. Their team's expertise and efficiency have saved us both time and money on our merchant fleet maintenance.",
+      "On behalf of the President of NSE (The foremost Engineering Institution in Africa, The Nigerian Society of Engineers / Engr. Margaret Aina Oguntala, FNSE), I am so proud of the ground breaking innovations and achievements of the Naval Dockyard Ltd. The facility and your output is outstanding and need to be showcased by Nigerians and the world. You are a foremost ship builder in the world. Kudos to the Naval Dockyard and the Nigerian Navy",
   },
   {
-    name: "Captain Albert Ezin Badou",
-    position: "CNS, Republic of Benin",
+    name: "Dr. Tone Alagba",
+    position: "Managing Director",
     quote:
-      "For offshore platform maintenance, Naval Dockyard Limited has been our trusted partner. Their specialized knowledge of marine engineering has been invaluable to our operations in the Niger Delta.",
+      "I am very impressed with the manpower, the equipments of the Nigerian Navy Dockyard Limited, ESP the classes of ship design / ship building / maintenance and repair business savvy disposition.",
   },
   {
-    name: "Dr. Emmanuel Okafor",
-    position: "Vessel Owner",
+    name: "Olabode Makanpola",
+    position: "CEO, Caverton",
     quote:
-      "The quality of work and personal attention I received for my vessel's overhaul was extraordinary. The team at Naval Dockyard Limited treats every ship with the same level of care, regardless of size.",
+      "It's been an honour and priviledge to have been welcomed by the ASND and men of the Nigerian Naval Dockyard and we at Caverton look forward to a long and prosporous partnershi as we take the Nigerian Maritime Industry and Blue Economy to greater heights. Thank you",
   },
 ];
 
