@@ -292,8 +292,8 @@ export const heroSlidesData = [
     headline: "State-of-the-Art Dry Docking Facilities",
     subheadline:
       "Our modern facilities can accommodate vessels of all types, ensuring efficient and timely maintenance and repairs.",
-    primaryCTA: "Schedule Inspection",
-    primaryCTALink: "/schedule",
+    // primaryCTA: "Schedule Inspection",
+    // primaryCTALink: "/schedule",
     secondaryCTA: "View Facilities",
     secondaryCTALink: "/about/facilities",
     image: "/images/img/facilities.webp",
