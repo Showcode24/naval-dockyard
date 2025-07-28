@@ -296,7 +296,7 @@ export const heroSlidesData = [
     // primaryCTALink: "/schedule",
     secondaryCTA: "View Facilities",
     secondaryCTALink: "/about/facilities",
-    image: "/images/img/facilities.webp",
+    image: "/images/img/twin-dock.JPG",
   },
   {
     headline: "Expert Engineering & Technical Teams",
@@ -306,6 +306,6 @@ export const heroSlidesData = [
     primaryCTALink: "/about/leadership",
     secondaryCTA: "Our Expertise",
     secondaryCTALink: "/services",
-    image: "/images/img/team.webp",
+    image: "/images/img/team2-hero.jpg",
   },
 ];

@@ -244,7 +244,7 @@ export default function Hero() {
 
             <div className="overflow-hidden">
               <motion.p
-                className="text-lg md:text-xl text-gray-200 mb-8 max-w-2xl"
+                className="text-lg md:text-xl text-white mb-8 max-w-2xl"
                 initial={{ y: 50, opacity: 0 }}
                 animate={{
                   y: 0,
