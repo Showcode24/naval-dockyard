@@ -179,9 +179,9 @@ export default function JobOpeningsPage() {
                   We're always looking for talented individuals to join our team. If you don't see a position that
                   matches your skills, submit your resume for future consideration.
                 </p>
-                <Button variant="secondary" asChild>
+                {/* <Button variant="secondary" asChild>
                   <Link href="/careers/apply">Submit Your Resume</Link>
-                </Button>
+                </Button> */}
               </div>
               <div className="bg-white/10 p-6 rounded-lg">
                 <h3 className="text-xl font-bold mb-4">Recruitment Process</h3>

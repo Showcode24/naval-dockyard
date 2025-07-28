@@ -137,6 +137,11 @@ export default function Hero() {
     tap: { scale: 0.9 },
   }
 
+  // Get current slide data with fallbacks
+  const currentSlideData = heroSlidesData[currentSlide]
+  const primaryCTALink = currentSlideData?.primaryCTALink || "/"
+  const secondaryCTALink = currentSlideData?.secondaryCTALink || "/"
+
   return (
     <section
       ref={containerRef}
@@ -156,8 +161,8 @@ export default function Hero() {
           style={{ opacity }}
         >
           <Image
-            src={heroSlidesData[currentSlide].image || "/placeholder.svg"}
-            alt={heroSlidesData[currentSlide].headline}
+            src={currentSlideData?.image || "/placeholder.svg"}
+            alt={currentSlideData?.headline || "Hero slide"}
             fill
             priority
             quality={100}
@@ -208,7 +213,7 @@ export default function Hero() {
                   ease: [0.22, 1, 0.36, 1],
                 }}
               >
-                {heroSlidesData[currentSlide].headline.split(" ").map((word, index) => (
+                {(currentSlideData?.headline || "").split(" ").map((word, index) => (
                   <motion.span
                     key={index}
                     className="inline-block mr-2"
@@ -239,7 +244,7 @@ export default function Hero() {
 
             <div className="overflow-hidden">
               <motion.p
-                className="text-lg md:text-xl text-gray-200 mb-8 max-w-2xl"
+                className="text-lg md:text-xl text-white mb-8 max-w-2xl"
                 initial={{ y: 50, opacity: 0 }}
                 animate={{
                   y: 0,
@@ -258,7 +263,7 @@ export default function Hero() {
                   },
                 }}
               >
-                {heroSlidesData[currentSlide].subheadline}
+                {currentSlideData?.subheadline || ""}
               </motion.p>
             </div>
 
@@ -284,14 +289,14 @@ export default function Hero() {
             >
               <motion.div variants={buttonVariants} initial="initial" whileHover="hover" whileTap="tap">
                 <Button size="lg" asChild className="relative overflow-hidden group">
-                  <Link href={heroSlidesData[currentSlide].primaryCTALink} className="flex items-center">
+                  <Link href={primaryCTALink} className="flex items-center">
                     <motion.span
                       className="absolute inset-0 bg-white/20 rounded-md"
                       initial={{ x: "-100%" }}
                       whileHover={{ x: "100%" }}
                       transition={{ duration: 0.6 }}
                     />
-                    {heroSlidesData[currentSlide].primaryCTA}
+                    {currentSlideData?.primaryCTA || "Learn More"}
                     <motion.div
                       className="ml-2"
                       animate={{ x: [0, 5, 0] }}
@@ -315,8 +320,8 @@ export default function Hero() {
                   className="text-blue hover:text-white border-white hover:border-white hover:bg-white/10 backdrop-blur-sm"
                   asChild
                 >
-                  <Link href={heroSlidesData[currentSlide].secondaryCTALink}>
-                    {heroSlidesData[currentSlide].secondaryCTA}
+                  <Link href={secondaryCTALink}>
+                    {currentSlideData?.secondaryCTA || "Contact Us"}
                   </Link>
                 </Button>
               </motion.div>
@@ -378,4 +383,3 @@ export default function Hero() {
     </section>
   )
 }
-

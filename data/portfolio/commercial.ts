@@ -33,9 +33,9 @@ export const commercialProjectsData = {
     },
     {
       id: "com-002",
-      title: "Undocking of MV BLACK PEARL and BNS PENDJARI",
+      title: "Undocking of MV BLACK PEARL",
       description:
-        "Naval Dockyard Limited docked and repaired the MV BLACK PEARL and BNS PENDJARI, each with over 8,000 Gross Tonnage, in its 10,000-Ton Main Graving Dock. The Yard executed extensive preservation and restorative maintenance including hull sandblasting and painting, shaft/rudder bearing replacement, ultrasonic testing, and steel/anode renewal. These efforts enhanced the vessels' operational readiness and contributed to maritime safety in the Gulf of Guinea.",
+        "Naval Dockyard Limited docked and repaired the MV BLACK PEARL, with over 8,000 Gross Tonnage, in its 10,000-Ton Main Graving Dock. The Yard executed extensive preservation and restorative maintenance including hull sandblasting and painting, shaft/rudder bearing replacement, ultrasonic testing, and steel/anode renewal. These efforts enhanced the vessels' operational readiness and contributed to maritime safety in the Gulf of Guinea.",
       image: "/images/commercial/mv-black-pearl/mv-black-pearl-01.jpg",
       vesselType: "cargo",
       services: [
