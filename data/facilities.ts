@@ -97,13 +97,10 @@ export const facilitiesData = {
     {
       title: "Foundry",
       description:
-        "A dedicated facility for casting non-ferrous materials using electric furnaces and supporting equipment. Capable of molding, heat treatment, and laboratory metal testing.",
+        "A dedicated facility for casting non-ferrous materials using electric furnaces and supporting equipment. Capable of molding, heat treatment.",
       image: "/images/facilities/foundry.JPG",
       features: [
         "Electric furnaces for melting and casting.",
-        "Sand blasting and pneumatic sand charger.",
-        "Vibrator point (Silicate filter) and laboratory for metal testing.",
-        "Firefighting and automatic hydraulic systems.",
         "Casting of spare parts and 24-hour cast pot equipment.",
       ],
       specs: [
@@ -119,7 +116,7 @@ export const facilitiesData = {
       features: [
         "Sawmill with overhead crane.",
         "Spindle moulder, surface & wood plainers.",
-        "Band saw, pivot driller, lathe machines.",
+        "Lathe machines.",
         "Central dust extraction & spraying units.",
       ],
       specs: [
@@ -133,24 +130,21 @@ export const facilitiesData = {
       image: "/images/facilities/shid-design-facility.JPG",
       features: [
         "Autoship and AutoCAD 3D software.",
-        "High-speed Pavilion desktop computers.",
         "Supports full modern vessel and structure design.",
-      ],
-      specs: [
-        "System RAM: 12GB",
-        "Software: CAD & ship design tools",
       ],
     },
     {
-      title: "Steel Construction Workshop",
+      title: "Steel Workshop",
       description:
         "This workshop supports major steel fabrication and welding operations with advanced equipment for cutting, shaping, and pressing.",
       image: "/images/facilities/steel-fabrication-facility.JPG",
       features: [
         "Plasma automated cutting machine.",
-        "300-ton hydraulic press and 50mm plate rolling machine.",
-        "Arc, Argon, MIG/MAG, and TIG welding machines.",
-        "Pipe shaping, shaft straightening, and circular rod cutting.",
+        "300-ton hydraulic press and 30mm plate rolling machine.",
+        "GMAW, MIG/MAG, and TIG welding machines.",
+        "Pipe bending.",
+        "Rolling Machine, Guillotine",
+        "Dishing Machine",
       ],
       specs: [
         "Steel Rod Cutting: Up to 300mm diameter",
@@ -163,16 +157,14 @@ export const facilitiesData = {
         "The Yard is supported by a network of essential services that ensure seamless operation across all facilities.",
       image: "/images/facilities/fire-station.JPG",
       features: [
-        "Apprentice school and medical center with dialysis unit.",
-        "Fire station and comprehensive safety coverage.",
+        "State of the Art Medical center with Ambulance",
+        "Fire station with standby fire truck.",
         "Material handling: overhead/mobile cranes, forklifts.",
-        "Power supply via 33/11KVA substation and 3×1000KVA generators.",
-        "Oxygen distribution plant.",
+        "Power supply with standby generators.",
       ],
       specs: [
-        "Power: 3×1000KVA standby generators",
+        "Power: Standby generators",
         "Lifting: Cranes, forklifts, low-loader",
-        "Medical: Full center with dialysis",
       ],
     },
   ],
