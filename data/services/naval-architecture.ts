@@ -1,6 +1,6 @@
 export const navalArchitectureData = {
   overview:
-    "Our naval architecture and marine engineering team provides comprehensive design services for new vessel construction, modifications, and performance optimization. With decades of combined experience and state-of-the-art design tools, we deliver innovative solutions that meet the highest standards of safety, efficiency, and regulatory compliance.",
+    "Our naval architecture and marine engineering team provides comprehensive design services for new vessel construction, modifications and performance optimization. With decades of combined experience and state-of-the-art design tools, we deliver innovative solutions that meet the highest standards of safety, efficiency and regulatory compliance.",
 
   keyFeatures: [
     "Comprehensive vessel design from concept to detailed engineering",
@@ -28,7 +28,7 @@ export const navalArchitectureData = {
     {
       title: "Vessel Modification & Conversion",
       description:
-        "Engineering services for vessel modifications, repurposing, and life extension projects to meet changing operational requirements.",
+        "Engineering services for vessel modifications, repurposing and life extension projects to meet changing operational requirements.",
       capabilities: [
         "Feasibility studies for vessel conversion",
         "Structural modifications and reinforcement design",
@@ -40,7 +40,7 @@ export const navalArchitectureData = {
     {
       title: "Performance Optimization",
       description:
-        "Analysis and design services focused on improving vessel performance, efficiency, and operational capabilities.",
+        "Analysis and design services focused on improving vessel performance, efficiency and operational capabilities.",
       capabilities: [
         "Hydrodynamic performance analysis",
         "Propulsion system optimization",
@@ -55,7 +55,7 @@ export const navalArchitectureData = {
     {
       name: "3D Modeling & CAD Systems",
       description:
-        "Advanced computer-aided design tools for precise modeling of vessel structures, systems, and components.",
+        "Advanced computer-aided design tools for precise modeling of vessel structures, systems and components.",
       capabilities: [
         "AVEVA Marine",
         "Rhino 3D with naval architecture plugins",
@@ -79,7 +79,7 @@ export const navalArchitectureData = {
     {
       name: "Structural Analysis Tools",
       description:
-        "Engineering software for analyzing structural integrity, strength, and compliance with classification society rules.",
+        "Engineering software for analyzing structural integrity, strength and compliance with classification society rules.",
       capabilities: [
         "Finite Element Analysis (FEA)",
         "Structural optimization",
@@ -90,7 +90,7 @@ export const navalArchitectureData = {
     },
     {
       name: "Stability & Loading Software",
-      description: "Specialized tools for analyzing vessel stability, loading conditions, and regulatory compliance.",
+      description: "Specialized tools for analyzing vessel stability, loading conditions and regulatory compliance.",
       capabilities: [
         "Intact stability analysis",
         "Damage stability assessment",
@@ -103,26 +103,26 @@ export const navalArchitectureData = {
 
   designProcess: {
     description:
-      "Our design process follows a systematic approach that ensures all technical, operational, and regulatory requirements are met while optimizing for performance, efficiency, and cost-effectiveness.",
+      "Our design process follows a systematic approach that ensures all technical, operational and regulatory requirements are met while optimizing for performance, efficiency and cost-effectiveness.",
     steps: [
       {
         title: "Requirements Definition",
         description:
-          "Working closely with clients to define vessel requirements, operational profile, and performance criteria.",
+          "Working closely with clients to define vessel requirements, operational profile and performance criteria.",
       },
       {
         title: "Concept Design",
-        description: "Development of initial design concepts, general arrangement, and key performance parameters.",
+        description: "Development of initial design concepts, general arrangement and key performance parameters.",
       },
       {
         title: "Preliminary Design",
         description:
-          "Refinement of selected concept with more detailed engineering, including structural layout, systems, and equipment selection.",
+          "Refinement of selected concept with more detailed engineering, including structural layout, systems and equipment selection.",
       },
       {
         title: "Detailed Design",
         description:
-          "Comprehensive engineering of all vessel systems, structures, and components with production-ready documentation.",
+          "Comprehensive engineering of all vessel systems, structures and components with production-ready documentation.",
       },
       {
         title: "Production Support",
@@ -141,14 +141,14 @@ export const navalArchitectureData = {
     {
       name: "Classification Society Rules",
       description:
-        "Compliance with rules and standards from major classification societies that govern vessel design, construction, and operation.",
+        "Compliance with rules and standards from major classification societies that govern vessel design, construction and operation.",
       approach:
         "Our team maintains current knowledge of classification society requirements and incorporates these standards into all design phases.",
     },
     {
       name: "International Maritime Organization (IMO) Regulations",
       description:
-        "Adherence to international conventions and codes governing safety, environmental protection, and operational standards.",
+        "Adherence to international conventions and codes governing safety, environmental protection and operational standards.",
       approach:
         "We integrate IMO requirements into our designs from the earliest stages to ensure full compliance with all applicable regulations.",
     },

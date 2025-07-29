@@ -6,7 +6,7 @@ export const motorRewindingData = {
   qualityImage:
     "https://www.teuntin.co.za/wp-content/uploads/2016/07/Rewinding-1.jpg",
   overview:
-    "Our Electrical Motor Rewinding services provide comprehensive repair, maintenance, and rewinding solutions for all types of electric motors. With specialized equipment and experienced technicians, we restore motors to optimal performance, extending their service life and improving operational efficiency.",
+    "Our Electrical Motor Rewinding services provide comprehensive repair, maintenance and rewinding solutions for all types of electric motors. With specialized equipment and experienced technicians, we restore motors to optimal performance, extending their service life and improving operational efficiency.",
   keyFeatures: [
     "Comprehensive motor assessment and diagnostics",
     "Precision rewinding for all motor types",

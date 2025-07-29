@@ -179,7 +179,7 @@ export default function TendersPage() {
               <div>
                 <h2 className="text-2xl font-bold mb-4">How to Submit a Successful Bid</h2>
                 <p className="mb-6">
-                  To increase your chances of success, ensure your bid is complete, addresses all requirements, and
+                  To increase your chances of success, ensure your bid is complete, addresses all requirements and
                   clearly demonstrates your capabilities and value proposition.
                 </p>
                 <Button variant="secondary" asChild>
@@ -403,7 +403,7 @@ export default function TendersPage() {
 //               <div>
 //                 <h2 className="text-2xl font-bold mb-4">How to Submit a Successful Bid</h2>
 //                 <p className="mb-6">
-//                   To increase your chances of success, ensure your bid is complete, addresses all requirements, and
+//                   To increase your chances of success, ensure your bid is complete, addresses all requirements and
 //                   clearly demonstrates your capabilities and value proposition.
 //                 </p>
 //                 <Button variant="secondary" asChild>

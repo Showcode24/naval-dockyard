@@ -89,7 +89,7 @@ export default function PressReleasesPage() {
 
               <div className="bg-primary text-white p-6 rounded-lg">
                 <h3 className="text-xl font-bold mb-4">Media Resources</h3>
-                <p className="mb-4">Download official logos, images, and media kits for Naval Dockyard Limited.</p>
+                <p className="mb-4">Download official logos, images and media kits for Naval Dockyard Limited.</p>
                 <Button variant="secondary" className="w-full" asChild>
                   <Link href="/news/media-resources">Access Media Resources</Link>
                 </Button>

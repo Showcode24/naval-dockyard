@@ -20,7 +20,7 @@ export default function ServicesPage() {
           <div className="max-w-3xl">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">Our Services</h1>
             <p className="text-xl text-gray-200">
-              Comprehensive ship repair, maintenance, and engineering services for naval and merchant vessels
+              Comprehensive ship repair, maintenance and engineering services for naval and merchant vessels
             </p>
           </div>
         </div>

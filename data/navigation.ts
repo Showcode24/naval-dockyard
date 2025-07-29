@@ -65,7 +65,7 @@ export const navData = [
         title: "Boat & Barge Construction",
         href: "/services/boat-construction",
         description:
-          "Construction of tug boats, LPG barges, houseboats, and work vessels",
+          "Construction of tug boats, LPG barges, houseboats and work vessels",
       },
       {
         key: "services-logistics",
@@ -110,7 +110,7 @@ export const navData = [
         title: "Machine Shop & Foundry Services",
         href: "/services/machine-shop",
         description:
-          "Precision Fabrication, foundry, and component manufacturing services",
+          "Precision Fabrication, foundry and component manufacturing services",
       },
       {
         key: "services-electrical",
@@ -124,7 +124,7 @@ export const navData = [
         title: "Carpentry & Furniture Works",
         href: "/services/carpentry",
         description:
-          "Marine-grade carpentry, joinery, and furniture fabrication",
+          "Marine-grade carpentry, joinery and furniture fabrication",
       },
     ],
   },

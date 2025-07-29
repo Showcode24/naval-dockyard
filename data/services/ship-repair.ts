@@ -12,12 +12,12 @@ export const shipRepairData = {
     {
       title: "Hull Repair & Maintenance",
       description:
-        "Comprehensive hull repair services, including welding, plating, and coating to ensure structural integrity and longevity.",
+        "Comprehensive hull repair services, including welding, plating and coating to ensure structural integrity and longevity.",
       image: "/images/img/hull-repair.jpg",
       capabilities: [
         "Steel and aluminum hull repairs",
         "Blasting and painting",
-        "Ultrasonic testing",
+        "Non-Destructive testing",
       ],
     },
     {
@@ -26,9 +26,8 @@ export const shipRepairData = {
         "Expert engine overhaul and repair services to maximize performance and reliability, minimizing downtime.",
       image: "/images/img/engine-repair.webp",
       capabilities: [
-        "Main and auxiliary engine repairs",
-        "Fuel system maintenance",
-        "Cylinder head reconditioning",
+        "Main engine & generator repairs",
+        "Auxillary Equipments & Pumps repairs",
       ],
     },
     {
@@ -37,20 +36,19 @@ export const shipRepairData = {
         "Diagnosis and repair of electrical systems, ensuring safe and efficient operation of all onboard equipment.",
       image: "/images/fabrication/fabrication-01.webp",
       capabilities: [
-        "Wiring and cable repairs",
-        "Generator and motor repairs",
+        "Maintenance and repairs of switch gears, bus bar",
+        "Alternator and motor rewinding",
       ],
     },
     {
-      title: "Piping Systems Repair",
+      title: "Pipe fabrication and Networking",
       description:
-        "Repair and maintenance of piping systems, including hydraulic, cooling, and fuel lines, to prevent leaks and ensure optimal performance.",
+        "Installation repair of piping systems including hydraulic, cooling and fuel lines, to prevent leaks and ensure optimal performance.",
       image:
         "/images/fabrication/fabrication-09.webp",
       capabilities: [
         "Pipe welding and fabrication",
-        "Valve and pump repairs",
-        "Leak detection and repair",
+        "Valve overhaul and pressure testing",
       ],
     },
     {
@@ -68,13 +66,13 @@ export const shipRepairData = {
     {
       title: "HVAC Systems Repair",
       description:
-        "Repair and maintenance of heating, ventilation, and air conditioning systems to ensure crew comfort and equipment reliability.",
+        "Repair and maintenance of heating, ventilation and air conditioning systems to ensure crew comfort and equipment reliability.",
       image:
         "/images/fabrication/fabrication-10.webp",
       capabilities: [
         "Refrigeration system repairs",
         "Ductwork cleaning and repair",
-        "Temperature control system maintenance",
+        "Leak detection and repair",
       ],
     },
   ],
@@ -87,7 +85,7 @@ export const shipRepairData = {
     {
       title: "Planning & Preparation",
       description:
-        "We develop a detailed repair plan, procure necessary materials, and prepare the work area for efficient execution.",
+        "We develop a detailed repair plan, procure necessary materials and prepare the work area for efficient execution.",
     },
     {
       title: "Execution",

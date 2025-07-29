@@ -1,6 +1,6 @@
 export const certificationsData = {
   overview:
-    "At Naval Dockyard, we maintain the highest standards of quality, safety, and environmental responsibility. Our operations are certified by leading international organizations such as International Maritime Association (IMO) and International Association of Classified Society (IACS), ensuring that all our works meets global best practices.",
+    "At Naval Dockyard, we maintain the highest standards of quality, safety and environmental responsibility. Our operations are certified by leading international organizations such as International Maritime Association (IMO) and International Association of Classified Society (IACS), ensuring that all our works meets global best practices.",
 
   certifications: [
     // {
@@ -55,19 +55,19 @@ export const certificationsData = {
 {
   name: "National Quality Conference - Customer Quality Assessment Award",
   description:
-    "Awarded in recognition of outstanding commitment to customer satisfaction, service excellence, and continuous quality improvement at the National Quality Conference.",
+    "Awarded in recognition of outstanding commitment to customer satisfaction, service excellence and continuous quality improvement at the National Quality Conference.",
   logo: "/images/certifications/nqc.png",
 },
 {
   name: "Africa's Most Reliable Maritime Engineering Facility of the Year",
   description:
-    "Honored for consistent operational excellence, engineering reliability, and leadership in maritime infrastructure across the African continent.",
+    "Honored for consistent operational excellence, engineering reliability and leadership in maritime infrastructure across the African continent.",
   logo: "/images/certifications/maritime-award.png", 
 },
 {
   name: "West Africa's Most Sustainable Shipbuilding & Fabrication Yard, 2025",
   description:
-    "Recognized for leadership in sustainable practices, eco-conscious fabrication, and innovation in shipbuilding across West Africa.",
+    "Recognized for leadership in sustainable practices, eco-conscious fabrication and innovation in shipbuilding across West Africa.",
   logo: "/images/certifications/sustainability-award.png",
 },
 
@@ -84,7 +84,7 @@ export const certificationsData = {
 
   qualityManagement: {
     description:
-      "Our quality management system ensures consistent excellence in all our operations. We maintain rigorous standards through regular audits, continuous improvement processes, and comprehensive training programs.",
+      "Our quality management system ensures consistent excellence in all our operations. We maintain rigorous standards through regular audits, continuous improvement processes and comprehensive training programs.",
     standards: [
       {
         name: "Quality Control Procedures",
@@ -94,7 +94,7 @@ export const certificationsData = {
       {
         name: "Documentation & Traceability",
         description:
-          "Complete documentation of all work performed, materials used, and testing results for full traceability.",
+          "Complete documentation of all work performed, materials used and testing results for full traceability.",
       },
       {
         name: "Continuous Improvement",
@@ -116,7 +116,7 @@ export const certificationsData = {
       {
         name: "Waste Management",
         description:
-          "Comprehensive systems for the collection, treatment, and disposal of all waste materials in compliance with international regulations.",
+          "Comprehensive systems for the collection, treatment and disposal of all waste materials in compliance with international regulations.",
       },
       {
         name: "Emissions Control",
@@ -126,18 +126,18 @@ export const certificationsData = {
       {
         name: "Safety Protocols",
         description:
-          "Rigorous safety procedures, regular drills, and continuous training to prevent accidents and ensure rapid response to emergencies.",
+          "Rigorous safety procedures, regular drills and continuous training to prevent accidents and ensure rapid response to emergencies.",
       },
       {
         name: "Hazardous Materials",
         description:
-          "Strict controls on the use, storage, and disposal of hazardous materials, with comprehensive training for all personnel.",
+          "Strict controls on the use, storage and disposal of hazardous materials, with comprehensive training for all personnel.",
       },
     ],
   },
 
   certificationProcess:
-    "Our certification process involves rigorous internal audits, regular third-party assessments, and continuous monitoring of our operations. We maintain open communication with certification bodies and implement their recommendations promptly to ensure ongoing compliance with all standards.",
+    "Our certification process involves rigorous internal audits, regular third-party assessments and continuous monitoring of our operations. We maintain open communication with certification bodies and implement their recommendations promptly to ensure ongoing compliance with all standards.",
 
   // partners: [
   //   {

@@ -1,14 +1,14 @@
 export const dryDockingData = {
   overview:
-    "Naval Dockyard operates state-of-the-art dry dock facilities capable of accommodating vessels of various sizes, from small patrol boats to large merchant ships. Our comprehensive dry docking services include vessel inspection, hull cleaning and painting, propulsion system maintenance, and complete vessel overhauls.",
+    "Naval Dockyard operates state-of-the-art dry dock facilities capable of accommodating vessels of various sizes, from small patrol boats to large merchant ships. Our comprehensive dry docking services include vessel inspection, hull cleaning and painting, propulsion system maintenance and complete vessel overhauls.",
 
   keyFeatures: [
-    "Dock can accommodate vessels up to 180 meters in length and 10,000 tons in capacity",
-    "Advanced docking and undocking procedures ensuring vessel safety",
-    "Comprehensive hull inspection, cleaning, and coating services",
+    "Dock can accommodate vessels up to 180 meters length and 10,000 tons in capacity",
+    "Docking and undocking procedures ensuring vessel safety",
+    "Comprehensive hull inspection, cleaning and coating services",
     "Complete vessel overhaul capabilities",
     "Experienced team of engineers and technicians",
-    "Compliance with major classification society requirements",
+    "Compliance with classification society requirements",
     "Environmental containment systems for responsible operations",
   ],
 
@@ -16,14 +16,15 @@ export const dryDockingData = {
     {
       title: "Vessel Docking & Undocking",
       description:
-        "Safe and efficient docking and undocking procedures for vessels of all sizes, with precise control and monitoring throughout the process.",
+        "Safe and efficient docking and undocking procedures for vessels.",
       image: "/images/dry-docking/dry-dock-03.webp",
       capabilities: [
+        "Predocking survey",
+        "Production of docking plans",
         "Efficient pumping systems and water level management",
-        "Experienced docking masters overseeing all operations",
+        "Experienced dock masters.",
         "Block arrangements for various hull configurations",
         "Comprehensive pre-docking surveys and planning",
-        "Continuous monitoring during the docking process",
       ],
     },
     {
@@ -52,22 +53,22 @@ export const dryDockingData = {
       ],
     },
     {
-      title: "Underwater Equipment Servicing",
+      title: "Polishing, balancing, alignment an seal replacement for underwater equipments.",
       description:
-        "Maintenance and repair of underwater equipment including propellers, rudders, thrusters, and sea chests while the vessel is in dry dock.",
+        "Maintenance and repair of underwater equipment including propellers, rudders, thrusters and sea chests while the vessel is in dry dock.",
       image: "/images/img/propeller-works.JPG",
       capabilities: [
-        "Propeller removal, repair, and installation",
-        "Rudder and steering gear maintenance",
-        "Thruster overhaul and alignment",
-        "Sea chest cleaning and inspection",
+        "Propeller inspection, removal, repair and installation",
+        "Steering gear inspection & maintenance",
+        "Thruster inspection & maintenance",
+        "Sea chest inspection & cleaning",
         "Cathodic protection system installation and maintenance",
       ],
     },
     {
       title: "Hull Structural Repairs",
       description:
-        "Comprehensive structural repairs to vessel hulls, including steel replacement, crack repairs, and reinforcement of critical areas.",
+        "Comprehensive structural repairs to vessel hulls, including steel replacement, crack repairs and reinforcement of critical areas.",
       image: "/images/dry-docking/HallRepair.JPG",
       capabilities: [
         "Steel plate replacement",
@@ -80,7 +81,7 @@ export const dryDockingData = {
     {
       title: "Complete Vessel Overhauls",
       description:
-        "Comprehensive overhaul of vessels including all major systems, structures, and equipment to extend operational life and improve performance.",
+        "Comprehensive overhaul of vessels including all major systems, structures and equipment to extend operational life and improve performance.",
       image: "/images/dry-docking/dry-dock-08.webp",
       capabilities: [
         "Coordinated scheduling of multiple work packages",
@@ -96,7 +97,7 @@ export const dryDockingData = {
     {
       name: "Main Graving Dock",
       description:
-        "Our largest dry dock facility, capable of accommodating vessels up to 180 meters in length, including naval destroyers, merchant tankers, and container ships.",
+        "Our largest dry dock facility, capable of accommodating vessels up to 180 meters in length, including naval destroyers, merchant tankers, container ships and bulk carriers.",
       image: "/images/img/dry-docking-2.webp",
       specifications: [
         "Length: 180 meters",
@@ -114,13 +115,13 @@ export const dryDockingData = {
     {
       name: "Twin Dock",
       description:
-        "A dry dock designed for efficiency in servicing small to medium-sized vessels. The Twin Dock offers enhanced stability and structural support for maintenance and repairs.",
+        "the twin dock designed for efficiency in servicing small to medium-sized vessels. It provides a stable and structural support for maintenance and repairs.",
       image: "/images/img/twin-dock.JPG",
       specifications: [
         "Length: 50 meters",
         "Width: 15 meters",
-        "Tonnage: 250 tons",
         "Depth: 6 meters",
+        "Tonnage: 250 tons",
       ],
       capabilities: [
         "Small-Medium-sized merchant vessels",
@@ -136,27 +137,27 @@ export const dryDockingData = {
 
   process: {
     description:
-      "Our dry docking process is designed to ensure safety, efficiency, and quality throughout the vessel's time in our facility. From initial planning to final undocking, we maintain rigorous standards and clear communication with vessel owners and operators.",
+      "Our dry docking process is designed to ensure safety, efficiency and quality throughout the vessel's time in our facility. From initial planning to final undocking, we maintain rigorous standards and clear communication with vessel owners and operators.",
     steps: [
       {
-        title: "Pre-Docking Planning",
+        title: "Pre-Docking conferences",
         description:
-          "Comprehensive planning including vessel specifications review, docking plan development, and work scope definition to ensure efficient execution.",
+          "Comprehensive planning including vessel specifications review, docking plan development and work scope definition to ensure efficient execution.",
       },
       {
         title: "Vessel Arrival & Preparation",
         description:
-          "Coordination of vessel arrival, initial inspections, and preparation for docking including ballast adjustments and equipment securing.",
+          "Coordination of vessel arrival, initial inspections and preparation for docking including ballast adjustments and equipment securing.",
       },
       {
         title: "Docking Operation",
         description:
-          "Careful execution of the docking plan with continuous monitoring of vessel position, stability, and support structures throughout the process.",
+          "Careful execution of the docking plan with continuous monitoring of vessel position, stability and support structures throughout the process.",
       },
       {
         title: "Hull Cleaning & Inspection",
         description:
-          "Thorough cleaning of the hull followed by comprehensive inspection to identify all areas requiring attention and repair.",
+          "Thorough cleaning of the hull followed by comprehensive inspection to identify all areas requiring attention and repair. Ecofriendly disposal of waste materials and leak test after inspection. ",
       },
       {
         title: "Scheduled Work Execution",
@@ -164,9 +165,9 @@ export const dryDockingData = {
           "Systematic execution of all planned work packages with regular progress updates and quality control inspections.",
       },
       {
-        title: "Final Inspections & Testing",
+        title: "Final Inspections & Non-Destructive Testing",
         description:
-          "Comprehensive inspections and testing of all completed work, including classification society surveys as required.",
+          "Comprehensive inspections and testing of all completed work, in accordance to classification society surveys as required.",
       },
       {
         title: "Undocking & Sea Trials",

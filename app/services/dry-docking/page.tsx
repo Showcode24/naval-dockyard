@@ -27,7 +27,7 @@ export default function DryDocking() {
       {/* Overview Section */}
       <section className="py-12 px-4">
         <div className="container mx-auto">
-          <h2 className="text-3xl font-semibold text-center mb-8">Advanced Dry Dock Facilities</h2>
+          <h2 className="text-3xl font-semibold text-center mb-8">Dry Dock Facilities</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
             <div>
               <p className="text-gray-700 leading-relaxed mb-6">{dryDockingData.overview}</p>
@@ -66,15 +66,6 @@ export default function DryDocking() {
                 <div className="p-4 flex-grow">
                   <h3 className="text-xl font-semibold mb-3">{service.title}</h3>
                   <p className="text-gray-600 mb-4">{service.description}</p>
-                  <h4 className="font-medium mb-2">Capabilities:</h4>
-                  <ul className="text-sm space-y-1">
-                    {service.capabilities.map((capability, idx) => (
-                      <li key={idx} className="flex items-start">
-                        <ArrowRight className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
-                        <span>{capability}</span>
-                      </li>
-                    ))}
-                  </ul>
                 </div>
               </div>
             ))}

@@ -34,7 +34,7 @@ export default function NewsArchivePage() {
               Back to News
             </Link>
             <h1 className="text-4xl md:text-5xl font-bold mb-6">News Archive</h1>
-            <p className="text-xl text-gray-300">Browse our complete archive of news, updates, and press releases</p>
+            <p className="text-xl text-gray-300">Browse our complete archive of news, updates and press releases</p>
           </div>
         </div>
       </section>

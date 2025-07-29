@@ -1,17 +1,17 @@
 //military projects data
 export const militaryProjectsData = {
   overview:
-    "Naval Dockyard Limited (NDL) plays a critical role in supporting the Nigerian Navy and regional partners through indigenous warship construction, fleet maintenance, and modernization. NDL's expertise spans from building Seaward Defence Boats (SDBs) to refurbishing foreign naval vessels, thereby enhancing maritime security and regional cooperation.",
+    "Naval Dockyard Limited (NDL) plays a critical role in supporting the Nigerian Navy and regional partners through indigenous warship construction, fleet maintenance and modernization. NDL's expertise spans from building Seaward Defence Boats (SDBs) to refurbishing foreign naval vessels, thereby enhancing maritime security and regional cooperation.",
 
   securityNote:
-    "All military and naval projects adhere strictly to security protocols, including clearance requirements, secure workspaces, and confidential documentation. Naval Dockyard staff are regularly vetted and trained to maintain operational and information security throughout project lifecycles.",
+    "All military and naval projects adhere strictly to security protocols, including clearance requirements, secure workspaces and confidential documentation. Naval Dockyard staff are regularly vetted and trained to maintain operational and information security throughout project lifecycles.",
 
   projects: [
     {
       id: "mil-001",
       title: "Construction of NNS OJI– Indigenous Warship",
       description:
-        "Commissioned in 2021, NNS OJI(P-275) is a 43-meter Seaward Defence Boat built entirely by Nigerian Navy engineers at NDL. It features a 30mm remote-operated naval gun, three 12.7mm machine guns, and can be fitted with a 40mm grenade launcher.",
+        "Commissioned in 2021, NNS OJI(P-275) is a 43-meter Seaward Defence Boat built entirely by Nigerian Navy engineers at NDL. It features a 30mm remote-operated naval gun, three 12.7mm machine guns and can be fitted with a 40mm grenade launcher.",
       image: "https://tribuneonlineng.com/wp-content/uploads/2023/05/av.jpg",
       category: "construction",
       tags: ["Indigenous Warship", "Seaward Defence Boat", "Naval Engineering"],
@@ -23,7 +23,7 @@ export const militaryProjectsData = {
       id: "mil-002",
       title: "Refurbishment of Republic of Benin Navy Warships",
       description:
-        "NDL signed an agreement in 2024 to refurbish six naval vessels for the Benin Republic Navy to enhance maritime security in the GULF OF GUINEA. The ships include BNS PENDJARI, OUEME, ALIBORI, ZOU, MATELOT BRICE KPOMASSE, and COUFFO.",
+        "NDL signed an agreement in 2024 to refurbish six naval vessels for the Benin Republic Navy to enhance maritime security in the GULF OF GUINEA. The ships include BNS PENDJARI, OUEME, ALIBORI, ZOU, MATELOT BRICE KPOMASSE and COUFFO.",
       image: "/images/commercial/benin-navy-ship/benin-ship-20.JPG",
       category: "refurbishment",
       tags: ["Regional Cooperation", "Fleet Maintenance", "Maritime Security"],
@@ -112,7 +112,7 @@ export const militaryProjectsData = {
     //   id: "mil-009",
     //   title: "Upgrades to Naval Dockyard Facilities",
     //   description:
-    //     "To support its expanding role, NDL has continually upgraded its dockyard facilities, including CNC workshops, secured ship sheds, and modular build zones, aligning with global shipbuilding standards.",
+    //     "To support its expanding role, NDL has continually upgraded its dockyard facilities, including CNC workshops, secured ship sheds and modular build zones, aligning with global shipbuilding standards.",
     //   image:
     //     "https://www.dormanlongeng.com/wp-content/uploads/2024/06/0048-scaled.jpg",
     //   category: "infrastructure",
@@ -126,7 +126,7 @@ export const militaryProjectsData = {
   featuredCase: {
     title: "Commissioning of NNS OJI– Third-Generation Indigenous Warship",
     description:
-      "The commissioning of NNS OJI marked a major milestone in Nigeria's maritime self-sufficiency. Built entirely by Naval Dockyard engineers, it boasts advanced firepower, navigation, and durability. The project exemplifies NDL's expertise and dedication to homegrown naval excellence. The ship is deployed for patrol operations in Nigerian maritime space and other naval engagements.",
+      "The commissioning of NNS OJI marked a major milestone in Nigeria's maritime self-sufficiency. Built entirely by Naval Dockyard engineers, it boasts advanced firepower, navigation and durability. The project exemplifies NDL's expertise and dedication to homegrown naval excellence. The ship is deployed for patrol operations in Nigerian maritime space and other naval engagements.",
     image:
       "https://defence.gov.ng/wp-content/uploads/2021/12/Commissioning-of-Ships-5.jpeg",
     category: "Indigenous Warship Construction",

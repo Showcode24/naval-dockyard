@@ -1,6 +1,6 @@
 export const machineShopData = {
   overview:
-    "Our Machine Shop & Foundry Services provide comprehensive metal fabrication, machining, and casting solutions for maritime and industrial applications. With state-of-the-art equipment and skilled craftsmen, we deliver precision components and customized fabrications to meet your exact specifications.",
+    "Our Machine Shop & Foundry Services provide comprehensive metal fabrication, machining and casting solutions for maritime and industrial applications. With state-of-the-art equipment and skilled craftsmen, we deliver precision components and customized fabrications to meet your exact specifications.",
   keyFeatures: [
     "Advanced CNC machining capabilities",
     "Comprehensive metal casting and foundry services",

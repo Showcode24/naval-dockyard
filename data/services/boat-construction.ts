@@ -1,10 +1,10 @@
 export const boatConstructionData = {
   heroImage: "/images/barge/barge-06.webp",
   overview:
-    "Our Boat & Barge Construction services provide comprehensive design, fabrication, and outfitting solutions for merchant and specialized vessels. With advanced facilities and experienced shipbuilders, we deliver high-quality watercraft tailored to your specific operational requirements and performance expectations.",
+    "Our Boat & Barge Construction services provide comprehensive design, fabrication and outfitting solutions for merchant and specialized vessels. With advanced facilities and experienced shipbuilders, we deliver high-quality watercraft tailored to your specific operational requirements and performance expectations.",
   keyFeatures: [
     "Customized design and engineering capabilities",
-    "Steel, aluminum, and composite construction",
+    "Steel, aluminum and composite construction",
     "Complete outfitting and systems integration",
     "Rigorous quality control and testing",
     "Regulatory compliance and certification support",
@@ -14,7 +14,7 @@ export const boatConstructionData = {
     {
       title: "Customized Boat Construction",
       description:
-        "Design and construction of custom boats for merchant, military, and specialized applications.",
+        "Design and construction of custom boats for merchant, military and specialized applications.",
       image: "/images/barge/barge-08.webp",
       capabilities: [
         "Workboats and crew transfer vessels",
@@ -26,7 +26,7 @@ export const boatConstructionData = {
     {
       title: "Barge Construction",
       description:
-        "Fabrication of barges and floating platforms for cargo transport, work platforms, and specialized applications.",
+        "Fabrication of barges and floating platforms for cargo transport, work platforms and specialized applications.",
       image: "/images/barge/barge-06.webp",
       capabilities: [
         "Deck cargo barges",
@@ -38,7 +38,7 @@ export const boatConstructionData = {
     {
       title: "Vessel Outfitting",
       description:
-        "Comprehensive outfitting services including mechanical systems, electrical systems, and interior accommodations.",
+        "Comprehensive outfitting services including mechanical systems, electrical systems and interior accommodations.",
       image: "/images/barge/barge-04.webp",
       capabilities: [
         "Propulsion system installation",
@@ -62,7 +62,7 @@ export const boatConstructionData = {
     {
       title: "Systems Integration",
       description:
-        "Installation and integration of mechanical, electrical, and navigation systems.",
+        "Installation and integration of mechanical, electrical and navigation systems.",
     },
     {
       title: "Testing & Delivery",

@@ -6,7 +6,7 @@ export default function motorRewindingPage() {
   const pageData = {
     heroImage: motorRewindingData.heroImage,
     heroTitle: "Electrical Motor Rewinding",
-    heroSubtitle: "Expert motor repair, rewinding, and maintenance services to extend service life and improve performance",
+    heroSubtitle: "Expert motor repair, rewinding and maintenance services to extend service life and improve performance",
     overview: motorRewindingData.overview,
     keyFeatures: motorRewindingData.keyFeatures,
     overviewImage: motorRewindingData.overviewImage,

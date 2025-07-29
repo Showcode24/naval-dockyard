@@ -1,6 +1,6 @@
 export const marineLogisticsData = {
   overview:
-    "Our Marine Logistics Base Service provides comprehensive support for maritime operations, offering strategic logistics solutions for vessels of all sizes. With state-of-the-art facilities and experienced personnel, we ensure efficient handling of cargo, supplies, and equipment to keep your maritime operations running smoothly.",
+    "Our Marine Logistics Base Service provides comprehensive support for maritime operations, offering strategic logistics solutions for vessels of all sizes. With state-of-the-art facilities and experienced personnel, we ensure efficient handling of cargo, supplies and equipment to keep your maritime operations running smoothly.",
   keyFeatures: [
     "Strategic waterfront location with deep water access",
     "Comprehensive vessel support services",
@@ -12,7 +12,7 @@ export const marineLogisticsData = {
     {
       title: "Supply Chain Management",
       description:
-        "Comprehensive maritime supply chain solutions ensuring timely delivery of parts, equipment, and consumables to vessels.",
+        "Comprehensive maritime supply chain solutions ensuring timely delivery of parts, equipment and consumables to vessels.",
       image:
         "",
       capabilities: [
@@ -37,7 +37,7 @@ export const marineLogisticsData = {
     {
       title: "Crew Logistics",
       description:
-        "End-to-end crew logistics services including transportation, accommodation, and documentation support.",
+        "End-to-end crew logistics services including transportation, accommodation and documentation support.",
       image:
         "",
       capabilities: [
@@ -57,7 +57,7 @@ export const marineLogisticsData = {
     {
       title: "Resource Allocation",
       description:
-        "Strategic allocation of resources, equipment, and personnel to meet your specific needs.",
+        "Strategic allocation of resources, equipment and personnel to meet your specific needs.",
     },
     {
       title: "Implementation",

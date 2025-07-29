@@ -10,7 +10,7 @@ import {
 
 export const facilitiesData = {
   overview:
-    "Naval Dockyard Limited operates one of the most advanced ship repair and maintenance facilities in West Africa. Our 75-acre waterfront complex includes multiple dry docks, fabrication workshops, and specialized repair facilities equipped with state-of-the-art technology.",
+    "Naval Dockyard Limited operates one of the most advanced ship repair and maintenance facilities in West Africa. Our 75-acre waterfront complex includes multiple dry docks, fabrication workshops and specialized repair facilities equipped with state-of-the-art technology.",
 
   highlights: [
     "75-acre waterfront facility with deep-water access.",
@@ -25,7 +25,7 @@ export const facilitiesData = {
     {
       title: "Main Graving Dock",
       description:
-        "Our primary dry docking facility, designed to accommodate large vessels up to 180 meters in length. Ideal for naval destroyers, merchant tankers, and container ships, this dock ensures operational efficiency and safety.",
+        "Our primary dry docking facility, designed to accommodate large vessels up to 180 meters in length. Ideal for naval destroyers, merchant tankers and container ships, this dock ensures operational efficiency and safety.",
       image: "/images/img/dry-docking-2.webp",
       features: [
         "Computer-controlled pumping system for accurate docking.",
@@ -62,10 +62,10 @@ export const facilitiesData = {
     {
       title: "Mechanical & Fabrication Workshop",
       description:
-        "A combined state-of-the-art mechanical and fabrication facility, offering high-precision work with steel, aluminum, and other alloys. It is equipped with modern machines and skilled professionals capable of fabricating complex components and delivering high-end engineering services.",
+        "A combined state-of-the-art mechanical and fabrication facility, offering high-precision work with steel, aluminum and other alloys. It is equipped with modern machines and skilled professionals capable of fabricating complex components and delivering high-end engineering services.",
       image: "/images/facilities/heavy-engineering.JPG",
       features: [
-        "Turning, Milling, Shaping, and Boring (vertical & horizontal).",
+        "Turning, Milling, Shaping and Boring (vertical & horizontal).",
         "Precision grinding for cylindrical surfaces.",
         "16m & 6m Lathe machines.",
         "Heavy engineering bays and certified electrical/mechanical sections.",
@@ -111,7 +111,7 @@ export const facilitiesData = {
     {
       title: "Carpentry Workshop",
       description:
-        "Well-equipped carpentry facility for joinery and refurbishing of wooden decks, deckheads, offices, and vessel interiors. Staffed with competent craftsmen for delivery of customized projects.",
+        "Well-equipped carpentry facility for joinery and refurbishing of wooden decks, deckheads, offices and vessel interiors. Staffed with competent craftsmen for delivery of customized projects.",
       image: "/images/facilities/carpentry-facility.JPG",
       features: [
         "Sawmill with overhead crane.",
@@ -136,12 +136,12 @@ export const facilitiesData = {
     {
       title: "Steel Workshop",
       description:
-        "This workshop supports major steel fabrication and welding operations with advanced equipment for cutting, shaping, and pressing.",
+        "This workshop supports major steel fabrication and welding operations with advanced equipment for cutting, shaping and pressing.",
       image: "/images/facilities/steel-fabrication-facility.JPG",
       features: [
         "Plasma CNC machine.",
         "300-ton hydraulic press and 30mm plate rolling machine.",
-        "GMAW, MIG/MAG, and TIG welding machines.",
+        "GMAW, MIG/MAG and TIG welding machines.",
         "Pipe bending.",
         "Rolling Machine, Guillotine",
         "Dishing Machine",
@@ -184,13 +184,13 @@ export const facilitiesData = {
       description:
         "Advanced computer-controlled machining equipment for precision component manufacturing and repair.",
       capabilities:
-        "5-axis machining, tolerances to 0.01mm, materials including steel, aluminum, bronze, and composites.",
+        "5-axis machining, tolerances to 0.01mm, materials including steel, aluminum, bronze and composites.",
       icon: Cog,
     },
     {
       title: "Hydraulic Systems",
       description:
-        "Specialized equipment for testing, repair, and calibration of hydraulic systems used in marine applications.",
+        "Specialized equipment for testing, repair and calibration of hydraulic systems used in marine applications.",
       capabilities:
         "Pressure testing up to 10,000 psi, flow rates up to 500 GPM, contamination analysis to ISO standards.",
       icon: Droplets,
@@ -200,7 +200,7 @@ export const facilitiesData = {
       description:
         "State-of-the-art welding and cutting equipment for all types of marine metals and thicknesses.",
       capabilities:
-        "All welding processes including SMAW, GMAW, GTAW, FCAW, and submerged arc; certified to international standards.",
+        "All welding processes including SMAW, GMAW, GTAW, FCAW and submerged arc; certified to international standards.",
       icon: Hammer,
     },
     {
@@ -208,7 +208,7 @@ export const facilitiesData = {
       description:
         "Comprehensive electrical testing and repair facilities for marine power generation and distribution systems.",
       capabilities:
-        "Testing and repair of generators up to 15MW, switchgear, automation systems, and navigation equipment.",
+        "Testing and repair of generators up to 15MW, switchgear, automation systems and navigation equipment.",
       icon: Zap,
     },
     {

@@ -1,6 +1,6 @@
 export const offshoreData = {
   overview:
-    "Naval Dockyard provides specialized maintenance and repair services for offshore platforms, subsea infrastructure, and related marine equipment. Our experienced team combines technical expertise with practical knowledge of offshore operations to deliver reliable solutions for the oil and gas industry.",
+    "Naval Dockyard provides specialized maintenance and repair services for offshore platforms, subsea infrastructure and related marine equipment. Our experienced team combines technical expertise with practical knowledge of offshore operations to deliver reliable solutions for the oil and gas industry.",
 
   keyFeatures: [
     "Comprehensive maintenance and repair services for offshore platforms",
@@ -29,7 +29,7 @@ export const offshoreData = {
     {
       title: "Subsea Infrastructure Support",
       description:
-        "Installation, maintenance, and repair of underwater pipelines and associated subsea equipment, utilizing specialized tools and techniques.",
+        "Installation, maintenance and repair of underwater pipelines and associated subsea equipment, utilizing specialized tools and techniques.",
       image: "/images/services/offshore-subsea.jpg",
       capabilities: [
         "Pipeline inspection and repair",
@@ -42,7 +42,7 @@ export const offshoreData = {
     {
       title: "Equipment Installation",
       description:
-        "Professional installation of specialized equipment on offshore platforms and vessels, including cranes, winches, and drilling equipment.",
+        "Professional installation of specialized equipment on offshore platforms and vessels, including cranes, winches and drilling equipment.",
       image: "/images/services/offshore-equipment.jpg",
       capabilities: [
         "Crane installation and certification",
@@ -68,7 +68,7 @@ export const offshoreData = {
     {
       title: "Offshore Vessel Support",
       description:
-        "Specialized support services for offshore support vessels, including maintenance, repair, and modification to meet operational requirements.",
+        "Specialized support services for offshore support vessels, including maintenance, repair and modification to meet operational requirements.",
       image: "/images/services/offshore-vessel.jpg",
       capabilities: [
         "Dynamic positioning system maintenance",
@@ -97,7 +97,7 @@ export const offshoreData = {
     {
       name: "Platform Supply Vessels (PSV)",
       description:
-        "Vessels designed to transport supplies, equipment, and personnel to and from offshore platforms and other offshore installations.",
+        "Vessels designed to transport supplies, equipment and personnel to and from offshore platforms and other offshore installations.",
       image: "/images/services/offshore-psv.jpg",
       services: [
         "Dynamic positioning system maintenance",
@@ -110,7 +110,7 @@ export const offshoreData = {
     {
       name: "Anchor Handling Tug Supply (AHTS) Vessels",
       description:
-        "Specialized vessels designed for anchor handling, towing, and supply duties for offshore drilling rigs and platforms.",
+        "Specialized vessels designed for anchor handling, towing and supply duties for offshore drilling rigs and platforms.",
       image: "/images/services/offshore-ahts.jpg",
       services: [
         "Winch and towing equipment maintenance",
@@ -123,7 +123,7 @@ export const offshoreData = {
     {
       name: "Offshore Construction Vessels",
       description:
-        "Specialized vessels equipped for offshore construction activities including installation of platforms, pipelines, and subsea structures.",
+        "Specialized vessels equipped for offshore construction activities including installation of platforms, pipelines and subsea structures.",
       image: "/images/services/offshore-construction.jpg",
       services: [
         "Crane maintenance and certification",
@@ -136,7 +136,7 @@ export const offshoreData = {
     {
       name: "Diving Support Vessels",
       description:
-        "Vessels specifically designed to support diving operations for underwater inspection, maintenance, and repair activities.",
+        "Vessels specifically designed to support diving operations for underwater inspection, maintenance and repair activities.",
       image: "/images/services/offshore-diving.jpg",
       services: [
         "Diving equipment maintenance",
@@ -150,12 +150,12 @@ export const offshoreData = {
 
   safety: {
     description:
-      "Safety is our highest priority in all offshore operations. We maintain rigorous safety standards, procedures, and training programs to ensure the wellbeing of all personnel and the protection of assets and the environment.",
+      "Safety is our highest priority in all offshore operations. We maintain rigorous safety standards, procedures and training programs to ensure the wellbeing of all personnel and the protection of assets and the environment.",
     standards: [
       {
         name: "Personnel Certification",
         description:
-          "All personnel working on offshore projects are certified in accordance with industry standards including BOSIET, HUET, and other relevant safety training.",
+          "All personnel working on offshore projects are certified in accordance with industry standards including BOSIET, HUET and other relevant safety training.",
       },
       {
         name: "Risk Assessment",

@@ -264,7 +264,7 @@ export default function MediaGuidelinesPage() {
                     <div>
                       <h2 className="text-2xl font-bold mb-4">Download Complete Guidelines</h2>
                       <p className="mb-6">
-                        For comprehensive brand guidelines including detailed specifications, additional examples, and
+                        For comprehensive brand guidelines including detailed specifications, additional examples and
                         high-resolution assets, download our complete brand guidelines package.
                       </p>
                       <Button variant="secondary" className="flex items-center">

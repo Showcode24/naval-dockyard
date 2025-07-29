@@ -6,7 +6,7 @@ export const carpentryData = {
   qualityImage:
     "/images/carpentry/carpentry2.jpg",
   overview:
-    "Our Carpentry & Furniture Works provide customized woodworking solutions for maritime and merchant applications. From vessel interiors to custom furniture, our skilled craftsmen combine traditional woodworking techniques with modern technology to create beautiful, functional, and durable wooden components and furnishings.",
+    "Our Carpentry & Furniture Works provide customized woodworking solutions for maritime and merchant applications. From vessel interiors to custom furniture, our skilled craftsmen combine traditional woodworking techniques with modern technology to create beautiful, functional and durable wooden components and furnishings.",
   keyFeatures: [
     "Customized design and fabrication capabilities",
     "Marine-grade materials and finishes",
@@ -18,7 +18,7 @@ export const carpentryData = {
     {
       title: "Marine Carpentry",
       description:
-        "Specialized woodworking services for vessels, including interior outfitting, cabinetry, and structural components.",
+        "Specialized woodworking services for vessels, including interior outfitting, cabinetry and structural components.",
       image:
         "/images/carpentry/carpentry-one.JPG",
       capabilities: [
@@ -44,7 +44,7 @@ export const carpentryData = {
     {
       title: "Repair & Restoration",
       description:
-        "Expert repair and restoration services for wooden components, antique furniture, and historic vessels.",
+        "Expert repair and restoration services for wooden components, antique furniture and historic vessels.",
       image:
         "/images/carpentry/carpentry-three.JPG",
       capabilities: [
@@ -64,7 +64,7 @@ export const carpentryData = {
     {
       title: "Material Selection",
       description:
-        "Expert guidance on wood species and materials based on application, aesthetics, and durability requirements.",
+        "Expert guidance on wood species and materials based on application, aesthetics and durability requirements.",
     },
     {
       title: "Fabrication",
@@ -79,7 +79,7 @@ export const carpentryData = {
   ],
   qualityAssurance: {
     description:
-      "Our Carpentry & Furniture Works adhere to the highest standards of craftsmanship and quality. We implement rigorous quality control measures throughout the fabrication process to ensure beautiful, functional, and durable results.",
+      "Our Carpentry & Furniture Works adhere to the highest standards of craftsmanship and quality. We implement rigorous quality control measures throughout the fabrication process to ensure beautiful, functional and durable results.",
     standards: [
       {
         name: "AWI Standards",

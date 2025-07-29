@@ -15,7 +15,7 @@ import {
 export const heroData = {
   headline: "Naval Dockyard Limited: Excellence in Maritime Engineering",
   subheadline:
-    "Providing world-class ship repair, maintenance, and engineering services to the Nigerian Navy and merchant maritime sector across West Africa.",
+    "Providing world-class ship repair, maintenance and engineering services to the Nigerian Navy and merchant maritime sector across West Africa.",
   primaryCTA: "Request Our Services",
   secondaryCTA: "Explore Our Capabilities",
 };
@@ -109,7 +109,7 @@ export const serviceSummaryData: ServiceSummary[] = [
     title: "Ship Design & Construction",
     description: "Expert Ship Design & Construction and design services",
     extendedDescription:
-      "Our naval architects provide consultation for new builds, modifications, and vessel performance analysis tailored to West African maritime conditions.",
+      "Our naval architects provide consultation for new builds, modifications and vessel performance analysis tailored to West African maritime conditions.",
     image: "/images/ship-design/ship-design-6.webp",
     icon: Ruler,
     features: [
@@ -281,7 +281,7 @@ export const heroSlidesData = [
   {
     headline: "Excellence in Naval Engineering & Ship Repair",
     subheadline:
-      "Providing comprehensive maintenance, repair, and overhaul services for naval and merchant vessels with precision and reliability.",
+      "Providing comprehensive maintenance, repair and overhaul services for naval and merchant vessels with precision and reliability.",
     primaryCTA: "Request a Quote",
     primaryCTALink: "/contact",
     secondaryCTA: "Explore Services",

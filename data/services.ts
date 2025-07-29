@@ -21,17 +21,17 @@ export const serviceData = {
         {
           title: "Hull, Deck & Superstructure Repairs",
           description:
-            "Complete structural repairs for all vessel types, including hull damage repair, deck reconstruction, and superstructure modifications.",
+            "Complete structural repairs for all vessel types, including hull damage repair, deck reconstruction and superstructure modifications.",
         },
         {
           title: "Propulsion System Servicing",
           description:
-            "Comprehensive maintenance and repair of engines, shafts, propellers, and all propulsion-related systems.",
+            "Comprehensive maintenance and repair of engines, shafts, propellers and all propulsion-related systems.",
         },
         {
           title: "Electrical & Electronic Systems Upgrades",
           description:
-            "Installation, repair, and upgrading of electrical systems, navigation equipment, and communication technology.",
+            "Installation, repair and upgrading of electrical systems, navigation equipment and communication technology.",
         },
         {
           title: "Preventative Maintenance Programs",
@@ -56,7 +56,7 @@ export const serviceData = {
         {
           title: "Blasting & Painting",
           description:
-            "Surface preparation, including abrasive blasting, and application of marine-grade coating systems to protect hull surfaces.",
+            "Surface preparation, including abrasive blasting and application of marine-grade coating systems to protect hull surfaces.",
         },
         {
           title: "Hull Protection & Anti-Fouling Coating",
@@ -66,7 +66,7 @@ export const serviceData = {
         {
           title: "Complete Vessel Overhauls",
           description:
-            "Comprehensive refurbishment of vessels, including all systems, structures, and components to extend operational life.",
+            "Comprehensive refurbishment of vessels, including all systems, structures and components to extend operational life.",
         },
       ],
     },
@@ -81,17 +81,17 @@ export const serviceData = {
         {
           title: "Metal Fabrication",
           description:
-            "Design and fabrication of metal components, structures, and systems for marine applications.",
+            "Design and fabrication of metal components, structures and systems for marine applications.",
         },
         {
           title: "Welding & Structural Engineering",
           description:
-            "Specialized welding services for all marine metals, including aluminum, steel, and exotic alloys, with full structural engineering capabilities.",
+            "Specialized welding services for all marine metals, including aluminum, steel and exotic alloys, with full structural engineering capabilities.",
         },
         {
           title: "Pipe Fitting and Production",
           description:
-            "Manufacturing and installation of complex piping systems for all vessel applications, including fuel, water, and hydraulic systems.",
+            "Manufacturing and installation of complex piping systems for all vessel applications, including fuel, water and hydraulic systems.",
         },
         {
           title: "Precision Fabrication",
@@ -104,7 +104,7 @@ export const serviceData = {
       title: "Ship Design & Construction",
       slug: "naval-architecture",
       description:
-        "Our experienced naval architects and marine engineers provide expert consultation for new builds, modifications, and performance analysis to optimize your vessel's operation and compliance with regulations.",
+        "Our experienced naval architects and marine engineers provide expert consultation for new builds, modifications and performance analysis to optimize your vessel's operation and compliance with regulations.",
       icon: Ruler,
       image: "/images/img/ship-design.webp",
       features: [
@@ -121,7 +121,7 @@ export const serviceData = {
         {
           title: "Performance Analysis",
           description:
-            "Comprehensive analysis of vessel performance, including stability, propulsion efficiency, and seakeeping characteristics.",
+            "Comprehensive analysis of vessel performance, including stability, propulsion efficiency and seakeeping characteristics.",
         },
         {
           title: "Regulatory Compliance Support",
@@ -146,7 +146,7 @@ export const serviceData = {
         {
           title: "Precious Metal Plating",
           description:
-            "Gold, silver, and other precious metal plating for specialized applications requiring superior conductivity and corrosion resistance.",
+            "Gold, silver and other precious metal plating for specialized applications requiring superior conductivity and corrosion resistance.",
         },
         {
           title: "Corrosion-Resistant Coatings",
@@ -156,7 +156,7 @@ export const serviceData = {
         {
           title: "Customized Specifications for Marine Environments",
           description:
-            "Tailored electroplating services to meet specific requirements for thickness, hardness, and performance in challenging marine conditions.",
+            "Tailored electroplating services to meet specific requirements for thickness, hardness and performance in challenging marine conditions.",
         },
       ],
     },
@@ -181,7 +181,7 @@ export const serviceData = {
         {
           title: "Quality Testing & Certification",
           description:
-            "Comprehensive testing of galvanized coatings for thickness, adhesion, and uniformity, with certification to relevant marine standards.",
+            "Comprehensive testing of galvanized coatings for thickness, adhesion and uniformity, with certification to relevant marine standards.",
         },
         {
           title: "Extended Lifespan for Marine Metal Components",
@@ -194,23 +194,23 @@ export const serviceData = {
     //   title: "Offshore & Oil & Gas Support",
     //   slug: "offshore-support",
     //   description:
-    //     "We provide specialized maintenance and repair services for offshore platforms, subsea infrastructure, and related marine equipment, ensuring safe and efficient operations in challenging environments.",
+    //     "We provide specialized maintenance and repair services for offshore platforms, subsea infrastructure and related marine equipment, ensuring safe and efficient operations in challenging environments.",
     //   icon: Cog,
     //   image: "/images/img/offshore-large.webp",
     //   features: [
     //     {
     //       title: "Maintenance & Repair for Offshore Platforms",
     //       description:
-    //         "Comprehensive inspection, maintenance, and repair services for fixed and floating offshore structures.",
+    //         "Comprehensive inspection, maintenance and repair services for fixed and floating offshore structures.",
     //     },
     //     {
     //       title: "Pipeline & Subsea Infrastructure Support",
-    //       description: "Installation, maintenance, and repair of underwater pipelines and associated subsea equipment.",
+    //       description: "Installation, maintenance and repair of underwater pipelines and associated subsea equipment.",
     //     },
     //     {
     //       title: "Equipment Installations",
     //       description:
-    //         "Professional installation of specialized equipment on offshore platforms and vessels, including cranes, winches, and drilling equipment.",
+    //         "Professional installation of specialized equipment on offshore platforms and vessels, including cranes, winches and drilling equipment.",
     //     },
     //     {
     //       title: "Safety System Upgrades",

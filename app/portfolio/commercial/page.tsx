@@ -160,7 +160,7 @@ export default function CommercialPortfolioPage() {
               </div>
               <h3 className="text-xl font-bold mb-3">Efficiency Improvements</h3>
               <p className="text-muted-foreground">
-                Beyond repairs, we offer solutions to improve vessel efficiency, reduce fuel consumption, and minimize
+                Beyond repairs, we offer solutions to improve vessel efficiency, reduce fuel consumption and minimize
                 environmental impact.
               </p>
             </div>
@@ -180,7 +180,7 @@ export default function CommercialPortfolioPage() {
                 <h2 className="text-2xl font-bold mb-4">Client Testimonial</h2>
                 <blockquote className="text-lg italic text-muted-foreground mb-6">
                   "Naval Dockyard has been our trusted partner for vessel maintenance for over a decade. Their
-                  attention to detail, technical expertise, and commitment to deadlines have made them an invaluable
+                  attention to detail, technical expertise and commitment to deadlines have made them an invaluable
                   part of our fleet management strategy."
                 </blockquote>
                 <p className="font-bold">Sarah Johnson</p>

@@ -88,7 +88,7 @@ export default function CertificationsPage() {
               transition={{ duration: 0.6, delay: 0.4 }}
               style={{ x: mousePosition.x * 5, y: mousePosition.y * 5 }}
             >
-              Our commitment to quality, safety, and environmental standards
+              Our commitment to quality, safety and environmental standards
             </motion.p>
           </div>
         </div>
@@ -166,7 +166,7 @@ export default function CertificationsPage() {
                       <p className="text-muted-foreground">
                         {(selectedCertification !== null &&
                           (certificationsData.certifications[selectedCertification] as any).scope) ||
-                          "This certification covers all our shipbuilding and repair operations, including design, manufacturing, and quality control processes."}
+                          "This certification covers all our shipbuilding and repair operations, including design, manufacturing and quality control processes."}
                       </p>
                     </div>
 

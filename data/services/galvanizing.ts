@@ -3,7 +3,7 @@ export const galvanizingData = {
     "Our industrial-scale hot-dip galvanizing services provide long-lasting protection against corrosion for steel components used in marine and offshore applications. This process creates a metallurgically bonded zinc coating that shields steel from harsh environmental conditions, significantly extending service life and reducing maintenance costs.",
 
   keyFeatures: [
-    "Complete protection including edges, welds, and recessed areas",
+    "Complete protection including edges, welds and recessed areas",
     "Metallurgical bond that won't peel, flake, or chip like paint",
     "Abrasion and impact resistance for demanding applications",
     "Environmentally sustainable and 100% recyclable coating",
@@ -40,7 +40,7 @@ export const galvanizingData = {
     {
       title: "Quality Testing & Certification",
       description:
-        "Comprehensive testing of galvanized coatings for thickness, adhesion, and uniformity, with certification to relevant marine standards.",
+        "Comprehensive testing of galvanized coatings for thickness, adhesion and uniformity, with certification to relevant marine standards.",
       image: "/images/electroplating/electroplating-04.webp",
       capabilities: [
         "Coating thickness measurement using magnetic gauges",
@@ -62,7 +62,7 @@ export const galvanizingData = {
     {
       title: "Surface Preparation",
       description:
-        "Thorough cleaning through caustic degreasing, acid pickling, and fluxing to remove all contaminants and prepare the steel surface.",
+        "Thorough cleaning through caustic degreasing, acid pickling and fluxing to remove all contaminants and prepare the steel surface.",
     },
     {
       title: "Galvanizing",
@@ -77,7 +77,7 @@ export const galvanizingData = {
     {
       title: "Finishing & Certification",
       description:
-        "Final processing including removal of excess zinc, quality testing, and preparation of certification documentation.",
+        "Final processing including removal of excess zinc, quality testing and preparation of certification documentation.",
     },
   ],
 

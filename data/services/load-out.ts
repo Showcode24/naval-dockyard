@@ -1,6 +1,6 @@
 export const loadOutData = {
   overview:
-    "Our Load-out Services provide specialized solutions for the safe and efficient transfer of heavy structures from land to water. With advanced equipment and experienced personnel, we handle complex load-out operations for offshore platforms, modules, and other large-scale maritime structures.",
+    "Our Load-out Services provide specialized solutions for the safe and efficient transfer of heavy structures from land to water. With advanced equipment and experienced personnel, we handle complex load-out operations for offshore platforms, modules and other large-scale maritime structures.",
   keyFeatures: [
     "Comprehensive engineering and planning for load-out operations",
     "Advanced hydraulic systems for controlled movement",
@@ -25,7 +25,7 @@ export const loadOutData = {
     {
       title: "Equipment Mobilization",
       description:
-        "Deployment of specialized load-out equipment including skid tracks, hydraulic systems, and monitoring tools.",
+        "Deployment of specialized load-out equipment including skid tracks, hydraulic systems and monitoring tools.",
       image:
         "https://thenavalarch.com/wp-content/uploads/Lifted-loadout-www.gspoffshore.com_.jpg",
       capabilities: [

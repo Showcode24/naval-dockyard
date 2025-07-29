@@ -2,42 +2,42 @@ import { FileText, BarChart, Bell, Clock, DollarSign, FileCheck } from "lucide-r
 
 export const portalData = {
   overview:
-    "The Naval Dockyard Vendor Portal provides registered suppliers with secure access to manage their account, view and respond to tender opportunities, submit invoices, and track payment status. This centralized platform streamlines communication and enhances collaboration between our procurement team and our valued suppliers.",
+    "The Naval Dockyard Vendor Portal provides registered suppliers with secure access to manage their account, view and respond to tender opportunities, submit invoices and track payment status. This centralized platform streamlines communication and enhances collaboration between our procurement team and our valued suppliers.",
 
   features: [
     {
       title: "Tender Management",
       description:
-        "View current tender opportunities, download tender documents, submit bids, and track the status of your submissions.",
+        "View current tender opportunities, download tender documents, submit bids and track the status of your submissions.",
       icon: FileText,
     },
     {
       title: "Performance Metrics",
       description:
-        "Access your vendor performance metrics including delivery compliance, quality ratings, and overall performance score.",
+        "Access your vendor performance metrics including delivery compliance, quality ratings and overall performance score.",
       icon: BarChart,
     },
     {
       title: "Notifications",
       description:
-        "Receive alerts for new tender opportunities, bid status updates, and important announcements from our procurement team.",
+        "Receive alerts for new tender opportunities, bid status updates and important announcements from our procurement team.",
       icon: Bell,
     },
     {
       title: "Order Tracking",
-      description: "View and manage purchase orders, delivery schedules, and order status updates in real-time.",
+      description: "View and manage purchase orders, delivery schedules and order status updates in real-time.",
       icon: Clock,
     },
     {
       title: "Invoice Management",
       description:
-        "Submit invoices electronically, check payment status, and access payment history for improved financial visibility.",
+        "Submit invoices electronically, check payment status and access payment history for improved financial visibility.",
       icon: DollarSign,
     },
     {
       title: "Document Repository",
       description:
-        "Access and manage all your vendor documentation including certifications, contracts, and compliance records.",
+        "Access and manage all your vendor documentation including certifications, contracts and compliance records.",
       icon: FileCheck,
     },
   ],
@@ -56,7 +56,7 @@ export const portalData = {
     {
       question: "How do I update my company information?",
       answer:
-        "Log in to the portal and navigate to the 'Company Profile' section. Here you can update your contact information, certifications, and other company details. Some changes may require verification by our procurement team.",
+        "Log in to the portal and navigate to the 'Company Profile' section. Here you can update your contact information, certifications and other company details. Some changes may require verification by our procurement team.",
     },
     {
       question: "How will I know when new tender opportunities are available?",

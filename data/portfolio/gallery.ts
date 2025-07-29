@@ -1,6 +1,6 @@
 export const galleryData = {
   overview:
-    "Our project gallery showcases the transformation of vessels through our repair, maintenance, and modernization services. Browse through before-and-after images of our work on military and merchant vessels.",
+    "Our project gallery showcases the transformation of vessels through our repair, maintenance and modernization services. Browse through before-and-after images of our work on military and merchant vessels.",
 
   images: [
     {

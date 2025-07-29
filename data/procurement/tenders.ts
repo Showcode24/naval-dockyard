@@ -62,7 +62,7 @@ export const tendersData: TendersDataType = {
     "Review tender documents and requirements carefully",
     "Submit questions for clarification during the Q&A period",
     "Prepare and submit bid according to specified format and deadline",
-    "Bids are evaluated based on technical compliance, price, and other criteria",
+    "Bids are evaluated based on technical compliance, price and other criteria",
     "Shortlisted bidders may be invited for presentations or negotiations",
     "Contract is awarded to the successful bidder",
   ],
@@ -113,7 +113,7 @@ export const tendersData: TendersDataType = {
     {
       id: "T-2023-041",
       title: "Dry Dock Gate Maintenance Services",
-      description: "Specialized maintenance services for dry dock gates, including seal replacement, structural inspection, and hydraulic system servicing.",
+      description: "Specialized maintenance services for dry dock gates, including seal replacement, structural inspection and hydraulic system servicing.",
       category: "Specialized Services",
       referenceNumber: "NDY/T/2023/041",
       publishDate: "June 5, 2023",
@@ -151,7 +151,7 @@ export const tendersData: TendersDataType = {
     {
       id: "T-2023-040",
       title: "Supply of Welding Consumables",
-      description: "Supply of high-quality welding electrodes, wires, and fluxes for various applications including specialized marine-grade materials.",
+      description: "Supply of high-quality welding electrodes, wires and fluxes for various applications including specialized marine-grade materials.",
       category: "Materials & Supplies",
       referenceNumber: "NDY/T/2023/040",
       publishDate: "June 1, 2023",
@@ -264,7 +264,7 @@ export const tendersData: TendersDataType = {
     {
       id: "T-2023-037",
       title: "IT Infrastructure Upgrade",
-      description: "Upgrade of network switches, routers, firewalls, and server storage for naval dockyard's administrative and operations buildings.",
+      description: "Upgrade of network switches, routers, firewalls and server storage for naval dockyard's administrative and operations buildings.",
       category: "IT & Technology",
       referenceNumber: "NDY/T/2023/037",
       publishDate: "May 15, 2023",
@@ -302,7 +302,7 @@ export const tendersData: TendersDataType = {
     {
       id: "T-2023-036",
       title: "Supply of Workshop Tools and Machinery",
-      description: "Procurement of industrial-grade cutting, drilling, grinding, and lathe machines for the mechanical workshop.",
+      description: "Procurement of industrial-grade cutting, drilling, grinding and lathe machines for the mechanical workshop.",
       category: "Mechanical Components",
       referenceNumber: "NDY/T/2023/036",
       publishDate: "May 10, 2023",
@@ -340,7 +340,7 @@ export const tendersData: TendersDataType = {
     {
       id: "T-2023-035",
       title: "Cleaning & Facility Maintenance Supplies",
-      description: "Annual supply of janitorial and sanitation products including eco-friendly detergents, cleaning tools, and equipment.",
+      description: "Annual supply of janitorial and sanitation products including eco-friendly detergents, cleaning tools and equipment.",
       category: "Facility Supplies",
       referenceNumber: "NDY/T/2023/035",
       publishDate: "May 1, 2023",
@@ -378,7 +378,7 @@ export const tendersData: TendersDataType = {
     {
       id: "T-2023-034",
       title: "Supply of Ship Paint and Coatings",
-      description: "Provision of anti-fouling, corrosion-resistant paints, and coatings suitable for naval and marine vessels.",
+      description: "Provision of anti-fouling, corrosion-resistant paints and coatings suitable for naval and marine vessels.",
       category: "Marine Equipment",
       referenceNumber: "NDY/T/2023/034",
       publishDate: "April 25, 2023",
@@ -474,7 +474,7 @@ export const tendersData: TendersDataType = {
 //     "Review tender documents and requirements carefully",
 //     "Submit questions for clarification during the Q&A period",
 //     "Prepare and submit bid according to specified format and deadline",
-//     "Bids are evaluated based on technical compliance, price, and other criteria",
+//     "Bids are evaluated based on technical compliance, price and other criteria",
 //     "Shortlisted bidders may be invited for presentations or negotiations",
 //     "Contract is awarded to the successful bidder",
 //   ],
@@ -522,7 +522,7 @@ export const tendersData: TendersDataType = {
 //     {
 //       id: "T-2023-041",
 //       title: "Dry Dock Gate Maintenance Services",
-//       description: "Specialized maintenance services for dry dock gates, including seal replacement, structural inspection, and hydraulic system servicing.",
+//       description: "Specialized maintenance services for dry dock gates, including seal replacement, structural inspection and hydraulic system servicing.",
 //       category: "Specialized Services",
 //       referenceNumber: "NDY/T/2023/041",
 //       publishDate: "June 5, 2023",
@@ -560,7 +560,7 @@ export const tendersData: TendersDataType = {
 //     {
 //       id: "T-2023-040",
 //       title: "Supply of Welding Consumables",
-//       description: "Supply of high-quality welding electrodes, wires, and fluxes for various applications including specialized marine-grade materials.",
+//       description: "Supply of high-quality welding electrodes, wires and fluxes for various applications including specialized marine-grade materials.",
 //       category: "Materials & Supplies",
 //       referenceNumber: "NDY/T/2023/040",
 //       publishDate: "June 1, 2023",
@@ -673,7 +673,7 @@ export const tendersData: TendersDataType = {
 //     {
 //       id: "T-2023-037",
 //       title: "IT Infrastructure Upgrade",
-//       description: "Upgrade of network switches, routers, firewalls, and server storage for naval dockyard’s administrative and operations buildings.",
+//       description: "Upgrade of network switches, routers, firewalls and server storage for naval dockyard’s administrative and operations buildings.",
 //       category: "IT & Technology",
 //       referenceNumber: "NDY/T/2023/037",
 //       publishDate: "May 15, 2023",
@@ -711,7 +711,7 @@ export const tendersData: TendersDataType = {
 //     {
 //       id: "T-2023-036",
 //       title: "Supply of Workshop Tools and Machinery",
-//       description: "Procurement of industrial-grade cutting, drilling, grinding, and lathe machines for the mechanical workshop.",
+//       description: "Procurement of industrial-grade cutting, drilling, grinding and lathe machines for the mechanical workshop.",
 //       category: "Mechanical Components",
 //       referenceNumber: "NDY/T/2023/036",
 //       publishDate: "May 10, 2023",
@@ -749,7 +749,7 @@ export const tendersData: TendersDataType = {
 //     {
 //       id: "T-2023-035",
 //       title: "Cleaning & Facility Maintenance Supplies",
-//       description: "Annual supply of janitorial and sanitation products including eco-friendly detergents, cleaning tools, and equipment.",
+//       description: "Annual supply of janitorial and sanitation products including eco-friendly detergents, cleaning tools and equipment.",
 //       category: "Facility Supplies",
 //       referenceNumber: "NDY/T/2023/035",
 //       publishDate: "May 1, 2023",
@@ -787,7 +787,7 @@ export const tendersData: TendersDataType = {
 //     {
 //       id: "T-2023-034",
 //       title: "Supply of Ship Paint and Coatings",
-//       description: "Provision of anti-fouling, corrosion-resistant paints, and coatings suitable for naval and marine vessels.",
+//       description: "Provision of anti-fouling, corrosion-resistant paints and coatings suitable for naval and marine vessels.",
 //       category: "Marine Equipment",
 //       referenceNumber: "NDY/T/2023/034",
 //       publishDate: "April 25, 2023",

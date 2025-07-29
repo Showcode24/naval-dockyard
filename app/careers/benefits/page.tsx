@@ -22,7 +22,7 @@ export default function BenefitsPage() {
             <h2 className="text-3xl font-bold mb-6">Why Join Our Team?</h2>
             <p className="text-lg text-muted-foreground">
               At Naval Dockyard Limited, we believe our success depends on the wellbeing and growth of our people. We've
-              created a workplace that values expertise, fosters innovation, and provides the support our team members
+              created a workplace that values expertise, fosters innovation and provides the support our team members
               need to thrive both professionally and personally.
             </p>
           </div>
@@ -45,7 +45,7 @@ export default function BenefitsPage() {
               </div>
               <h3 className="text-xl font-bold mb-3">Competitive Compensation</h3>
               <p className="text-muted-foreground">
-                We offer competitive salaries, performance bonuses, and comprehensive benefits packages that recognize
+                We offer competitive salaries, performance bonuses and comprehensive benefits packages that recognize
                 your contributions and expertise.
               </p>
             </div>
@@ -56,7 +56,7 @@ export default function BenefitsPage() {
               </div>
               <h3 className="text-xl font-bold mb-3">Health & Wellness</h3>
               <p className="text-muted-foreground">
-                Comprehensive health insurance, wellness programs, and safety initiatives to ensure your physical and
+                Comprehensive health insurance, wellness programs and safety initiatives to ensure your physical and
                 mental wellbeing.
               </p>
             </div>
@@ -67,7 +67,7 @@ export default function BenefitsPage() {
               </div>
               <h3 className="text-xl font-bold mb-3">Professional Development</h3>
               <p className="text-muted-foreground">
-                Continuous learning opportunities through training programs, certifications, and education assistance to
+                Continuous learning opportunities through training programs, certifications and education assistance to
                 advance your career.
               </p>
             </div>
@@ -86,7 +86,7 @@ export default function BenefitsPage() {
               <h2 className="text-3xl font-bold mb-6">Our Culture</h2>
               <p className="text-lg text-muted-foreground mb-6">
                 We've built a culture that balances the precision and discipline required in maritime engineering with
-                an environment that encourages innovation, collaboration, and personal growth.
+                an environment that encourages innovation, collaboration and personal growth.
               </p>
 
               <div className="space-y-6">

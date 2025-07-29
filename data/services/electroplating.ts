@@ -28,7 +28,7 @@ export const electroplatingData = {
     {
       title: "Precious Metal Plating",
       description:
-        "Gold, silver, and other precious metal plating for specialized applications requiring superior conductivity and corrosion resistance.",
+        "Gold, silver and other precious metal plating for specialized applications requiring superior conductivity and corrosion resistance.",
       image: "/images/electroplating/electroplating-06.webp",
       capabilities: [
         "Gold plating for electrical contacts and connectors",
@@ -61,7 +61,7 @@ export const electroplatingData = {
     {
       title: "Surface Preparation",
       description:
-        "Thorough cleaning, degreasing, and mechanical or chemical preparation of the substrate to ensure proper adhesion and coating quality.",
+        "Thorough cleaning, degreasing and mechanical or chemical preparation of the substrate to ensure proper adhesion and coating quality.",
     },
     {
       title: "Pre-Treatment",
@@ -76,13 +76,13 @@ export const electroplatingData = {
     {
       title: "Post-Treatment",
       description:
-        "Final processing including rinsing, passivation, and application of sealers to enhance performance and appearance of the plated surface.",
+        "Final processing including rinsing, passivation and application of sealers to enhance performance and appearance of the plated surface.",
     },
   ],
 
   qualityAssurance: {
     description:
-      "Our electroplating processes adhere to the highest quality standards in the industry. Each component undergoes rigorous testing to ensure coating thickness, adhesion, and corrosion resistance meet or exceed specifications for marine applications.",
+      "Our electroplating processes adhere to the highest quality standards in the industry. Each component undergoes rigorous testing to ensure coating thickness, adhesion and corrosion resistance meet or exceed specifications for marine applications.",
     standards: [
       {
         name: "ASTM B117 Salt Spray Testing",

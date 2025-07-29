@@ -10,10 +10,10 @@ import {
 
 export const aboutData = {
   story:
-    "Established as a strategic facility to support the Nigerian Navy's fleet maintenance needs, Naval Dockyard Limited has grown into a comprehensive naval and merchant ship repair center trusted by the Nigerian Navy, maritime organizations, and merchant shipping companies across West Africa.",
+    "Established as a strategic facility to support the Nigerian Navy's fleet maintenance needs, Naval Dockyard Limited has grown into a comprehensive naval and merchant ship repair center trusted by the Nigerian Navy, maritime organizations and merchant shipping companies across West Africa.",
 
   mission:
-    "Our mission is to provide superior ship repair, maintenance, and engineering services with military-grade precision and efficiency. We combine advanced technology with expert craftsmanship to ensure every vessel leaves our facility performing at its optimal capability while supporting Nigeria's maritime security and economic development.",
+    "Our mission is to provide superior ship repair, maintenance and engineering services with military-grade precision and efficiency. We combine advanced technology with expert craftsmanship to ensure every vessel leaves our facility performing at its optimal capability while supporting Nigeria's maritime security and economic development.",
 
   clientCategories: [
     {
@@ -31,7 +31,7 @@ export const aboutData = {
     {
       title: "Offshore Operations",
       description:
-        "We provide specialized services for Nigeria's offshore oil & gas platforms, support vessels, and related marine infrastructure in the Gulf of Guinea.",
+        "We provide specialized services for Nigeria's offshore oil & gas platforms, support vessels and related marine infrastructure in the Gulf of Guinea.",
       icon: GanttChart,
     },
   ],

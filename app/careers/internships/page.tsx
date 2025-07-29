@@ -100,7 +100,7 @@ export default function InternshipsPage() {
               <div className="bg-background p-6 rounded-lg shadow-md border border-border">
                 <h3 className="text-xl font-bold mb-4">Technical Apprenticeships</h3>
                 <p className="text-muted-foreground mb-6">
-                  2-3 year apprenticeship programs in welding, fabrication, electrical systems, and other technical
+                  2-3 year apprenticeship programs in welding, fabrication, electrical systems and other technical
                   trades essential to shipyard operations.
                 </p>
                 <ul className="space-y-3 mb-6">

@@ -2,7 +2,7 @@ import { PenToolIcon as Tool, Anchor, Cog, Zap, Cpu, Shield, Droplets, Truck } f
 
 export const procurementData = {
   overview:
-    "Naval Dockyard works with a diverse network of suppliers and contractors to support our shipyard operations. We seek reliable partners who can provide quality materials, equipment, and services to help us deliver excellence to our clients.",
+    "Naval Dockyard works with a diverse network of suppliers and contractors to support our shipyard operations. We seek reliable partners who can provide quality materials, equipment and services to help us deliver excellence to our clients.",
 
   requirements: {
     description:
@@ -83,7 +83,7 @@ export const procurementData = {
     {
       title: "Contract Award",
       description:
-        "Successful bidders are awarded contracts based on evaluation criteria including quality, price, and delivery.",
+        "Successful bidders are awarded contracts based on evaluation criteria including quality, price and delivery.",
     },
     {
       title: "Performance Evaluation",

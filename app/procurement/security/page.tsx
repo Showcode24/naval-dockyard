@@ -22,7 +22,7 @@ export default function ProcurementSecurityPage() {
             <p className="text-lg text-muted-foreground">
               Naval Dockyard Limited is committed to maintaining the highest standards of security in all our
               procurement processes. We implement robust measures to protect vendor information, ensure fair
-              competition, and maintain the integrity of our supply chain.
+              competition and maintain the integrity of our supply chain.
             </p>
           </div>
 
@@ -72,7 +72,7 @@ export default function ProcurementSecurityPage() {
                 </div>
                 <h3 className="text-xl font-bold mb-3">Secure Portal Access</h3>
                 <p className="text-muted-foreground">
-                  Our vendor portal employs multi-factor authentication, secure session management, and regular password
+                  Our vendor portal employs multi-factor authentication, secure session management and regular password
                   rotation to ensure only authorized users can access sensitive information.
                 </p>
               </div>
@@ -84,7 +84,7 @@ export default function ProcurementSecurityPage() {
                 <h3 className="text-xl font-bold mb-3">Bid Integrity</h3>
                 <p className="text-muted-foreground">
                   We maintain the integrity of the bidding process through secure submission channels, time-stamped
-                  receipts, and controlled access to bid information until the appropriate evaluation phase.
+                  receipts and controlled access to bid information until the appropriate evaluation phase.
                 </p>
               </div>
 
@@ -95,7 +95,7 @@ export default function ProcurementSecurityPage() {
                 <h3 className="text-xl font-bold mb-3">Staff Training</h3>
                 <p className="text-muted-foreground">
                   All procurement staff undergo regular security awareness training to recognize and prevent security
-                  threats, maintain confidentiality, and follow proper information handling procedures.
+                  threats, maintain confidentiality and follow proper information handling procedures.
                 </p>
               </div>
             </div>
@@ -114,20 +114,20 @@ export default function ProcurementSecurityPage() {
                     <Server className="h-5 w-5 text-primary mt-1 mr-3 flex-shrink-0" />
                     <div>
                       <strong>Secure Infrastructure:</strong> Our systems are hosted in secure data centers with
-                      physical access controls, redundant power, and environmental monitoring.
+                      physical access controls, redundant power and environmental monitoring.
                     </div>
                   </li>
                   <li className="flex items-start">
                     <Server className="h-5 w-5 text-primary mt-1 mr-3 flex-shrink-0" />
                     <div>
-                      <strong>Network Security:</strong> Multiple layers of firewalls, intrusion detection systems, and
+                      <strong>Network Security:</strong> Multiple layers of firewalls, intrusion detection systems and
                       regular vulnerability scanning protect our network.
                     </div>
                   </li>
                   <li className="flex items-start">
                     <Server className="h-5 w-5 text-primary mt-1 mr-3 flex-shrink-0" />
                     <div>
-                      <strong>Application Security:</strong> Regular security testing, code reviews, and secure
+                      <strong>Application Security:</strong> Regular security testing, code reviews and secure
                       development practices ensure our applications are protected against common vulnerabilities.
                     </div>
                   </li>

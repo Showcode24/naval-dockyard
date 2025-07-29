@@ -28,7 +28,7 @@
 //     <>
 //       <AnimatedHero
 //         title="Offshore & Oil & Gas Support"
-//         subtitle="Specialized services for offshore platforms, subsea infrastructure, and related marine equipment"
+//         subtitle="Specialized services for offshore platforms, subsea infrastructure and related marine equipment"
 //         backgroundImage="/contact-us.jpg"
 //       />
 

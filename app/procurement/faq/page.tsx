@@ -11,12 +11,12 @@ export default function ProcurementFAQPage() {
         {
           question: "How do I register as a vendor?",
           answer:
-            "To register as a vendor, visit our Vendor Registration page and complete the online registration form. You'll need to provide company information, product/service categories, and upload required documents.",
+            "To register as a vendor, visit our Vendor Registration page and complete the online registration form. You'll need to provide company information, product/service categories and upload required documents.",
         },
         {
           question: "What documents are required for vendor registration?",
           answer:
-            "Required documents typically include business registration/license, tax registration certificate, insurance certificates, quality management certification (if applicable), and recent financial statements.",
+            "Required documents typically include business registration/license, tax registration certificate, insurance certificates, quality management certification (if applicable) and recent financial statements.",
         },
         {
           question: "How long does the vendor registration process take?",
@@ -50,7 +50,7 @@ export default function ProcurementFAQPage() {
         {
           question: "How are bids evaluated?",
           answer:
-            "Bids are evaluated based on technical compliance with specifications, price competitiveness, delivery timeline, vendor experience and capability, and other criteria specified in the tender documents.",
+            "Bids are evaluated based on technical compliance with specifications, price competitiveness, delivery timeline, vendor experience and capability and other criteria specified in the tender documents.",
         },
       ],
     },
@@ -75,7 +75,7 @@ export default function ProcurementFAQPage() {
         {
           question: "How do I update my company information?",
           answer:
-            "Log in to the portal and navigate to the 'Company Profile' section. Here you can update your contact information, certifications, and other company details. Some changes may require verification by our procurement team.",
+            "Log in to the portal and navigate to the 'Company Profile' section. Here you can update your contact information, certifications and other company details. Some changes may require verification by our procurement team.",
         },
       ],
     },
@@ -95,7 +95,7 @@ export default function ProcurementFAQPage() {
         {
           question: "How can I check the status of my payment?",
           answer:
-            "You can check payment status through the vendor portal under the 'Invoices & Payments' section. This shows submitted invoices, approval status, and payment information.",
+            "You can check payment status through the vendor portal under the 'Invoices & Payments' section. This shows submitted invoices, approval status and payment information.",
         },
         {
           question: "What is your policy on advance payments?",

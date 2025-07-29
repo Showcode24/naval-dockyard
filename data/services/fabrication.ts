@@ -3,7 +3,7 @@ export const fabricationData = {
     "Our fabrication and engineering team specializes in metal fabrication and engineering solutions for marine applications. We combine traditional craftsmanship with advanced technology to deliver precision components for any vessel type, from small parts to large structural elements.",
 
   keyFeatures: [
-    "Comprehensive metal fabrication capabilities for steel, aluminum, and special alloys",
+    "Comprehensive metal fabrication capabilities for steel, aluminum and special alloys",
     "Advanced CNC cutting and machining equipment for precision manufacturing",
     "Certified welding for all marine applications and materials",
     "Customized design and engineering services for specialized components",
@@ -16,7 +16,7 @@ export const fabricationData = {
     {
       title: "Metal Fabrication",
       description:
-        "Design and fabrication of metal components, structures, and systems for marine applications, tailored to specific vessel requirements.",
+        "Design and fabrication of metal components, structures and systems for marine applications, tailored to specific vessel requirements.",
       image: "/images/fabrication/fabrication-01.webp",
       capabilities: [
         "Hull and structural components",
@@ -29,7 +29,7 @@ export const fabricationData = {
     {
       title: "Welding & Structural Engineering",
       description:
-        "Specialized welding services for all marine metals, including aluminum, steel, and exotic alloys, with full structural engineering capabilities.",
+        "Specialized welding services for all marine metals, including aluminum, steel and exotic alloys, with full structural engineering capabilities.",
       image: "/images/fabrication/fabrication-02.webp",
       capabilities: [
         "BV, WPS amongst the IACS certfied welding procedures",
@@ -42,7 +42,7 @@ export const fabricationData = {
     {
       title: "Pipe Fitting and Production",
       description:
-        "Manufacturing and installation of complex piping systems for all vessel applications, including fuel, water, hydraulic, and specialized systems.",
+        "Manufacturing and installation of complex piping systems for all vessel applications, including fuel, water, hydraulic and specialized systems.",
       image: "/images/fabrication/fabrication-03.webp",
       capabilities: [
         "Customized pipe fabrication in various materials",
@@ -68,7 +68,7 @@ export const fabricationData = {
     {
       title: "Sheet Metal Fabrication",
       description:
-        "Comprehensive sheet metal fabrication services for marine applications, including cutting, forming, and finishing of various metals.",
+        "Comprehensive sheet metal fabrication services for marine applications, including cutting, forming and finishing of various metals.",
       image: "/images/fabrication/fabrication-05.webp",
       capabilities: [
         "Precision cutting and forming",
@@ -81,7 +81,7 @@ export const fabricationData = {
     {
       title: "Mechanical System Integration",
       description:
-        "Design, fabrication, and installation of integrated mechanical systems, ensuring proper function and compatibility with existing vessel systems.",
+        "Design, fabrication and installation of integrated mechanical systems, ensuring proper function and compatibility with existing vessel systems.",
       image: "/images/fabrication/fabrication-06.webp",
       capabilities: [
         "Propulsion system components",
@@ -193,7 +193,7 @@ export const fabricationData = {
     {
       name: "Composite Materials",
       description:
-        "Advanced composite materials offering high strength, light weight, and corrosion resistance for specialized marine applications.",
+        "Advanced composite materials offering high strength, light weight and corrosion resistance for specialized marine applications.",
       applications:
         "Non-structural components, covers, enclosures, specialized equipment",
     },
@@ -221,12 +221,12 @@ export const fabricationData = {
       {
         name: "Non-Destructive Testing",
         description:
-          "Various NDT methods including ultrasonic, magnetic particle, and dye penetrant testing are employed to verify the integrity of critical components and welds.",
+          "Various NDT methods including ultrasonic, magnetic particle and dye penetrant testing are employed to verify the integrity of critical components and welds.",
       },
       {
         name: "Documentation & Traceability",
         description:
-          "Complete documentation of all fabrication processes, materials, and testing results provides full traceability and verification of quality standards.",
+          "Complete documentation of all fabrication processes, materials and testing results provides full traceability and verification of quality standards.",
       },
     ],
   },

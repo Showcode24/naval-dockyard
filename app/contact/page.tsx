@@ -199,7 +199,7 @@ export default function ContactPage() {
                       <div>
                         <h3 className="font-medium">What to Include</h3>
                         <p className="text-muted-foreground text-sm mt-1">
-                          For the most accurate quote, please include vessel details, scope of work, and preferred
+                          For the most accurate quote, please include vessel details, scope of work and preferred
                           timeline.
                         </p>
                       </div>
@@ -745,7 +745,7 @@ export default function ContactPage() {
                 Lagos, Nigeria
               </p>
               <p className="text-sm text-muted-foreground">
-                Facility dedicated to rapid-response repairs, logistics, and technical support for naval operations.
+                Facility dedicated to rapid-response repairs, logistics and technical support for naval operations.
               </p>
             </div>
             <div className="bg-background p-6 rounded-lg shadow-md border border-border">
@@ -758,7 +758,7 @@ export default function ContactPage() {
                 Victoria Island, Lagos
               </p>
               <p className="text-sm text-muted-foreground">
-                Hosts naval architects, marine engineers, and project planning teams for shipbuilding and design
+                Hosts naval architects, marine engineers and project planning teams for shipbuilding and design
                 projects.
               </p>
             </div> */}

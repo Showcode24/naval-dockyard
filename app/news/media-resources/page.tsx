@@ -58,7 +58,7 @@ export default function MediaResourcesPage() {
           <div className="max-w-3xl">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">Media Resources</h1>
             <p className="text-xl text-gray-300">
-              Download official logos, images, and media kits for Naval Dockyard Limited
+              Download official logos, images and media kits for Naval Dockyard Limited
             </p>
           </div>
         </div>

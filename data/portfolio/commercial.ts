@@ -1,13 +1,13 @@
 export const commercialProjectsData = {
   overview:
-    "Naval Dockyard Limited continues to affirm its reputation as a leading facility for ship repair, docking, and maintenance across Africa. With extensive experience handling naval, merchant, and luxury vessels, the Yard delivers top-tier services with precision, efficiency, and cost-effectiveness. Recent successful dockings, restorations, and upgrades of high-tonnage vessels underscore the Dockyard's strategic role in enhancing maritime safety, national self-reliance, and the Blue Economy.",
+    "Naval Dockyard Limited continues to affirm its reputation as a leading facility for ship repair, docking and maintenance across Africa. With extensive experience handling naval, merchant and luxury vessels, the Yard delivers top-tier services with precision, efficiency and cost-effectiveness. Recent successful dockings, restorations and upgrades of high-tonnage vessels underscore the Dockyard's strategic role in enhancing maritime safety, national self-reliance and the Blue Economy.",
 
   projects: [
     {
       id: "com-001",
       title: "Docking and Repair of Luxury Yacht MV APARNA",
       description:
-        "The Naval Dockyard Limited recently docked the Luxury Yacht MV APARNA for routine preservative maintenance. The successful operation underscores the Yard's ability to seamlessly manage a range of vessel types—from naval and merchant ships to luxury yachts—while maintaining quality, speed, and cost efficiency. This feat reflects the Dockyard's reputation as a leader in ship construction, repairs, and engineering support within the maritime sector.",
+        "The Naval Dockyard Limited recently docked the Luxury Yacht MV APARNA for routine preservative maintenance. The successful operation underscores the Yard's ability to seamlessly manage a range of vessel types—from naval and merchant ships to luxury yachts—while maintaining quality, speed and cost efficiency. This feat reflects the Dockyard's reputation as a leader in ship construction, repairs and engineering support within the maritime sector.",
       image: "/images/commercial/mv-aparna/mv-aparna-01.jpg",
       vesselType: "passenger",
       services: [
@@ -29,13 +29,13 @@ export const commercialProjectsData = {
       significance:
         "This project demonstrates our capability to service high-end luxury vessels with the same precision and quality as our naval and merchant ship work. The successful completion reinforces our position as a versatile maritime service provider capable of meeting diverse client needs.",
       outcome:
-        "The successful completion of this project resulted in a fully restored luxury yacht with enhanced performance, improved aesthetics, and extended service life. The client was able to resume operations with minimal downtime.",
+        "The successful completion of this project resulted in a fully restored luxury yacht with enhanced performance, improved aesthetics and extended service life. The client was able to resume operations with minimal downtime.",
     },
     {
       id: "com-002",
       title: "Undocking of MV BLACK PEARL",
       description:
-        "Naval Dockyard Limited docked and repaired the MV BLACK PEARL, with over 8,000 Gross Tonnage, in its 10,000-Ton Main Graving Dock. The Yard executed extensive preservation and restorative maintenance including hull sandblasting and painting, shaft/rudder bearing replacement, ultrasonic testing, and steel/anode renewal. These efforts enhanced the vessels' operational readiness and contributed to maritime safety in the Gulf of Guinea.",
+        "Naval Dockyard Limited docked and repaired the MV BLACK PEARL, with over 8,000 Gross Tonnage, in its 10,000-Ton Main Graving Dock. The Yard executed extensive preservation and restorative maintenance including hull sandblasting and painting, shaft/rudder bearing replacement, ultrasonic testing and steel/anode renewal. These efforts enhanced the vessels' operational readiness and contributed to maritime safety in the Gulf of Guinea.",
       image: "/images/commercial/mv-black-pearl/mv-black-pearl-01.jpg",
       vesselType: "cargo",
       services: [
@@ -64,7 +64,7 @@ export const commercialProjectsData = {
       id: "com-003",
       title: "Undocking of MV STARK and TMC EVOLUTION",
       description:
-        "Naval Dockyard Limited successfully docked and repaired MV STARK and TMC EVOLUTION, with a combined tonnage of 8,600 Tons, in the 10,000 Ton Graving Dock. Services included grid blasting, hull painting, valve testing, and critical thruster repairs in collaboration with OEMs. The vessels were undocked in optimal operating condition, demonstrating NDL's continued support for the growth of Nigeria's Blue Economy and local maritime capacity.",
+        "Naval Dockyard Limited successfully docked and repaired MV STARK and TMC EVOLUTION, with a combined tonnage of 8,600 Tons, in the 10,000 Ton Graving Dock. Services included grid blasting, hull painting, valve testing and critical thruster repairs in collaboration with OEMs. The vessels were undocked in optimal operating condition, demonstrating NDL's continued support for the growth of Nigeria's Blue Economy and local maritime capacity.",
       image: "/images/commercial/mv-stark/mc-stark-02.jpg",
       vesselType: "offshore",
       services: [
@@ -94,7 +94,7 @@ export const commercialProjectsData = {
   featuredCase: {
     title: "Undocking of MV STARK and TMC EVOLUTION",
     description:
-      "In a show of its engineering excellence, Naval Dockyard Limited undertook the docking and repair of MV STARK and TMC EVOLUTION, restoring both vessels to peak performance. The project involved OEM-supported thruster repairs, hull treatment, and the servicing of 38 sea chest valves, underscoring NDL's growing impact in maritime safety and Nigeria's Blue Economy development.",
+      "In a show of its engineering excellence, Naval Dockyard Limited undertook the docking and repair of MV STARK and TMC EVOLUTION, restoring both vessels to peak performance. The project involved OEM-supported thruster repairs, hull treatment and the servicing of 38 sea chest valves, underscoring NDL's growing impact in maritime safety and Nigeria's Blue Economy development.",
     image: "/images/commercial/mv-stark/mc-stark-03.jpg",
     category: "Docking & Restoration",
     highlights: [
@@ -109,27 +109,27 @@ export const commercialProjectsData = {
   vesselTypeDescriptions: {
     passenger: {
       significance:
-        "Our passenger vessel services focus on maintaining the highest standards of safety, comfort, and aesthetics. We understand the unique requirements of passenger vessels, from luxury yachts to ferries, and provide specialized maintenance solutions.",
+        "Our passenger vessel services focus on maintaining the highest standards of safety, comfort and aesthetics. We understand the unique requirements of passenger vessels, from luxury yachts to ferries and provide specialized maintenance solutions.",
       outcome:
-        "Our passenger vessel projects typically result in enhanced passenger comfort, improved operational efficiency, and extended service life, allowing operators to maintain the highest standards of service.",
+        "Our passenger vessel projects typically result in enhanced passenger comfort, improved operational efficiency and extended service life, allowing operators to maintain the highest standards of service.",
     },
     cargo: {
       significance:
         "Our cargo vessel services are designed to minimize downtime while ensuring structural integrity and operational reliability. We understand the merchant pressures of shipping operations and work efficiently to return vessels to service.",
       outcome:
-        "Our cargo vessel projects deliver improved operational efficiency, enhanced safety, and extended service intervals, helping shipping companies maintain competitive operations.",
+        "Our cargo vessel projects deliver improved operational efficiency, enhanced safety and extended service intervals, helping shipping companies maintain competitive operations.",
     },
     offshore: {
       significance:
-        "Our offshore vessel services address the complex requirements of vessels operating in demanding offshore environments. We provide specialized maintenance for dynamic positioning systems, thrusters, and other critical components.",
+        "Our offshore vessel services address the complex requirements of vessels operating in demanding offshore environments. We provide specialized maintenance for dynamic positioning systems, thrusters and other critical components.",
       outcome:
         "Our offshore vessel projects ensure continued operational capability in challenging environments, with particular attention to reliability and performance of specialized systems.",
     },
     tanker: {
       significance:
-        "Our tanker services focus on maintaining the highest standards of safety and environmental protection. We provide specialized maintenance for cargo containment systems, pumping arrangements, and other critical tanker components.",
+        "Our tanker services focus on maintaining the highest standards of safety and environmental protection. We provide specialized maintenance for cargo containment systems, pumping arrangements and other critical tanker components.",
       outcome:
-        "Our tanker projects deliver enhanced safety, environmental compliance, and operational reliability, ensuring vessels can operate efficiently while meeting stringent regulatory requirements.",
+        "Our tanker projects deliver enhanced safety, environmental compliance and operational reliability, ensuring vessels can operate efficiently while meeting stringent regulatory requirements.",
     },
   },
 };

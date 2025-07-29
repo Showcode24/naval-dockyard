@@ -33,7 +33,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Naval Dockyard Limited, Nigeria",
   description:
-    "Naval Dockyard Limited is a premier maritime engineering and ship repair facility located in Victoria Island, Lagos. Operated by the Nigerian Navy, we specialize in shipbuilding, marine engineering, and comprehensive naval support services in West Africa.",
+    "Naval Dockyard Limited is a premier maritime engineering and ship repair facility located in Victoria Island, Lagos. Operated by the Nigerian Navy, we specialize in shipbuilding, marine engineering and comprehensive naval support services in West Africa.",
   generator: "Next.js",
 }
 

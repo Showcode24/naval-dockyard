@@ -23,7 +23,7 @@ export default function BidGuidelinesPage() {
             <h2 className="text-3xl font-bold mb-6">Preparing a Successful Bid</h2>
             <p className="text-lg text-muted-foreground">
               Naval Dockyard Limited evaluates bids based on technical compliance, price competitiveness, delivery
-              timeline, and vendor capability. Following these guidelines will help you prepare a comprehensive and
+              timeline and vendor capability. Following these guidelines will help you prepare a comprehensive and
               competitive bid that addresses all our requirements.
             </p>
           </div>

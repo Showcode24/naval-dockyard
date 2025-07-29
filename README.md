@@ -1,13 +1,13 @@
 # Naval Dockyard Nigeria Website
 
-Official website built for Naval Dockyard, Nigeria, to showcase its operations, services, and contributions to maritime defense and engineering. Developed using Next.js for optimal performance, SEO, and scalability.
+Official website built for Naval Dockyard, Nigeria, to showcase its operations, services and contributions to maritime defense and engineering. Developed using Next.js for optimal performance, SEO and scalability.
 
 ## Features
 
-- **About Section**: Detailed overview of the dockyard’s history, mission, and leadership  
-- **Services Page**: Highlights engineering services, shipbuilding, and repair capabilities  
-- **News & Updates**: Keeps visitors informed with announcements, achievements, and media releases  
-- **Gallery**: Showcases images and videos from naval operations, shipbuilding, and training activities  
+- **About Section**: Detailed overview of the dockyard’s history, mission and leadership  
+- **Services Page**: Highlights engineering services, shipbuilding and repair capabilities  
+- **News & Updates**: Keeps visitors informed with announcements, achievements and media releases  
+- **Gallery**: Showcases images and videos from naval operations, shipbuilding and training activities  
 - **Contact Form**: Easy-to-use form for inquiries and official communication  
 - **Mobile Responsive**: Fully optimized for viewing on all screen sizes  
 
@@ -16,7 +16,7 @@ Official website built for Naval Dockyard, Nigeria, to showcase its operations, 
 - **Frontend:** Next.js, React, TailwindCSS  
 - **Backend (Optional):** Can be integrated with custom APIs or CMS (e.g., Strapi, Contentful)  
 - **Deployment:** Hosted on [Vercel](https://vercel.com) or preferred hosting platform  
-- **SEO Optimization:** Meta tags, Open Graph protocol, and sitemap generation enabled  
+- **SEO Optimization:** Meta tags, Open Graph protocol and sitemap generation enabled  
 
 ## Installation
 
@@ -39,7 +39,7 @@ The production site is deployed on [Vercel](https://vercel.com) and optimized fo
 - **Admin CMS Integration**: Enable the team to update content without developer involvement  
 - **Newsletter Signup**: Feature for citizens and naval personnel to subscribe to updates  
 - **Accessibility Compliance**: Improve accessibility to meet international standards (WCAG)  
-- **Advanced Search**: Search functionality across news, projects, and services  
+- **Advanced Search**: Search functionality across news, projects and services  
 - **Multi-language Support**: Allow content delivery in English and other Nigerian languages  
 
 ## Contributing

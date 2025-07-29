@@ -96,7 +96,7 @@ export default function LeadershipPage() {
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
           >
-            Our management team brings decades of experience in naval engineering, shipbuilding, and maritime
+            Our management team brings decades of experience in naval engineering, shipbuilding and maritime
             operations. With diverse backgrounds spanning military and merchant sectors, they guide our company with
             expertise and vision.
           </motion.p>
