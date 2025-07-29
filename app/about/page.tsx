@@ -86,7 +86,7 @@ export default function AboutPage() {
           <p className="text-lg mb-12 max-w-2xl mx-auto">
             We maintain partnerships with leading classification societies and industry organizations
           </p>
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-8 items-center">
+          {/* <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-8 items-center">
             {aboutData.accreditations.map((accreditation, index) => (
               <div key={index} className="flex justify-center">
                 <Image
@@ -98,7 +98,7 @@ export default function AboutPage() {
                 />
               </div>
             ))}
-          </div>
+          </div> */}
         </div>
       </section>
     </>
