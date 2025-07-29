@@ -223,7 +223,7 @@ export default function FabricationPage() {
               }}
             >
               <Image
-                src="/images/fabrication/fab-2.JPG"
+                src="/images/img/fab-2.JPG"
                 alt="Fabrication Workshop"
                 width={600}
                 height={400}
@@ -410,7 +410,7 @@ export default function FabricationPage() {
               }}
             >
               <Image
-                src="/images/fabrication/fab-1.JPG"
+                src="/images/img/fab-1.JPG"
                 alt="QA"
                 width={600}
                 height={400}
