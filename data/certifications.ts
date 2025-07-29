@@ -1,63 +1,73 @@
 export const certificationsData = {
   overview:
-    "At Naval Dockyard, we maintain the highest standards of quality, safety, and environmental responsibility. Our operations are certified by leading international organizations, ensuring that all work meets or exceeds industry requirements.",
+    "At Naval Dockyard, we maintain the highest standards of quality, safety, and environmental responsibility. Our operations are certified by leading international organizations such as International Maritime Association (IMO) and International Association of Classified Society (IACS), ensuring that all our work meets global best services.",
 
   certifications: [
-    {
-      name: "ISO 9001:2015",
-      description:
-        "Quality Management System certification ensuring consistent quality in all our processes and services.",
-      logo: "/images/certifications/iso9001.png",
-      validUntil: "Valid until 2025",
-      verificationLink: "#",
-      certificateLink: "#",
-    },
+    // {
+    //   name: "ISO 9001:2015",
+    //   description:
+    //     "Quality Management System certification ensuring consistent quality in all our processes and services.",
+    //   logo: "/images/certifications/iso9001.png",
+    //   validUntil: "Valid until 2025",
+    //   verificationLink: "#",
+    //   certificateLink: "#",
+    // },
     
+    // {
+    //   name: "ISO 14001:2015",
+    //   description:
+    //     "Environmental Management System certification demonstrating our commitment to minimizing environmental impact.",
+    //   logo: "/images/certifications/iso14001.png",
+    //   validUntil: "Valid until 2025",
+    //   verificationLink: "#",
+    //   certificateLink: "#",
+    // },
+    // {
+    //   name: "ISO 45001:2018",
+    //   description:
+    //     "Occupational Health and Safety Management System certification ensuring a safe workplace.",
+    //   logo: "/images/certifications/iso45001.png",
+    //   validUntil: "Valid until 2025",
+    //   verificationLink: "#",
+    //   certificateLink: "#",
+    // },
+    // {
+    //   name: "Lloyd's Register Approval",
+    //   description:
+    //     "Approved service provider for vessels classified by Lloyd's Register, meeting their stringent quality standards.",
+    //   logo: "/images/certifications/lloyds.png",
+    //   validUntil: "Valid until 2025",
+    //   verificationLink: "#",
+    //   certificateLink: "#",
+    // },
     {
-      name: "ISO 14001:2015",
-      description:
-        "Environmental Management System certification demonstrating our commitment to minimizing environmental impact.",
-      logo: "/images/certifications/iso14001.png",
-      validUntil: "Valid until 2025",
-      verificationLink: "#",
-      certificateLink: "#",
-    },
-    {
-      name: "ISO 45001:2018",
-      description:
-        "Occupational Health and Safety Management System certification ensuring a safe workplace.",
-      logo: "/images/certifications/iso45001.png",
-      validUntil: "Valid until 2025",
-      verificationLink: "#",
-      certificateLink: "#",
-    },
-    {
-      name: "Lloyd's Register Approval",
-      description:
-        "Approved service provider for vessels classified by Lloyd's Register, meeting their stringent quality standards.",
-      logo: "/images/certifications/lloyds.png",
-      validUntil: "Valid until 2025",
-      verificationLink: "#",
-      certificateLink: "#",
-    },
-    {
-      name: "ABS Certification",
-      description:
-        "Certified by the American Bureau of Shipping for repair and maintenance of ABS-classed vessels.",
-      logo: "/images/certifications/abs.png",
-      validUntil: "Valid until 2025",
-      verificationLink: "#",
-      certificateLink: "#",
-    },
-    {
-      name: "DNV GL Approval",
-      description:
-        "Approved service provider for vessels classified by DNV GL, meeting their quality and safety standards.",
-      logo: "/images/certifications/dnv.png",
-      validUntil: "Valid until 2025",
-      verificationLink: "#",
-      certificateLink: "#",
-    },
+  name: "ABS Welder Certification",
+  description:
+    "Qualified by the American Bureau of Shipping (ABS) to perform welding on ABS-classed vessels and structures, in compliance with ABS Rules and industry standards.",
+  logo: "/images/certifications/abs.png",
+  validUntil: "Valid until 2025",
+  // verificationLink: "#",
+  // certificateLink: "#",
+},
+{
+  name: "BV Welder Certification",
+  description:
+    "Certified by Bureau Veritas (BV) as a qualified welder authorized to perform welding operations on BV-classed structures and equipment, in accordance with BV Rules and international welding standards (ISO 9606 / ASME IX).",
+  logo: "/images/certifications/bv.png",
+  validUntil: "Valid until 2025",
+  // verificationLink: "#", 
+  // certificateLink: "#", 
+},
+
+    // {
+    //   name: "DNV GL Approval",
+    //   description:
+    //     "Approved service provider for vessels classified by DNV GL, meeting their quality and safety standards.",
+    //   logo: "/images/certifications/dnv.png",
+    //   validUntil: "Valid until 2025",
+    //   verificationLink: "#",
+    //   certificateLink: "#",
+    // },
   ],
 
   qualityManagement: {
