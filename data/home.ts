@@ -83,7 +83,7 @@ export const serviceSummaryData: ServiceSummary[] = [
     description: "Complete dry docking services",
     extendedDescription:
       "With advanced dry dock facilities, we provide docking services for vessels of various sizes in compliance with the International Association of Classification Societies and International Maritime Organization regulations.",
-    image: "/images/ship-design/ship-design-6.webp",
+    image: "/images/img/dry-docking.webp",
     icon: Droplets,
     features: [
       "Docking & undocking services",
@@ -110,7 +110,7 @@ export const serviceSummaryData: ServiceSummary[] = [
     description: "Expert Ship Design & Construction and design services",
     extendedDescription:
       "Our naval architects provide consultation for new builds, modifications, and vessel performance analysis tailored to West African maritime conditions.",
-    image: "/images/dry-docking/HallRepair.JPG",
+    image: "/images/ship-design/ship-design-6.webp",
     icon: Ruler,
     features: [
       "Consultation for new builds & modifications",
