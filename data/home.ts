@@ -69,7 +69,7 @@ export const serviceSummaryData: ServiceSummary[] = [
     description: "Comprehensive repair services for naval and merchant vessels",
     extendedDescription:
       "Our ship repair and maintenance services cover everything from hull repairs to complex propulsion system servicing for both military and merchant vessels.",
-    image: "/images/img/ship-repair.webp",
+    image: "/images/dry-docking/HallRepair.JPG",
     icon: Wrench,
     features: [
       "Hull, deck & superstructure repairs",
@@ -83,7 +83,7 @@ export const serviceSummaryData: ServiceSummary[] = [
     description: "Complete dry docking services",
     extendedDescription:
       "With advanced dry dock facilities, we provide docking services for vessels of various sizes in compliance with the International Association of Classification Societies and International Maritime Organization regulations.",
-    image: "/images/img/dry-docking.webp",
+    image: "/images/ship-design/ship-design-6.webp",
     icon: Droplets,
     features: [
       "Docking & undocking services",
