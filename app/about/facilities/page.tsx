@@ -120,7 +120,7 @@ export default function FacilitiesPage() {
                 {facilitiesData.overview}
               </motion.p>
               <motion.ul className="space-y-4">
-                {facilitiesData.highlights.map((highlight, index) => (
+                {facilitiesData.highlights?.map((highlight, index) => (
                   <motion.li
                     key={index}
                     className="flex items-start"
@@ -220,7 +220,7 @@ export default function FacilitiesPage() {
 
             {/* Expanded facility view */}
             <AnimatePresence>
-              {expandedFacility !== null && (
+              {expandedFacility !== null && facilitiesData.facilities?.[expandedFacility] && (
                 <motion.div
                   className="fixed inset-0 bg-black/80 z-50 flex items-center justify-center p-4"
                   initial={{ opacity: 0 }}
@@ -240,8 +240,8 @@ export default function FacilitiesPage() {
                     <div className="relative">
                       <div className="h-64 md:h-80 relative">
                         <Image
-                          src={facilitiesData.facilities[expandedFacility].image || "/placeholder.svg"}
-                          alt={facilitiesData.facilities[expandedFacility].title}
+                          src={facilitiesData.facilities[expandedFacility]?.image || "/placeholder.svg"}
+                          alt={facilitiesData.facilities[expandedFacility]?.title || "Facility"}
                           fill
                           className="object-cover"
                         />
@@ -269,15 +269,15 @@ export default function FacilitiesPage() {
                         </motion.button>
                       </div>
                       <div className="p-6 md:p-8">
-                        <h3 className="text-3xl font-bold mb-4">{facilitiesData.facilities[expandedFacility].title}</h3>
+                        <h3 className="text-3xl font-bold mb-4">{facilitiesData.facilities[expandedFacility]?.title}</h3>
                         <p className="text-muted-foreground mb-6">
-                          {facilitiesData.facilities[expandedFacility].description}
+                          {facilitiesData.facilities[expandedFacility]?.description}
                         </p>
 
                         <div className="mb-6">
                           <h4 className="text-xl font-semibold mb-3">Key Features</h4>
                           <ul className="space-y-3">
-                            {facilitiesData.facilities[expandedFacility].features.map((feature, idx) => (
+                            {facilitiesData.facilities[expandedFacility]?.features?.map((feature, idx) => (
                               <motion.li
                                 key={idx}
                                 className="flex items-start"
@@ -295,7 +295,7 @@ export default function FacilitiesPage() {
                         <div>
                           <h4 className="text-xl font-semibold mb-3">Specifications</h4>
                           <div className="flex flex-wrap gap-2 mb-6">
-                            {facilitiesData.facilities[expandedFacility].specs.map((spec, idx) => (
+                            {facilitiesData.facilities[expandedFacility]?.specs?.map((spec, idx) => (
                               <span key={idx} className="bg-muted px-3 py-1 rounded-full text-sm">
                                 {spec}
                               </span>
@@ -312,7 +312,7 @@ export default function FacilitiesPage() {
             </AnimatePresence>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              {facilitiesData.facilities.map((facility, index) => (
+              {facilitiesData.facilities?.map((facility, index) => (
                 <motion.div
                   key={index}
                   className="bg-background rounded-lg overflow-hidden shadow-lg border border-border relative perspective-500"
@@ -402,7 +402,7 @@ export default function FacilitiesPage() {
                     </motion.h3>
                     <p className="text-muted-foreground mb-4">{facility.description}</p>
                     <ul className="space-y-2 mb-6">
-                      {facility.features.slice(0, 3).map((feature, idx) => (
+                      {facility.features?.slice(0, 3).map((feature, idx) => (
                         <motion.li
                           key={idx}
                           className="flex items-start"
@@ -417,7 +417,7 @@ export default function FacilitiesPage() {
                           <span>{feature}</span>
                         </motion.li>
                       ))}
-                      {facility.features.length > 3 && (
+                      {facility.features && facility.features.length > 3 && (
                         <motion.li
                           className="flex items-start text-primary font-medium cursor-pointer"
                           whileHover={{ x: 5 }}
@@ -429,7 +429,7 @@ export default function FacilitiesPage() {
                       )}
                     </ul>
                     <div className="flex flex-wrap gap-2">
-                      {facility.specs.slice(0, 3).map((spec, idx) => (
+                      {facility.specs?.slice(0, 3).map((spec, idx) => (
                         <motion.span
                           key={idx}
                           className="bg-muted px-3 py-1 rounded-full text-sm"
@@ -443,7 +443,7 @@ export default function FacilitiesPage() {
                           {spec}
                         </motion.span>
                       ))}
-                      {facility.specs.length > 3 && (
+                      {facility.specs && facility.specs.length > 3 && (
                         <motion.span
                           className="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm cursor-pointer"
                           whileHover={{ scale: 1.1 }}
@@ -483,7 +483,7 @@ export default function FacilitiesPage() {
               Equipment & Technology
             </motion.h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              {facilitiesData.equipment.map((item, index) => (
+              {facilitiesData.equipment?.map((item, index) => (
                 <motion.div
                   key={index}
                   className="bg-background p-6 rounded-lg shadow-md border border-border relative perspective-500"
@@ -677,4 +677,3 @@ export default function FacilitiesPage() {
     </div>
   )
 }
-
