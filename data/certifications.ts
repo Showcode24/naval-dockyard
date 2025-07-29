@@ -45,18 +45,30 @@ export const certificationsData = {
   description:
     "Qualified by the American Bureau of Shipping (ABS) to perform welding on ABS-classed vessels and structures, in compliance with ABS Rules and industry standards.",
   logo: "/images/certifications/abs.png",
-  // validUntil: "Valid until 2025",
-  // verificationLink: "#",
-  // certificateLink: "#",
 },
 {
   name: "BV Welder Certification",
   description:
     "Certified by Bureau Veritas (BV) as a qualified welder authorized to perform welding operations on BV-classed structures and equipment, in accordance with BV Rules and international welding standards (ISO 9606 / ASME IX).",
   logo: "/images/certifications/bv.png",
-  // validUntil: "Valid until 2025",
-  // verificationLink: "#", 
-  // certificateLink: "#", 
+},
+{
+  name: "National Quality Conference - Customer Quality Assessment Award",
+  description:
+    "Awarded in recognition of outstanding commitment to customer satisfaction, service excellence, and continuous quality improvement at the National Quality Conference.",
+  logo: "/images/certifications/nqc.png",
+},
+{
+  name: "Africa's Most Reliable Maritime Engineering Facility of the Year",
+  description:
+    "Honored for consistent operational excellence, engineering reliability, and leadership in maritime infrastructure across the African continent.",
+  logo: "/images/certifications/maritime-award.png", 
+},
+{
+  name: "West Africa's Most Sustainable Shipbuilding & Fabrication Yard, 2025",
+  description:
+    "Recognized for leadership in sustainable practices, eco-conscious fabrication, and innovation in shipbuilding across West Africa.",
+  logo: "/images/certifications/sustainability-award.png",
 },
 
     // {

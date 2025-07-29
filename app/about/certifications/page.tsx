@@ -141,9 +141,7 @@ export default function CertificationsPage() {
                           <h3 className="text-2xl font-bold">
                             {certificationsData.certifications[selectedCertification].name}
                           </h3>
-                          <p className="text-primary">
-                            Valid until: {certificationsData.certifications[selectedCertification].validUntil}
-                          </p>
+
                         </div>
                       </div>
                       <motion.button
@@ -251,13 +249,7 @@ export default function CertificationsPage() {
                         className="object-contain"
                       />
                     </motion.div>
-                    <motion.div
-                      className="bg-primary/10 text-primary font-medium px-3 py-1 rounded-full text-sm"
-                      whileHover={{ scale: 1.05, backgroundColor: "var(--primary-200)" }}
-                      transition={{ duration: 0.3 }}
-                    >
-                      {certification.validUntil}
-                    </motion.div>
+
                   </div>
                   <motion.h3
                     className="text-xl font-bold mb-2"
@@ -272,20 +264,20 @@ export default function CertificationsPage() {
                   <p className="text-muted-foreground mb-4">{certification.description}</p>
                   <div className="flex space-x-3">
                     <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-                      <Button variant="outline" size="sm" asChild>
+                      {/* <Button variant="outline" size="sm" asChild>
                         <a href={certification.verificationLink} target="_blank" rel="noopener noreferrer">
                           <ExternalLink className="h-4 w-4 mr-2" />
                           Verify
                         </a>
-                      </Button>
+                      </Button> */}
                     </motion.div>
                     <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-                      <Button variant="outline" size="sm" asChild>
+                      {/* <Button variant="outline" size="sm" asChild>
                         <a href={certification.certificateLink} download>
                           <Download className="h-4 w-4 mr-2" />
                           Certificate
                         </a>
-                      </Button>
+                      </Button> */}
                     </motion.div>
                   </div>
 
@@ -557,41 +549,6 @@ export default function CertificationsPage() {
                     </Link>
                   </Button>
                 </motion.div>
-              </div>
-              <div className="grid grid-cols-2 gap-4">
-                {certificationsData.partners.map((partner, index) => (
-                  <motion.div
-                    key={index}
-                    className="bg-white/10 p-4 rounded-lg flex items-center justify-center"
-                    initial={{ opacity: 0, scale: 0.8 }}
-                    whileInView={{ opacity: 1, scale: 1 }}
-                    transition={{ duration: 0.5, delay: index * 0.1 }}
-                    viewport={{ once: true }}
-                    whileHover={{
-                      scale: 1.05,
-                      backgroundColor: "rgba(255, 255, 255, 0.2)",
-                      rotate: 2,
-                    }}
-                    whileTap={{ scale: 0.95 }}
-                  >
-                    <div className="relative h-12 w-full">
-                      <Image
-                        src={partner.logo || "/placeholder.svg"}
-                        alt={partner.name}
-                        fill
-                        className="object-contain filter brightness-0 invert"
-                      />
-                    </div>
-
-                    {/* Shine effect */}
-                    <motion.div
-                      className="absolute inset-0 bg-gradient-to-r from-transparent via-white/30 to-transparent -z-10"
-                      initial={{ x: "-100%" }}
-                      whileHover={{ x: "100%" }}
-                      transition={{ duration: 0.8, ease: "easeInOut" }}
-                    />
-                  </motion.div>
-                ))}
               </div>
             </div>
           </motion.div>
