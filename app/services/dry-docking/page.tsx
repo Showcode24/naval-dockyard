@@ -95,14 +95,14 @@ export default function DryDocking() {
                         ))}
                       </ul>
                     </div>
-                    <div>
+                    {/* <div>
                       <h4 className="font-medium mb-2">Capabilities:</h4>
                       <ul className="text-sm space-y-1">
                         {facility.capabilities.map((cap, idx) => (
                           <li key={idx}>{cap}</li>
                         ))}
                       </ul>
-                    </div>
+                    </div> */}
                   </div>
                 </div>
               </div>
