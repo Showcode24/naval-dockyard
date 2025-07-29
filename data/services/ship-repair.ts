@@ -39,7 +39,6 @@ export const shipRepairData = {
       capabilities: [
         "Wiring and cable repairs",
         "Generator and motor repairs",
-        "Navigation system maintenance",
       ],
     },
     {
