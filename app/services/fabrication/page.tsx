@@ -411,7 +411,7 @@ export default function FabricationPage() {
             >
               <Image
                 src="/images/fabrication/fab-1.JPG"
-                alt="Quality Assurance"
+                alt="QA"
                 width={600}
                 height={400}
                 className="w-full h-auto"

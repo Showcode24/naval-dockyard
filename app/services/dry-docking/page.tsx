@@ -168,7 +168,7 @@ export default function DryDocking() {
             <Button variant="secondary" size="lg" asChild>
               <Link href="/contact">Contact Emergency Team</Link>
             </Button>
-            <Button variant="outline" className="border-white hover:bg-white/10" size="lg" asChild>
+            <Button variant="outline" className=" text-blue border-white hover:bg-white/10" size="lg" asChild>
               <a href={`tel:${dryDockingData.emergencyPhone}`}>{dryDockingData.emergencyPhone}</a>
             </Button>
           </div>
