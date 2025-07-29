@@ -32,7 +32,7 @@ export const fabricationData = {
         "Specialized welding services for all marine metals, including aluminum, steel, and exotic alloys, with full structural engineering capabilities.",
       image: "/images/fabrication/fabrication-02.webp",
       capabilities: [
-        "ABS, Lloyd's, BVI and DNV amongst the IACS certfied welding procedures",
+        "BV, WPS amongst the IACS certfied welding procedures",
         "Structural analysis and design",
         "Weld inspection and testing",
         "Specialized welding for high-stress applications",
