@@ -115,7 +115,7 @@ export const dryDockingData = {
     {
       name: "Twin Dock",
       description:
-        "the twin dock designed for efficiency in servicing small to medium-sized vessels. It provides a stable and structural support for maintenance and repairs.",
+        "The twin dock designed for efficiency in servicing small to medium-sized vessels. It provides a stable and structural support for maintenance and repairs.",
       image: "/images/img/twin-dock.JPG",
       specifications: [
         "Length: 50 meters",
