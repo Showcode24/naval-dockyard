@@ -193,7 +193,7 @@ export default function CertificationsPage() {
                     </div>
 
                     <div className="flex flex-wrap gap-3">
-                      <Button variant="outline" asChild>
+                      {/* <Button variant="outline" asChild>
                         <a
                           href={certificationsData.certifications[selectedCertification].verificationLink}
                           target="_blank"
@@ -202,13 +202,13 @@ export default function CertificationsPage() {
                           <ExternalLink className="h-4 w-4 mr-2" />
                           Verify Certificate
                         </a>
-                      </Button>
-                      <Button variant="outline" asChild>
+                      </Button> */}
+                      {/* <Button variant="outline" asChild>
                         <a href={certificationsData.certifications[selectedCertification].certificateLink} download>
                           <Download className="h-4 w-4 mr-2" />
                           Download Certificate
                         </a>
-                      </Button>
+                      </Button> */}
                     </div>
                   </div>
                 </motion.div>

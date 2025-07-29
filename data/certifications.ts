@@ -45,7 +45,7 @@ export const certificationsData = {
   description:
     "Qualified by the American Bureau of Shipping (ABS) to perform welding on ABS-classed vessels and structures, in compliance with ABS Rules and industry standards.",
   logo: "/images/certifications/abs.png",
-  validUntil: "Valid until 2025",
+  // validUntil: "Valid until 2025",
   // verificationLink: "#",
   // certificateLink: "#",
 },
@@ -54,7 +54,7 @@ export const certificationsData = {
   description:
     "Certified by Bureau Veritas (BV) as a qualified welder authorized to perform welding operations on BV-classed structures and equipment, in accordance with BV Rules and international welding standards (ISO 9606 / ASME IX).",
   logo: "/images/certifications/bv.png",
-  validUntil: "Valid until 2025",
+  // validUntil: "Valid until 2025",
   // verificationLink: "#", 
   // certificateLink: "#", 
 },
@@ -127,22 +127,22 @@ export const certificationsData = {
   certificationProcess:
     "Our certification process involves rigorous internal audits, regular third-party assessments, and continuous monitoring of our operations. We maintain open communication with certification bodies and implement their recommendations promptly to ensure ongoing compliance with all standards.",
 
-  partners: [
-    {
-      name: "Lloyd's Register",
-      logo: "/images/accreditations/lloyds.png",
-    },
-    {
-      name: "DNV GL",
-      logo: "/images/accreditations/dnv.png",
-    },
-    {
-      name: "American Bureau of Shipping",
-      logo: "/images/accreditations/abs.png",
-    },
-    {
-      name: "Bureau Veritas",
-      logo: "/images/accreditations/veritas.png",
-    },
-  ],
+  // partners: [
+  //   {
+  //     name: "Lloyd's Register",
+  //     logo: "/images/accreditations/lloyds.png",
+  //   },
+  //   {
+  //     name: "DNV GL",
+  //     logo: "/images/accreditations/dnv.png",
+  //   },
+  //   {
+  //     name: "American Bureau of Shipping",
+  //     logo: "/images/accreditations/abs.png",
+  //   },
+  //   {
+  //     name: "Bureau Veritas",
+  //     logo: "/images/accreditations/veritas.png",
+  //   },
+  // ],
 };
