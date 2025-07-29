@@ -27,7 +27,7 @@ export const shipRepairData = {
       image: "/images/img/engine-repair.webp",
       capabilities: [
         "Main engine & generator repairs",
-        "Auxillary Equipments & Pumps repairs",
+        "Auxillary Equipment & Pumps repairs",
       ],
     },
     {
@@ -36,14 +36,14 @@ export const shipRepairData = {
         "Diagnosis and repair of electrical systems, ensuring safe and efficient operation of all onboard equipment.",
       image: "/images/fabrication/fabrication-01.webp",
       capabilities: [
-        "Maintenance and repairs of switch gears, bus bar",
+        "Maintenance and repairs of switch gears & bus bar",
         "Alternator and motor rewinding",
       ],
     },
     {
       title: "Pipe fabrication and Networking",
       description:
-        "Installation repair of piping systems including hydraulic, cooling and fuel lines, to prevent leaks and ensure optimal performance.",
+        "Installation repair and maintenance of piping systems including hydraulic, cooling and fuel lines, to prevent leaks and ensure optimal performance.",
       image:
         "/images/fabrication/fabrication-09.webp",
       capabilities: [

@@ -4,7 +4,6 @@ export const dryDockingData = {
 
   keyFeatures: [
     "Dock can accommodate vessels up to 180 meters length and 10,000 tons in capacity",
-    "Docking and undocking procedures ensuring vessel safety",
     "Comprehensive hull inspection, cleaning and coating services",
     "Complete vessel overhaul capabilities",
     "Experienced team of engineers and technicians",
