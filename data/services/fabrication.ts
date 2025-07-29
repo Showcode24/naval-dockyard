@@ -101,11 +101,11 @@ export const fabricationData = {
     {
       name: "CNC Plasma Cutting System",
       description:
-        "High-definition plasma cutting system for precise cutting of various metals up to 50mm thick with minimal heat-affected zone.",
+        "High-definition plasma cutting system for precise cutting of various metals up to 30mm thick with minimal heat-affected zone.",
       image: "https://www.stylecnc.com/uploads/200310/1-2003101S64OW.jpg",
       specifications: [
         "Cutting area: 12m x 3m",
-        "Thickness capacity: up to 50mm",
+        "Thickness capacity: up to 30mm",
         "Positioning accuracy: ±0.1mm",
         "Cutting speed: up to 12m/min",
         "Materials: carbon steel, stainless steel, aluminum",
@@ -211,7 +211,7 @@ export const fabricationData = {
       {
         name: "Welding Certification",
         description:
-          "Our welders are certified to international standards including ABS, Lloyd's Register, and DNV GL, with regular skill assessments and procedure qualifications.",
+          "Our welders are certified to international standards including Bureau Veritas (BV) and Welding Procedures Specification (WPS), with regular skill assessments and procedure qualifications.",
       },
       {
         name: "Dimensional Inspection",

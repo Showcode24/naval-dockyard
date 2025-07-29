@@ -238,7 +238,7 @@ export default function ShipRepairPage() {
               }}
             >
               <Image
-                src="/images/fabrication/fabrication-07.webp"
+                src="/images/ship-repair/ship-repair-1.JPG"
                 alt="Ship Repair Services"
                 width={600}
                 height={400}
@@ -390,7 +390,7 @@ export default function ShipRepairPage() {
               }}
             >
               <Image
-                src="/images/img/ship-repair.webp"
+                src="/images/ship-repair/ship-repair-3.JPG"
                 alt="Quality Assurance"
                 width={600}
                 height={400}

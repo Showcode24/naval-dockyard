@@ -63,26 +63,26 @@ export const aboutData = {
     },
   ],
 
-  accreditations: [
-    {
-      name: "Lloyd's Register",
-      logo: "/images/accreditations/lloyds.png",
-    },
-    {
-      name: "DNV GL",
-      logo: "/images/accreditations/dnv.png",
-    },
-    {
-      name: "American Bureau of Shipping (ABS)",
-      logo: "/images/accreditations/abs.png",
-    },
-    {
-      name: "Bureau Veritas",
-      logo: "/images/accreditations/veritas.png",
-    },
-    {
-      name: "ISO 9001",
-      logo: "/images/accreditations/iso.png",
-    },
-  ],
+  // accreditations: [
+  //   {
+  //     name: "Lloyd's Register",
+  //     logo: "/images/accreditations/lloyds.png",
+  //   },
+  //   {
+  //     name: "DNV GL",
+  //     logo: "/images/accreditations/dnv.png",
+  //   },
+  //   {
+  //     name: "American Bureau of Shipping (ABS)",
+  //     logo: "/images/accreditations/abs.png",
+  //   },
+  //   {
+  //     name: "Bureau Veritas",
+  //     logo: "/images/accreditations/veritas.png",
+  //   },
+  //   {
+  //     name: "ISO 9001",
+  //     logo: "/images/accreditations/iso.png",
+  //   },
+  // ],
 };

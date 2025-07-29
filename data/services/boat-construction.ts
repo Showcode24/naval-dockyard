@@ -77,7 +77,7 @@ export const boatConstructionData = {
       {
         name: "Classification Society Standards",
         description:
-          "Construction to ABS, DNV-GL, Lloyd's Register, or other classification society standards.",
+          "Construction to International Association of Classified Society (IACS) and other classification society standards.",
       },
       {
         name: "ISO 9001:2015",
@@ -91,7 +91,7 @@ export const boatConstructionData = {
       },
       {
         name: "Welding Certification",
-        description: "AWS certified welders and documented welding procedures.",
+        description: "WPS certified welders and documented welding procedures.",
       },
     ],
   },
