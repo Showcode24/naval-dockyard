@@ -55,7 +55,7 @@ export const dryDockingData = {
       title: "Underwater Equipment Servicing",
       description:
         "Maintenance and repair of underwater equipment including propellers, rudders, thrusters, and sea chests while the vessel is in dry dock.",
-      image: "/images/img/painting (1).jpg",
+      image: "/images/img/propeller-works.JPG",
       capabilities: [
         "Propeller removal, repair, and installation",
         "Rudder and steering gear maintenance",
