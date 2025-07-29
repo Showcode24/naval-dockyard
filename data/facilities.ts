@@ -145,6 +145,7 @@ export const facilitiesData = {
         "Pipe bending.",
         "Rolling Machine, Guillotine",
         "Dishing Machine",
+        "Power Saw",
       ],
       specs: [
         "Steel Rod Cutting: Up to 300mm diameter",
