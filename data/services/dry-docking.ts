@@ -104,12 +104,12 @@ export const dryDockingData = {
         "Depth: 12 meters",
         "Tonnage: 10,000 tons",
       ],
-      // capabilities: [
-      //   "Naval vessels up to destroyer class",
-      //   "Merchant vessels up to Panamax size",
-      //   "Multiple smaller vessels simultaneously",
-      //   "Year-round operation",
-      // ],
+      capabilities: [
+        // "Naval vessels up to destroyer class",
+        // "Merchant vessels up to Panamax size",
+        // "Multiple smaller vessels simultaneously",
+        // "Year-round operation",
+      ],
     },
     {
       name: "Twin Dock",
@@ -122,11 +122,11 @@ export const dryDockingData = {
         "Depth: 6 meters",
         "Tonnage: 250 tons",
       ],
-      // capabilities: [
-      //   "Small-Medium-sized merchant vessels",
-      //   "Offshore support vessels",
-      //   "Rapid deployment capability",
-      // ],
+      capabilities: [
+        // "Small-Medium-sized merchant vessels",
+        // "Offshore support vessels",
+        // "Rapid deployment capability",
+      ],
     },
   ],
 
