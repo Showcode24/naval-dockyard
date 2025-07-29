@@ -1,6 +1,6 @@
 export const certificationsData = {
   overview:
-    "At Naval Dockyard, we maintain the highest standards of quality, safety, and environmental responsibility. Our operations are certified by leading international organizations such as International Maritime Association (IMO) and International Association of Classified Society (IACS), ensuring that all our work meets global best services.",
+    "At Naval Dockyard, we maintain the highest standards of quality, safety, and environmental responsibility. Our operations are certified by leading international organizations such as International Maritime Association (IMO) and International Association of Classified Society (IACS), ensuring that all our works meets global best practices.",
 
   certifications: [
     // {
@@ -41,15 +41,15 @@ export const certificationsData = {
     //   certificateLink: "#",
     // },
     {
-  name: "ABS Welder Certification",
+  name: "WPS Certification",
   description:
-    "Qualified by the American Bureau of Shipping (ABS) to perform welding on ABS-classed vessels and structures, in compliance with ABS Rules and industry standards.",
+    "Qualified by the Welding Procedures Specification (WPS) to perform welding on vessels and structures, in compliance with WPS Rules and industry standards.",
   logo: "/images/certifications/abs.png",
 },
 {
   name: "BV Welder Certification",
   description:
-    "Certified by Bureau Veritas (BV) as a qualified welder authorized to perform welding operations on BV-classed structures and equipment, in accordance with BV Rules and international welding standards (ISO 9606 / ASME IX).",
+    "Certified by Bureau Veritas (BV) as a qualified welder authorized to perform welding operations on structures and equipment, in accordance with BV Rules and international welding standards.",
   logo: "/images/certifications/bv.png",
 },
 {
