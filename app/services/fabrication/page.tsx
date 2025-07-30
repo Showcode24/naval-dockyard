@@ -315,7 +315,7 @@ export default function FabricationPage() {
                   <div className="p-6 flex-grow">
                     <h3 className="text-xl font-bold mb-3">{item.name}</h3>
                     <p className="text-muted-foreground mb-4">{item.description}</p>
-                    <div>
+                    {/* <div>
                       <h4 className="font-medium mb-2">Specifications:</h4>
                       <ul className="text-sm space-y-1">
                         {item.specifications.map((spec, idx) => (
@@ -331,7 +331,7 @@ export default function FabricationPage() {
                           </motion.li>
                         ))}
                       </ul>
-                    </div>
+                    </div> */}
                   </div>
                 </motion.div>
               ))}
