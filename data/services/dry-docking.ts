@@ -101,7 +101,7 @@ export const dryDockingData = {
       name: "Main Graving Dock",
       description:
         "Our largest dry dock facility, capable of accommodating vessels up to 180 meters in length, including naval destroyers, merchant tankers, container ships and bulk carriers.",
-      image: "/images/img/dry-docking-2.webp",
+      image: "",
       specifications: [
         "Length: 180 meters",
         "Width: 24 meters",
@@ -119,7 +119,7 @@ export const dryDockingData = {
       name: "Twin Dock",
       description:
         "The twin docks are designed to efficiently service small to medium-sized vessels. It provides a stable and structural support for maintenance and repairs.",
-      image: "/images/img/twin-dock.JPG",
+      image: "",
       specifications: [
         "Length: 50 meters",
         "Width: 15 meters",
