@@ -4,7 +4,7 @@ export const fabricationData = {
 
   keyFeatures: [
     "Comprehensive metal fabrication capabilities for steel, aluminum and special alloys",
-    "Advanced CNC cutting and machining equipment for precision manufacturing",
+    "Advanced CNC and machining equipment for precision manufacturing",
     "Certified welding for all marine applications and materials",
     "Customized design and engineering services for specialized components",
     "Quality control and testing throughout the fabrication process",

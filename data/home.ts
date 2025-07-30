@@ -188,7 +188,7 @@ export const testimonialData: Testimonial[] = [
     name: "Dr. Tone Alagba",
     position: "Managing Director",
     quote:
-      "I am very impressed with the manpower, the equipments of the Nigerian Navy Dockyard Limited, ESP the classes of ship design / ship building / maintenance and repair business savvy disposition.",
+      "I am very impressed with the manpower, the equipment of the Nigerian Navy Dockyard Limited, ESP the classes of ship design / ship building / maintenance and repair business savvy disposition.",
   },
   {
     name: "Olabode Makanpola",

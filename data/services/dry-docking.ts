@@ -22,18 +22,16 @@ export const dryDockingData = {
         "Production of docking plans",
         "Efficient pumping systems and water level management",
         "Experienced dock masters.",
-        "Block arrangements for various hull configurations",
-        "Comprehensive pre-docking surveys and planning",
       ],
     },
     {
       title: "Hull Cleaning & Surface Preparation",
       description:
-        "Thorough cleaning and preparation of hull surfaces for inspection and coating application, using environmentally responsible methods.",
+        "Thorough cleaning and preparation of hull surfaces for inspection and painting application, using environmentally friendly methods.",
       image: "/images/img/SandBlasting.JPG",
       capabilities: [
-        "Abrasive blasting with various media types",
-        "Mechanical cleaning and scaling",
+        "Mechanical cleaning and descaling",
+        "Blasting with various media types",
         "Environmental containment and waste collection systems",
         "Surface profile measurement and quality control",
       ],
@@ -52,16 +50,17 @@ export const dryDockingData = {
       ],
     },
     {
-      title: "Polishing, balancing, alignment an seal replacement for underwater equipments.",
+      title: "Underwater propulsion & equipment overhaul",
       description:
         "Maintenance and repair of underwater equipment including propellers, rudders, thrusters and sea chests while the vessel is in dry dock.",
       image: "/images/img/propeller-works.JPG",
       capabilities: [
         "Propeller inspection, removal, repair and installation",
-        "Steering gear inspection & maintenance",
-        "Thruster inspection & maintenance",
+        "Rudder & Steering gear inspection & maintenance",
+        "Thruster inspection & alignment",
         "Sea chest inspection & cleaning",
         "Cathodic protection system installation and maintenance",
+        "Polishing, balancing, alignment and seal replacement of underwater equipment."
       ],
     },
     {
@@ -114,7 +113,7 @@ export const dryDockingData = {
     {
       name: "Twin Dock",
       description:
-        "The twin dock designed for efficiency in servicing small to medium-sized vessels. It provides a stable and structural support for maintenance and repairs.",
+        "The twin docks are designed to efficiently service small to medium-sized vessels. It provides a stable and structural support for maintenance and repairs.",
       image: "/images/img/twin-dock.JPG",
       specifications: [
         "Length: 50 meters",
@@ -156,7 +155,7 @@ export const dryDockingData = {
       {
         title: "Hull Cleaning & Inspection",
         description:
-          "Thorough cleaning of the hull followed by comprehensive inspection to identify all areas requiring attention and repair. Ecofriendly disposal of waste materials and leak test after inspection. ",
+          "Thorough cleaning of the hull followed by comprehensive inspection to identify all areas requiring attention and repair. Eco-friendly disposal of waste materials and leak test after inspection. ",
       },
       {
         title: "Scheduled Work Execution",
@@ -166,7 +165,7 @@ export const dryDockingData = {
       {
         title: "Final Inspections & Non-Destructive Testing",
         description:
-          "Comprehensive inspections and testing of all completed work, in accordance to classification society surveys as required.",
+          "Comprehensive inspections and testing of all completed work, in accordance with classification society and other maritime regulatory agenccies.",
       },
       {
         title: "Undocking & Sea Trials",
