@@ -409,13 +409,13 @@ export default function FabricationPage() {
                 damping: 10,
               }}
             >
-              <Image
+              {/* <Image
                 src="/images/img/fab-1.JPG"
                 alt="QA"
                 width={600}
                 height={400}
                 className="w-full h-auto"
-              />
+              /> */}
 
               {/* Overlay effect on hover */}
               <motion.div

@@ -95,7 +95,7 @@ export const fabricationData = {
 
   heroImage: "/images/fabrication/fabrication-hero.webp",
   overviewImage: "/images/fabrication/fabrication-overview.webp",
-  qualityImage: "/images/fabrication/fabrication-07.webp",
+  qualityImage: "",
 
   equipment: [
     {

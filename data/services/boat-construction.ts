@@ -90,7 +90,7 @@ export const boatConstructionData = {
       },
     ],
   },
-  qualityImage: "/images/barge/GRP.JPG",
+  qualityImage: "",
   emergencyServices:
     "We offer expedited vessel repair and modification services for urgent operational needs. Our skilled team can provide rapid response to address critical issues and minimize downtime for your fleet.",
   emergencyPhone: "+234 913 9381 685",
