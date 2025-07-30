@@ -105,7 +105,7 @@ export const berthingData = {
     ],
   },
   // Adding quality image from existing images
-  qualityImage: "/images/commercial/mv-stark/mc-stark-05.jpg",
+  qualityImage: "",
 
   emergencyServices:
     "We offer priority berthing services for vessels requiring emergency docking or support. Our rapid response team can provide immediate assistance for vessels in distress or requiring urgent services.",

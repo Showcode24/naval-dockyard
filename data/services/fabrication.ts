@@ -102,7 +102,7 @@ export const fabricationData = {
       name: "CNC Plasma Cutting System",
       description:
         "High-definition plasma cutting system for precise cutting of various metals up to 30mm thick with minimal heat-affected zone.",
-      image: "https://www.stylecnc.com/uploads/200310/1-2003101S64OW.jpg",
+      image: "",
       specifications: [
         "Cutting area: 12m x 3m",
         "Thickness capacity: up to 30mm",
@@ -143,7 +143,7 @@ export const fabricationData = {
       description:
         "Advanced automated welding systems for consistent, high-quality welds in various materials and joint configurations.",
       image:
-        "https://www.crown.co.za/images/magazines/african-fusion/2025/Reeflex_Welding_machines_made_in_SA_for_African_mines.jpg",
+        "",
       specifications: [
         "Processes: MIG, TIG, SAW, FCAW",
         "Materials: carbon steel, stainless steel, aluminum, exotic alloys",

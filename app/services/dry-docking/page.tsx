@@ -92,9 +92,9 @@ export default function DryDocking() {
                   <div className="grid grid-cols-2 gap-4">
                     <div>
                       <h4 className="font-medium mb-2">Specifications:</h4>
-                      <ul className="text-sm space-y-1">
+                      <ul className="text-sm space-y-1 text-accent">
                         {facility.specifications.map((spec, idx) => (
-                          <li key={idx}>{spec}</li>
+                          <li key={idx} text-accent>{spec}</li>
                         ))}
                       </ul>
                     </div>
