@@ -150,7 +150,7 @@ export default function CommercialPortfolioPage() {
               </div>
               <h3 className="text-xl font-bold mb-3">Classification Approved</h3>
               <p className="text-muted-foreground">
-                Our work is approved by all major classification societies, ensuring your vessel maintains its class
+                Our work is approved by all classification societies, ensuring your vessel maintains its class
                 status and compliance with regulations.
               </p>
             </div>

@@ -4,11 +4,10 @@ export const fabricationData = {
 
   keyFeatures: [
     "Comprehensive metal fabrication capabilities for steel, aluminum and special alloys",
-    "Advanced CNC and machining equipment for precision manufacturing",
-    "Certified welding for all marine applications and materials",
+    "Plasma Computer Numerical Control (CNC) and machining equipment for precision manufacturing",
     "Customized design and engineering services for specialized components",
     "Quality control and testing throughout the fabrication process",
-    "Compliance with major classification society requirements",
+    "Compliance with classification society requirements",
     "Rapid response capabilities for emergency repairs and replacements",
   ],
 
@@ -19,6 +18,7 @@ export const fabricationData = {
         "Design and fabrication of metal components, structures and systems for marine applications, tailored to specific vessel requirements.",
       image: "/images/fabrication/fabrication-01.webp",
       capabilities: [
+        "Precision cutting and forming",
         "Hull and structural components",
         "Deck equipment and fittings",
         "Machinery foundations and supports",
@@ -32,50 +32,37 @@ export const fabricationData = {
         "Specialized welding services for all marine metals, including aluminum, steel and exotic alloys, with full structural engineering capabilities.",
       image: "/images/fabrication/fabrication-02.webp",
       capabilities: [
-        "BV, WPS amongst the IACS certfied welding procedures",
         "Structural analysis and design",
-        "Weld inspection and testing",
+        "Certified welders, welding machines and procedures for all marine applications and materials",
         "Specialized welding for high-stress applications",
-        "On-site welding capabilities",
+        "Weld inspection and testing",
+        // "BV, WPS amongst the IACS certfied welding procedures",
       ],
     },
     {
-      title: "Pipe Fitting and Production",
+      title: "Pipe Fitting and Fabrication",
       description:
         "Manufacturing and installation of complex piping systems for all vessel applications, including fuel, water, hydraulic and specialized systems.",
       image: "/images/fabrication/fabrication-03.webp",
       capabilities: [
-        "Customized pipe fabrication in various materials",
+        "Pipe fabrication in various materials",
         "Complex piping system design",
         "Pressure testing and certification",
-        "Specialty fittings and connections",
-        "Insulation and heat tracing systems",
+        "Specialized fittings and connections",
+        "Insulation and Lagging",
       ],
     },
     {
-      title: "Precision Fabrication",
+      title: "Precision Machining",
       description:
-        "CNC machining services for high-precision components, ensuring exact specifications for critical parts used in marine applications.",
+        "Machining services for high-precision components, ensuring exact specifications for critical parts used in marine applications.",
       image: "/images/fabrication/fabrication-04.webp",
       capabilities: [
         "Milling and turning",
         "Multi-axis machining for complex geometries",
         "Large capacity machining capabilities",
         "Precision tolerance machining",
-        "Reverse engineering of obsolete parts",
-      ],
-    },
-    {
-      title: "Sheet Metal Fabrication",
-      description:
-        "Comprehensive sheet metal fabrication services for marine applications, including cutting, forming and finishing of various metals.",
-      image: "/images/fabrication/fabrication-05.webp",
-      capabilities: [
-        "Precision cutting and forming",
-        "Customized ventilation and ducting",
-        "Interior and exterior panels",
-        "Equipment enclosures and cabinets",
-        "Decorative and functional components",
+        "Reverse engineering",
       ],
     },
     {
@@ -162,41 +149,41 @@ export const fabricationData = {
       applications:
         "Hull structures, deck equipment, structural components, tanks",
     },
-    {
-      name: "Marine-Grade Aluminum",
-      description:
-        "Lightweight, corrosion-resistant aluminum alloys designed for marine environments, offering excellent strength-to-weight ratio.",
-      applications:
-        "Superstructures, lightweight components, high-speed vessel structures",
-    },
-    {
-      name: "Stainless Steel",
-      description:
-        "Corrosion-resistant stainless steel grades suitable for marine applications where exposure to saltwater is a concern.",
-      applications:
-        "Fasteners, railings, deck fittings, exhaust systems, heat exchangers",
-    },
-    {
-      name: "Copper-Nickel Alloys",
-      description:
-        "Specialized alloys offering excellent corrosion resistance in seawater and biofouling resistance for critical marine applications.",
-      applications:
-        "Seawater piping, heat exchangers, condensers, desalination equipment",
-    },
-    {
-      name: "Titanium",
-      description:
-        "Lightweight, extremely corrosion-resistant metal for specialized marine applications where weight and durability are critical.",
-      applications:
-        "Heat exchangers, propeller shafts, underwater equipment, high-performance components",
-    },
-    {
-      name: "Composite Materials",
-      description:
-        "Advanced composite materials offering high strength, light weight and corrosion resistance for specialized marine applications.",
-      applications:
-        "Non-structural components, covers, enclosures, specialized equipment",
-    },
+    // {
+    //   name: "Marine-Grade Aluminum",
+    //   description:
+    //     "Lightweight, corrosion-resistant aluminum alloys designed for marine environments, offering excellent strength-to-weight ratio.",
+    //   applications:
+    //     "Superstructures, lightweight components, high-speed vessel structures",
+    // },
+    // {
+    //   name: "Stainless Steel",
+    //   description:
+    //     "Corrosion-resistant stainless steel grades suitable for marine applications where exposure to saltwater is a concern.",
+    //   applications:
+    //     "Fasteners, railings, deck fittings, exhaust systems, heat exchangers",
+    // },
+    // {
+    //   name: "Copper-Nickel Alloys",
+    //   description:
+    //     "Specialized alloys offering excellent corrosion resistance in seawater and biofouling resistance for critical marine applications.",
+    //   applications:
+    //     "Seawater piping, heat exchangers, condensers, desalination equipment",
+    // },
+    // {
+    //   name: "Titanium",
+    //   description:
+    //     "Lightweight, extremely corrosion-resistant metal for specialized marine applications where weight and durability are critical.",
+    //   applications:
+    //     "Heat exchangers, propeller shafts, underwater equipment, high-performance components",
+    // },
+    // {
+    //   name: "Composite Materials",
+    //   description:
+    //     "Advanced composite materials offering high strength, light weight and corrosion resistance for specialized marine applications.",
+    //   applications:
+    //     "Non-structural components, covers, enclosures, specialized equipment",
+    // },
   ],
 
   qualityAssurance: {
@@ -211,13 +198,13 @@ export const fabricationData = {
       {
         name: "Welding Certification",
         description:
-          "Our welders are certified to international standards including Bureau Veritas (BV) and Welding Procedures Specification (WPS), with regular skill assessments and procedure qualifications.",
+          "Our welders are certified by international standards including Bureau Veritas (BV) and Welding Procedures Specification (WPS), with regular skill assessments and procedure qualifications.",
       },
-      {
-        name: "Dimensional Inspection",
-        description:
-          "Comprehensive dimensional inspection using advanced metrology equipment ensures that all components meet specified tolerances and fit requirements.",
-      },
+      // {
+      //   name: "Dimensional Inspection",
+      //   description:
+      //     "Comprehensive dimensional inspection using advanced metrology equipment ensures that all components meet specified tolerances and fit requirements.",
+      // },
       {
         name: "Non-Destructive Testing",
         description:

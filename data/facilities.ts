@@ -76,7 +76,7 @@ export const facilitiesData = {
         "Workshop Area: 15,000 sq.m",
         "Overhead Crane Capacity: 25 tons",
         "Maximum Plate Thickness: 100mm",
-        "Welding Certifications: All major classifications",
+        "Welding Certifications: All classifications",
       ],
     },
     {

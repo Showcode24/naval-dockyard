@@ -141,7 +141,7 @@ export const navalArchitectureData = {
     {
       name: "Classification Society Rules",
       description:
-        "Compliance with rules and standards from major classification societies that govern vessel design, construction and operation.",
+        "Compliance with rules and standards from classification societies that govern vessel design, construction and operation.",
       approach:
         "Our team maintains current knowledge of classification society requirements and incorporates these standards into all design phases.",
     },
