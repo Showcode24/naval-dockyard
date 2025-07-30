@@ -4,7 +4,7 @@ export const carpentryData = {
   overviewImage:
     "/images/carpentry/carpentry1.jpg",
   qualityImage:
-    "/images/carpentry/carpentry2.jpg",
+    "",
   overview:
     "Our Carpentry & Furniture Works provide customized woodworking solutions for maritime and merchant applications. From vessel interiors to custom furniture, our skilled craftsmen combine traditional woodworking techniques with modern technology to create beautiful, functional and durable wooden components and furnishings.",
   keyFeatures: [

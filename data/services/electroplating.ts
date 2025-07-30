@@ -55,7 +55,7 @@ export const electroplatingData = {
 
   heroImage: "/images/electroplating/electroplating-01.webp",
   overviewImage: "/images/electroplating/electroplating-05.webp",
-  qualityImage: "/images/electroplating/electroplating-06.webp",
+  qualityImage: "",
 
   process: [
     {
