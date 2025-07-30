@@ -1,16 +1,27 @@
-//Dry Docking
-
+"use client"
 import Image from "next/image"
-
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { CheckCircle2, ArrowRight } from "lucide-react"
-import { dryDockingData } from "@/data/services/dry-docking"
+import { dryDockingData } from "../../../data/services/dry-docking"
+import AnimatedServicesGrid from "@/components/animated-carousel"
 
 export default function DryDocking() {
+  const enhancedServices = dryDockingData.services.map((service, index) => {
+    const { image, ...serviceWithoutImage } = service
+    return {
+      ...serviceWithoutImage,
+      images: Array.isArray(image) ? image : [image],
+      ctaText: "Learn More About"
+    }
+  })
+
+  const handleServiceClick = (service: any, index: number) => {
+    console.log(`Clicked on service: ${service.title}`)
+  }
+
   return (
     <div>
-      {/* Hero Section */}
       <div
         className="relative h-96 flex items-center justify-center text-white"
         style={{
@@ -26,10 +37,9 @@ export default function DryDocking() {
         </div>
       </div>
 
-      {/* Overview Section */}
       <section className="py-12 px-4">
         <div className="container mx-auto">
-          <h2 className="text-3xl font-semibold text-center mb-8">Advanced Dry Dock Facilities</h2>
+          <h2 className="text-3xl font-semibold text-center mb-8">Dry Dock Facilities</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
             <div>
               <p className="text-gray-700 leading-relaxed mb-6">{dryDockingData.overview}</p>
@@ -42,7 +52,7 @@ export default function DryDocking() {
                 ))}
               </ul>
             </div>
-            <div>
+            {/* <div>
               <Image
                 src={dryDockingData.overviewImage || "/placeholder.svg"}
                 alt="Dry Dock Facilities"
@@ -50,43 +60,25 @@ export default function DryDocking() {
                 height={400}
                 className="w-full h-auto rounded-lg shadow-md"
               />
-            </div>
+            </div> */}
           </div>
         </div>
       </section>
 
-      {/* Services Section */}
-      <section className="py-12 bg-gray-100">
-        <div className="container mx-auto">
-          <h2 className="text-3xl font-semibold text-center mb-8">Our Dry Docking Services</h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {dryDockingData.services.map((service, index) => (
-              <div key={index} className="bg-white rounded-lg shadow-md overflow-hidden h-full flex flex-col">
-                <div className="relative h-48">
-                  <Image src={service.image || "/placeholder.svg"} alt={service.title} fill className="object-cover" />
-                </div>
-                <div className="p-4 flex-grow">
-                  <h3 className="text-xl font-semibold mb-3">{service.title}</h3>
-                  <p className="text-gray-600 mb-4">{service.description}</p>
-                  <h4 className="font-medium mb-2">Capabilities:</h4>
-                  <ul className="text-sm space-y-1">
-                    {service.capabilities.map((capability, idx) => (
-                      <li key={idx} className="flex items-start">
-                        <ArrowRight className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
-                        <span>{capability}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <AnimatedServicesGrid
+        title="Our Dry Docking Services"
+        subtitle="Comprehensive vessel maintenance and repair solutions with state-of-the-art facilities"
+        services={enhancedServices}
+        theme="marine"
+        imageAutoPlayInterval={3500}
+        showCapabilities={true}
+        showCTA={false}
+        onServiceClick={handleServiceClick}
+        className="py-0"
+      />
 
-      {/* Facilities Section */}
       <section className="py-12">
-        <div className="container mx-auto">
+        <div className="container mx-auto px-4">
           <h2 className="text-3xl font-semibold text-center mb-8">Our Dry Dock Facilities</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {dryDockingData.facilities.map((facility, index) => (
@@ -106,14 +98,6 @@ export default function DryDocking() {
                         ))}
                       </ul>
                     </div>
-                    {/* <div>
-                      <h4 className="font-medium mb-2">Capabilities:</h4>
-                      <ul className="text-sm space-y-1">
-                        {facility.capabilities.map((cap, idx) => (
-                          <li key={idx}>{cap}</li>
-                        ))}
-                      </ul>
-                    </div> */}
                   </div>
                 </div>
               </div>
@@ -122,9 +106,8 @@ export default function DryDocking() {
         </div>
       </section>
 
-      {/* Process Section */}
       <section className="py-12 bg-gray-100">
-        <div className="container mx-auto">
+        <div className="container mx-auto px-4">
           <h2 className="text-3xl font-semibold text-center mb-8">Dry Docking Process</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
             <div>
@@ -148,7 +131,7 @@ export default function DryDocking() {
                 </Button>
               </div>
             </div>
-            <div>
+            {/* <div>
               <Image
                 src={dryDockingData.processImage || "/placeholder.svg"}
                 alt="Dry Docking Process"
@@ -156,14 +139,13 @@ export default function DryDocking() {
                 height={400}
                 className="w-full h-auto rounded-lg shadow-md"
               />
-            </div>
+            </div> */}
           </div>
         </div>
       </section>
 
-      {/* Emergency Services Section */}
       <section className="py-12 bg-primary text-white">
-        <div className="container mx-auto text-center">
+        <div className="container mx-auto text-center px-4">
           <h2 className="text-3xl font-bold mb-6">Emergency Dry Docking Services</h2>
           <p className="text-lg mb-8 max-w-2xl mx-auto">{dryDockingData.emergencyServices}</p>
           <div className="flex flex-col sm:flex-row justify-center gap-4">

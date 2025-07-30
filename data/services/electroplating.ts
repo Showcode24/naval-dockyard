@@ -84,21 +84,21 @@ export const electroplatingData = {
     description:
       "Our electroplating processes adhere to the highest quality standards in the industry. Each component undergoes rigorous testing to ensure coating thickness, adhesion and corrosion resistance meet or exceed specifications for marine applications.",
     standards: [
-      {
-        name: "ASTM B117 Salt Spray Testing",
-        description:
-          "Components are tested in accelerated corrosion environments to verify performance in marine conditions.",
-      },
-      {
-        name: "ISO 9001:2015",
-        description:
-          "Our quality management system ensures consistent process control and documentation.",
-      },
-      {
-        name: "NADCAP Certification",
-        description:
-          "We maintain specialized accreditation for critical applications requiring the highest quality standards.",
-      },
+      // {
+      //   name: "ASTM B117 Salt Spray Testing",
+      //   description:
+      //     "Components are tested in accelerated corrosion environments to verify performance in marine conditions.",
+      // },
+      // {
+      //   name: "ISO 9001:2015",
+      //   description:
+      //     "Our quality management system ensures consistent process control and documentation.",
+      // },
+      // {
+      //   name: "NADCAP Certification",
+      //   description:
+      //     "We maintain specialized accreditation for critical applications requiring the highest quality standards.",
+      // },
       {
         name: "Environmental Compliance",
         description:

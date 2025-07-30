@@ -344,7 +344,7 @@ export default function MarineLogisticsPage() {
             >
               <h2 className="text-3xl font-bold mb-6">Quality Assurance</h2>
               <p className="text-lg text-muted-foreground mb-6">{marineLogisticsData.qualityAssurance.description}</p>
-              <motion.ul
+              {/* <motion.ul
                 className="space-y-4 mb-8"
                 variants={staggerChildren}
                 initial="hidden"
@@ -358,7 +358,7 @@ export default function MarineLogisticsPage() {
                     </div>
                   </motion.li>
                 ))}
-              </motion.ul>
+              </motion.ul> */}
               <motion.div
                 variants={fadeIn}
                 initial="hidden"

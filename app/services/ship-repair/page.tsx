@@ -389,13 +389,13 @@ export default function ShipRepairPage() {
                 damping: 10,
               }}
             >
-              <Image
+              {/* <Image
                 src="/images/ship-repair/ship-repair-3.JPG"
                 alt="Quality Assurance"
                 width={600}
                 height={400}
                 className="w-full h-auto"
-              />
+              /> */}
 
               {/* Overlay effect on hover */}
               <motion.div

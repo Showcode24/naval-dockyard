@@ -80,11 +80,6 @@ export const boatConstructionData = {
           "Construction to International Association of Classified Society (IACS) and other classification society standards.",
       },
       {
-        name: "ISO 9001:2015",
-        description:
-          "Certified quality management system for consistent manufacturing quality.",
-      },
-      {
         name: "Regulatory Compliance",
         description:
           "Adherence to USCG, MCA, or other relevant regulatory requirements.",

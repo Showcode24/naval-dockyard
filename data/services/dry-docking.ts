@@ -40,7 +40,12 @@ export const dryDockingData = {
       title: "Hull Coating & Painting",
       description:
         "Application of marine-grade coating systems to protect hull surfaces from corrosion and marine growth, improving vessel performance and longevity.",
-      image: "/images/img/painting (1).jpg",
+      image: [
+        "/images/img/painting (1).jpg",
+        "/images/img/painting (1).jpg",
+        "/images/img/painting (1).jpg",
+        "/images/img/painting (1).jpg"
+      ],
       capabilities: [
         "Application of anti-corrosion coating systems",
         "Anti-fouling coating application",

@@ -73,28 +73,28 @@ export const marineLogisticsData = {
   qualityAssurance: {
     description:
       "Our Marine Logistics Base Service adheres to the highest standards of quality and safety. We implement rigorous quality control measures throughout our operations to ensure reliable and efficient service delivery.",
-    standards: [
-      {
-        name: "ISO 9001:2015",
-        description:
-          "Certified quality management system ensuring consistent service delivery.",
-      },
-      {
-        name: "ISO 28000:2007",
-        description:
-          "Supply chain security management standards for maritime operations.",
-      },
-      {
-        name: "ISPS Code Compliance",
-        description:
-          "Full compliance with International Ship and Port Facility Security Code requirements.",
-      },
-      {
-        name: "Environmental Management",
-        description:
-          "Adherence to ISO 14001 standards for environmentally responsible operations.",
-      },
-    ],
+    // standards: [
+    //   {
+    //     name: "ISO 9001:2015",
+    //     description:
+    //       "Certified quality management system ensuring consistent service delivery.",
+    //   },
+    //   {
+    //     name: "ISO 28000:2007",
+    //     description:
+    //       "Supply chain security management standards for maritime operations.",
+    //   },
+    //   {
+    //     name: "ISPS Code Compliance",
+    //     description:
+    //       "Full compliance with International Ship and Port Facility Security Code requirements.",
+    //   },
+    //   {
+    //     name: "Environmental Management",
+    //     description:
+    //       "Adherence to ISO 14001 standards for environmentally responsible operations.",
+    //   },
+    // ],
   },
   emergencyServices:
     "We offer 24/7 emergency logistics support for vessels in distress or requiring urgent assistance. Our rapid response team can mobilize resources quickly to address critical situations and minimize operational disruptions.",
