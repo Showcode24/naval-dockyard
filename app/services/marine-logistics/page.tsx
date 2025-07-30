@@ -389,13 +389,13 @@ export default function MarineLogisticsPage() {
                 damping: 10,
               }}
             >
-              <Image
+              {/* <Image
                 src="/images/img/logistics.webp"
                 alt="Quality Assurance"
                 width={600}
                 height={400}
                 className="w-full h-auto"
-              />
+              /> */}
 
               {/* Overlay effect on hover */}
               <motion.div

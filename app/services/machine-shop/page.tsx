@@ -389,13 +389,13 @@ export default function MachineShopPage() {
                 damping: 10,
               }}
             >
-              <Image
+              {/* <Image
                 src="https://www.trueblueenergy.com/wp-content/uploads/2018/12/engineering.jpg"
                 alt="Quality Assurance"
                 width={600}
                 height={400}
                 className="w-full h-auto"
-              />
+              /> */}
 
               {/* Overlay effect on hover */}
               <motion.div
