@@ -208,7 +208,7 @@ export const fabricationData = {
       {
         name: "Non-Destructive Testing",
         description:
-          "Various NDT methods including ultrasonic, magnetic particle and dye penetrant testing are employed to verify the integrity of critical components and welds.",
+          "Various NDT methods including xray, ultrasonic, magnetic particle and dye penetrant testing are employed to verify the quantity of materials and the integrity of critical components and welds.",
       },
       {
         name: "Documentation & Traceability",
