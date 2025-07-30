@@ -54,9 +54,9 @@ export const galvanizingData = {
 
   heroImage: "/images/electroplating/electroplating-03.webp",
   overviewImage:
-    "https://www.dormanlongeng.com/wp-content/uploads/2024/09/image00036-scaled.jpeg",
+     "",
   qualityImage:
-    "https://www.dormanlongeng.com/wp-content/uploads/2024/09/image00034-scaled.jpeg",
+    "",
 
   process: [
     {
@@ -85,26 +85,26 @@ export const galvanizingData = {
     description:
       "Our galvanizing process is rigorously controlled and monitored to ensure consistent quality. We adhere to international standards for hot-dip galvanizing and provide comprehensive testing and documentation for all processed materials.",
     standards: [
-      {
-        name: "ASTM A123/A123M",
-        description:
-          "Standard specification for zinc coatings on iron and steel products.",
-      },
-      {
-        name: "ISO 1461",
-        description:
-          "International standard for hot-dip galvanized coatings on fabricated iron and steel articles.",
-      },
-      {
-        name: "BS EN ISO 14713",
-        description:
-          "Guidelines and recommendations for the protection against corrosion of iron and steel structures.",
-      },
-      {
-        name: "Quality Control Inspection",
-        description:
-          "100% visual inspection plus statistical sampling for detailed coating analysis.",
-      },
+      // {
+      //   name: "ASTM A123/A123M",
+      //   description:
+      //     "Standard specification for zinc coatings on iron and steel products.",
+      // },
+      // {
+      //   name: "ISO 1461",
+      //   description:
+      //     "International standard for hot-dip galvanized coatings on fabricated iron and steel articles.",
+      // },
+      // {
+      //   name: "BS EN ISO 14713",
+      //   description:
+      //     "Guidelines and recommendations for the protection against corrosion of iron and steel structures.",
+      // },
+      // {
+      //   name: "Quality Control Inspection",
+      //   description:
+      //     "100% visual inspection plus statistical sampling for detailed coating analysis.",
+      // },
     ],
   },
 

@@ -74,26 +74,26 @@ export const machineShopData = {
     description:
       "Our Machine Shop & Foundry Services adhere to the highest standards of quality and precision. We implement comprehensive quality control measures throughout the manufacturing process to ensure components meet or exceed all specifications.",
     standards: [
-      {
-        name: "ISO 9001:2015",
-        description:
-          "Certified quality management system for consistent manufacturing quality.",
-      },
-      {
-        name: "AWS D1.1",
-        description:
-          "American Welding Society structural welding code compliance.",
-      },
-      {
-        name: "ASME Section IX",
-        description:
-          "Adherence to American Society of Mechanical Engineers welding standards.",
-      },
-      {
-        name: "Material Testing",
-        description:
-          "Comprehensive material testing including chemical analysis and mechanical properties.",
-      },
+      // {
+      //   name: "ISO 9001:2015",
+      //   description:
+      //     "Certified quality management system for consistent manufacturing quality.",
+      // },
+      // {
+      //   name: "AWS D1.1",
+      //   description:
+      //     "American Welding Society structural welding code compliance.",
+      // },
+      // {
+      //   name: "ASME Section IX",
+      //   description:
+      //     "Adherence to American Society of Mechanical Engineers welding standards.",
+      // },
+      // {
+      //   name: "Material Testing",
+      //   description:
+      //     "Comprehensive material testing including chemical analysis and mechanical properties.",
+      // },
     ],
   },
   emergencyServices:

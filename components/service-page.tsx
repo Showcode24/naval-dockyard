@@ -476,9 +476,9 @@ export default function ServicePage({
                 <motion.p className="text-gray-700 leading-relaxed mb-6" variants={fadeInUp}>
                   {data.qualityAssurance.description}
                 </motion.p>
-                <motion.h3 className="text-xl font-semibold mb-4" variants={fadeInUp}>
+                {/* <motion.h3 className="text-xl font-semibold mb-4" variants={fadeInUp}>
                   Our Standards:
-                </motion.h3>
+                </motion.h3> */}
                 <motion.ul
                   className="space-y-4"
                   variants={staggerContainer}

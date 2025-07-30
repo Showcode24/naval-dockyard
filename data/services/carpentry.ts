@@ -81,26 +81,26 @@ export const carpentryData = {
     description:
       "Our Carpentry & Furniture Works adhere to the highest standards of craftsmanship and quality. We implement rigorous quality control measures throughout the fabrication process to ensure beautiful, functional and durable results.",
     standards: [
-      {
-        name: "AWI Standards",
-        description:
-          "Adherence to Architectural Woodwork Institute quality standards.",
-      },
-      {
-        name: "ABYC Standards",
-        description:
-          "Compliance with American Boat and Yacht Council standards for marine applications.",
-      },
-      {
-        name: "ISO 9001:2015",
-        description:
-          "Certified quality management system for consistent service delivery.",
-      },
-      {
-        name: "Sustainability Practices",
-        description:
-          "Use of responsibly sourced materials and environmentally friendly finishes.",
-      },
+      // {
+      //   name: "AWI Standards",
+      //   description:
+      //     "Adherence to Architectural Woodwork Institute quality standards.",
+      // },
+      // {
+      //   name: "ABYC Standards",
+      //   description:
+      //     "Compliance with American Boat and Yacht Council standards for marine applications.",
+      // },
+      // {
+      //   name: "ISO 9001:2015",
+      //   description:
+      //     "Certified quality management system for consistent service delivery.",
+      // },
+      // {
+      //   name: "Sustainability Practices",
+      //   description:
+      //     "Use of responsibly sourced materials and environmentally friendly finishes.",
+      // },
     ],
   },
   emergencyServices:

@@ -181,30 +181,30 @@ export const offshoreData = {
   },
 
   certifications: [
-    {
-      name: "ISO 9001:2015",
-      description:
-        "Quality management system certification ensuring consistent quality in all our offshore support processes and services.",
-      scope: "All offshore support operations and services",
-    },
-    {
-      name: "ISO 14001:2015",
-      description:
-        "Environmental management system certification demonstrating our commitment to minimizing environmental impact in offshore operations.",
-      scope: "Environmental aspects of offshore operations",
-    },
-    {
-      name: "ISO 45001:2018",
-      description:
-        "Occupational health and safety management system certification ensuring a safe workplace for offshore operations.",
-      scope: "Safety management for all offshore activities",
-    },
-    {
-      name: "API Q1",
-      description:
-        "American Petroleum Institute certification for quality management systems specific to the oil and gas industry.",
-      scope: "Manufacturing and service provision for offshore oil and gas equipment",
-    },
+    // {
+    //   name: "ISO 9001:2015",
+    //   description:
+    //     "Quality management system certification ensuring consistent quality in all our offshore support processes and services.",
+    //   scope: "All offshore support operations and services",
+    // },
+    // {
+    //   name: "ISO 14001:2015",
+    //   description:
+    //     "Environmental management system certification demonstrating our commitment to minimizing environmental impact in offshore operations.",
+    //   scope: "Environmental aspects of offshore operations",
+    // },
+    // {
+    //   name: "ISO 45001:2018",
+    //   description:
+    //     "Occupational health and safety management system certification ensuring a safe workplace for offshore operations.",
+    //   scope: "Safety management for all offshore activities",
+    // },
+    // {
+    //   name: "API Q1",
+    //   description:
+    //     "American Petroleum Institute certification for quality management systems specific to the oil and gas industry.",
+    //   scope: "Manufacturing and service provision for offshore oil and gas equipment",
+    // },
   ],
 
   emergencyResponse:

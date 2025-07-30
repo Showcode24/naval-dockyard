@@ -82,26 +82,26 @@ export const berthingData = {
     description:
       "Our Berthing & Jetty Services adhere to the highest standards of safety and operational excellence. We implement rigorous quality control measures throughout our operations to ensure secure and efficient berthing for all vessels.",
     standards: [
-      {
-        name: "ISPS Code Compliance",
-        description:
-          "Full compliance with International Ship and Port Facility Security Code requirements.",
-      },
-      {
-        name: "ISO 9001:2015",
-        description:
-          "Certified quality management system for consistent service delivery.",
-      },
-      {
-        name: "Environmental Management",
-        description:
-          "Adherence to ISO 14001 standards for environmentally responsible operations.",
-      },
-      {
-        name: "OCIMF Guidelines",
-        description:
-          "Compliance with Oil Companies International Marine Forum mooring guidelines.",
-      },
+      // {
+      //   name: "ISPS Code Compliance",
+      //   description:
+      //     "Full compliance with International Ship and Port Facility Security Code requirements.",
+      // },
+      // {
+      //   name: "ISO 9001:2015",
+      //   description:
+      //     "Certified quality management system for consistent service delivery.",
+      // },
+      // {
+      //   name: "Environmental Management",
+      //   description:
+      //     "Adherence to ISO 14001 standards for environmentally responsible operations.",
+      // },
+      // {
+      //   name: "OCIMF Guidelines",
+      //   description:
+      //     "Compliance with Oil Companies International Marine Forum mooring guidelines.",
+      // },
     ],
   },
   // Adding quality image from existing images

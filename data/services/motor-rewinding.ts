@@ -4,7 +4,7 @@ export const motorRewindingData = {
   overviewImage:
     "/images/img/electrical-repair.jpg",
   qualityImage:
-    "https://www.teuntin.co.za/wp-content/uploads/2016/07/Rewinding-1.jpg",
+    "",
   overview:
     "Our Electrical Motor Rewinding services provide comprehensive repair, maintenance and rewinding solutions for all types of electric motors. With specialized equipment and experienced technicians, we restore motors to optimal performance, extending their service life and improving operational efficiency.",
   keyFeatures: [
@@ -81,26 +81,26 @@ export const motorRewindingData = {
     description:
       "Our Electrical Motor Rewinding services adhere to the highest standards of quality and reliability. We implement rigorous quality control measures throughout the repair process to ensure motors perform optimally and reliably in demanding applications.",
     standards: [
-      {
-        name: "IEEE 1068",
-        description:
-          "Compliance with IEEE standards for motor repair and rewinding practices.",
-      },
-      {
-        name: "EASA AR100",
-        description:
-          "Adherence to Electrical Apparatus Service Association recommended practices.",
-      },
-      {
-        name: "ISO 9001:2015",
-        description:
-          "Certified quality management system for consistent service delivery.",
-      },
-      {
-        name: "Energy Efficiency",
-        description:
-          "Focus on maintaining or improving motor efficiency during rewinding process.",
-      },
+      // {
+      //   name: "IEEE 1068",
+      //   description:
+      //     "Compliance with IEEE standards for motor repair and rewinding practices.",
+      // },
+      // {
+      //   name: "EASA AR100",
+      //   description:
+      //     "Adherence to Electrical Apparatus Service Association recommended practices.",
+      // },
+      // {
+      //   name: "ISO 9001:2015",
+      //   description:
+      //     "Certified quality management system for consistent service delivery.",
+      // },
+      // {
+      //   name: "Energy Efficiency",
+      //   description:
+      //     "Focus on maintaining or improving motor efficiency during rewinding process.",
+      // },
     ],
   },
   emergencyServices:

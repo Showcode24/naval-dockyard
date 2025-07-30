@@ -75,26 +75,26 @@ export const loadOutData = {
     description:
       "Our Load-out Services adhere to the highest standards of safety and quality. We implement rigorous quality control measures throughout our operations to ensure successful project execution with minimal risk.",
     standards: [
-      {
-        name: "ISO 9001:2015",
-        description:
-          "Certified quality management system for consistent service delivery.",
-      },
-      {
-        name: "DNV-GL Certification",
-        description:
-          "Compliance with Det Norske Veritas standards for maritime operations.",
-      },
-      {
-        name: "API RP 2A-WSD",
-        description:
-          "Adherence to American Petroleum Institute recommended practices for offshore structures.",
-      },
-      {
-        name: "LOLER Compliance",
-        description:
-          "Full compliance with Lifting Operations and Lifting Equipment Regulations.",
-      },
+      // {
+      //   name: "ISO 9001:2015",
+      //   description:
+      //     "Certified quality management system for consistent service delivery.",
+      // },
+      // {
+      //   name: "DNV-GL Certification",
+      //   description:
+      //     "Compliance with Det Norske Veritas standards for maritime operations.",
+      // },
+      // {
+      //   name: "API RP 2A-WSD",
+      //   description:
+      //     "Adherence to American Petroleum Institute recommended practices for offshore structures.",
+      // },
+      // {
+      //   name: "LOLER Compliance",
+      //   description:
+      //     "Full compliance with Lifting Operations and Lifting Equipment Regulations.",
+      // },
     ],
   },
   emergencyServices:

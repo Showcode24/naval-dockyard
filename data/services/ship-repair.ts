@@ -102,18 +102,18 @@ export const shipRepairData = {
     description:
       "We are committed to providing the highest quality ship repair services, adhering to strict industry standards and regulations.",
     standards: [
-      {
-        name: "ISO 9001",
-        description: "Quality Management System",
-      },
-      {
-        name: "ISO 14001",
-        description: "Environmental Management System",
-      },
-      {
-        name: "OHSAS 18001",
-        description: "Occupational Health and Safety Management System",
-      },
+      // {
+      //   name: "ISO 9001",
+      //   description: "Quality Management System",
+      // },
+      // {
+      //   name: "ISO 14001",
+      //   description: "Environmental Management System",
+      // },
+      // {
+      //   name: "OHSAS 18001",
+      //   description: "Occupational Health and Safety Management System",
+      // },
     ],
   },
   emergencyServices:
