@@ -35,7 +35,7 @@ export const fabricationData = {
         "Structural analysis and design",
         "Certified welders, welding machines and procedures for all marine applications and materials",
         "Specialized welding for high-stress applications",
-        "Weld inspection and testing",
+        "Weld inspection and non-destructive testing",
         // "BV, WPS amongst the IACS certfied welding procedures",
       ],
     },
@@ -58,10 +58,9 @@ export const fabricationData = {
         "Machining services for high-precision components, ensuring exact specifications for critical parts used in marine applications.",
       image: "/images/fabrication/fabrication-04.webp",
       capabilities: [
-        "Milling and turning",
+        "Precision milling, drilling and turning",
         "Multi-axis machining for complex geometries",
         "Large capacity machining capabilities",
-        "Precision tolerance machining",
         "Reverse engineering",
       ],
     },
@@ -198,7 +197,7 @@ export const fabricationData = {
       {
         name: "Welding Certification",
         description:
-          "Our welders are certified by international standards including Bureau Veritas (BV) and Welding Procedures Specification (WPS), with regular skill assessments and procedure qualifications.",
+          "Our welders are certified by applicable international standards including Bureau Veritas (BV) and Welding Procedures Specification (WPS), with regular skill assessments and procedure qualifications.",
       },
       // {
       //   name: "Dimensional Inspection",
@@ -208,12 +207,12 @@ export const fabricationData = {
       {
         name: "Non-Destructive Testing",
         description:
-          "Various NDT methods including xray, ultrasonic, magnetic particle and dye penetrant testing are employed to verify the quantity of materials and the integrity of critical components and welds.",
+          "Various NDT methods including xray, ultrasonic, magnetic particle and dye penetrant testing are employed to verify the quality of materials and the integrity of fabrication processes.",
       },
       {
         name: "Documentation & Traceability",
         description:
-          "Complete documentation of all fabrication processes, materials and testing results provides full traceability and verification of quality standards.",
+          "Complete documentation of all fabrication processes, materials and test results provides full traceability and verification of quality standards.",
       },
     ],
   },

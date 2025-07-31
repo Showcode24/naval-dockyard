@@ -43,7 +43,7 @@ export const navalArchitectureData = {
         "Hydrodynamic performance analysis",
         "Propulsion system optimization",
         "Fuel efficiency improvements",
-        "Seakeeping and maneuverability enhancement",
+        "Maneuverability enhancement",
       ],
     },
   ],
