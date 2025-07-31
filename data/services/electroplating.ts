@@ -39,7 +39,7 @@ export const electroplatingData = {
     {
       title: "Corrosion-Resistant Coatings",
       description:
-        "Specialized powder coating and neutralizing solutions designed for the marine environment, providing maximum protection against corrosion.",
+        "Specialized powder coating and metalizing solutions designed for the marine environment, providing maximum protection against corrosion.",
       image: "/images/electroplating/electroplating-05.webp",
       capabilities: [
         "Aluminium and Aluminium alloy plating for cathodic protection",
