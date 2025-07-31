@@ -1,9 +1,9 @@
 export const navalArchitectureData = {
   overview:
-    "Our naval architecture and marine engineering team provides comprehensive design services for new vessel construction, modifications and performance optimization. With decades of combined experience and state-of-the-art design tools, we deliver innovative solutions that meet the highest standards of safety, efficiency and regulatory compliance.",
+    "Our naval architects and marine engineering team provides comprehensive design services for new vessel construction, modifications and performance optimization. With decades of combined experience and state-of-the-art design tools, we deliver innovative solutions that meet the highest standards of safety, efficiency and regulatory compliance.",
 
   keyFeatures: [
-    "Comprehensive vessel design from concept to detailed engineering",
+    "Comprehensive vessel design from conceptual to detailed engineering design",
     "Advanced 3D modeling and simulation capabilities",
     "Structural analysis and optimization",
     "Hydrodynamic performance evaluation",
@@ -31,8 +31,8 @@ export const navalArchitectureData = {
       capabilities: [
         "Feasibility studies for vessel conversion",
         "Structural modifications and reinforcement design",
-        "Regulatory compliance verification",
         "Stability reassessment after modification",
+        "Regulatory compliance verification",
       ],
     },
     {

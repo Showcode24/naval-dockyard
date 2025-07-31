@@ -16,11 +16,12 @@ export const galvanizingData = {
         "Immersion of steel components in molten zinc to create a durable, long-lasting protective coating that prevents corrosion in marine environments.",
       image: "/images/electroplating/electroplating-02.webp",
       capabilities: [
-        "Processing of large structural components up to 12 meters",
+        "Processing of large structural components up to 6.5 meters",
         "Double-dipping techniques for oversized structures",
         "Specialized handling for complex geometries",
-        "High-temperature zinc bath (450°C) for complete coverage",
+        "High-temperature zinc furnace (500°C) for complete coverage",
         "Uniform coating thickness control",
+        "Modern environmental friendly automatic burners using the LPG and CNG"
       ],
     },
     {
@@ -31,7 +32,6 @@ export const galvanizingData = {
       capabilities: [
         "High-volume processing capabilities",
         "Specialized jigging for small parts",
-        "Centrifuge systems for fasteners and small components",
         "Sorting and packaging services",
         "Inventory management for repeat orders",
       ],
@@ -63,17 +63,17 @@ export const galvanizingData = {
     {
       title: "Galvanizing",
       description:
-        "Immersion in a bath of molten zinc at approximately 450°C, where a metallurgical reaction creates zinc-iron alloy layers.",
+        "Immersion in a bath of molten zinc at approximately 500°C, where a metallurgical reaction creates zinc-iron alloy layers.",
     },
     {
       title: "Cooling & Inspection",
       description:
-        "Controlled cooling followed by detailed inspection to ensure complete coverage and proper coating thickness.",
+        "Natural cooling followed by detailed inspection to ensure complete coverage and proper coating thickness.",
     },
     {
       title: "Finishing & Certification",
       description:
-        "Final processing including removal of excess zinc, quality testing and preparation of certification documentation.",
+        "Final processing including quality testing and preparation of certification documentation.",
     },
   ],
 

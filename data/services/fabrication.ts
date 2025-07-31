@@ -187,7 +187,7 @@ export const fabricationData = {
 
   qualityAssurance: {
     description:
-      "Our commitment to quality is embedded in every aspect of our fabrication process. From material selection to final inspection, we maintain rigorous quality control procedures to ensure that all components meet or exceed industry standards and client specifications.",
+      "Our commitment to quality is embedded in every aspect of our fabrication process. From material selection to final inspection, we maintain rigorous quality control procedures to ensure that all components meet industry standards and client specifications.",
     standards: [
       {
         name: "Material Certification",

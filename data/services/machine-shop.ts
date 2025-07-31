@@ -1,10 +1,8 @@
 export const machineShopData = {
   overview:
-    "Our Foundry Services provide comprehensive metal fabrication, machining and casting solutions for maritime and industrial applications. With state-of-the-art equipment and skilled craftsmen, we deliver precision components and customized fabrications to meet your exact specifications.",
+    "Our Foundry Services offers comprehensive metal fabrication, machining and casting solutions for maritime and industrial applications. With state-of-the-art equipment and skilled craftsmen, we deliver precision components and customized fabrications to meet your exact specifications.",
   keyFeatures: [
-    "Plasma Computer Numerical Control machining capabilities",
     "Comprehensive metal casting and foundry services",
-    "Precision fabrication and welding",
     "Reverse engineering capabilities",
     "Quality control and material testing",
   ],
@@ -50,7 +48,7 @@ export const machineShopData = {
   ],
   process: [
     {
-      title: "Design & Engineering",
+      title: "Design & Evaluation",
       description:
         "Collaborative design and engineering process to develop optimal manufacturing solutions.",
     },
@@ -72,7 +70,7 @@ export const machineShopData = {
   ],
   qualityAssurance: {
     description:
-      "Our Foundry Services adhere to the highest standards of quality and precision. We implement comprehensive quality control measures throughout the manufacturing process to ensure components meet or exceed all specifications.",
+      "Our Foundry Services adhere to the highest standards of quality and precision. We implement comprehensive quality control measures throughout the manufacturing process to ensure components meet all specifications.",
     standards: [
       // {
       //   name: "ISO 9001:2015",

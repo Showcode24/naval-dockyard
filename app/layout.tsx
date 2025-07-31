@@ -7,6 +7,7 @@ import Footer from "@/components/layout/footer"
 import { ThemeProvider } from "@/components/theme-provider"
 import PreLoader from "@/components/ui/preloader"
 import { Suspense } from "react"
+import { Analytics } from '@vercel/analytics/next';
 
 // Font definitions - Plus Jakarta Sans and DM Sans are similar to Sailec
 const plusJakarta = Plus_Jakarta_Sans({
@@ -59,6 +60,7 @@ export default function RootLayout({
             <Footer />
           </div>
         </ThemeProvider>
+        <Analytics />
       </body>
     </html>
   )

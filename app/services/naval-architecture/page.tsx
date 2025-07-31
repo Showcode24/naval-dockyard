@@ -161,7 +161,7 @@ export default function NavalArchitecturePage() {
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6, delay: 0.4 }}
             >
-              Expert Ship Design & Construction and design services for vessel modifications, repairs and performance
+              Expert Ship Design & Construction services for vessel modifications, repairs and performance
               optimization
             </motion.p>
           </div>

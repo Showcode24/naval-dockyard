@@ -8,7 +8,7 @@ export const berthingData = {
   overview:
     "Our Berthing & Jetty Services provide comprehensive vessel mooring, docking and support facilities for military and merchant vessels. With strategic waterfront locations and modern infrastructure, we offer secure berthing solutions with access to a full range of vessel support services.",
   keyFeatures: [
-    "Deep water berths for vessels of all sizes",
+    "Berths for vessels of all sizes",
     "24/7 security and monitoring",
     "Integrated vessel support services",
   ],
@@ -22,7 +22,7 @@ export const berthingData = {
         "Secure berthing facilities for merchant vessels, naval ships and specialized watercraft.",
       image: "/images/img/Berthing.JPG",
       capabilities: [
-        "Deep water berths for large vessels",
+        "Berths for large vessels",
         "Alongside berthing with modern fendering",
       ],
     },

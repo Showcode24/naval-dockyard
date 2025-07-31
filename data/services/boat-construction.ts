@@ -46,7 +46,7 @@ export const boatConstructionData = {
   ],
   process: [
     {
-      title: "Design & Engineering",
+      title: "Design & Evaluation",
       description:
         "Collaborative design process to develop vessel specifications that meet operational requirements and regulatory standards.",
     },
@@ -58,7 +58,7 @@ export const boatConstructionData = {
     {
       title: "Systems Integration",
       description:
-        "Installation and integration of mechanical, electrical and navigation systems.",
+        "Installation and integration of mechanical, electrical and navigational systems.",
     },
     {
       title: "Testing & Delivery",

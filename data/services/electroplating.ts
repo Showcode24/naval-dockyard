@@ -31,23 +31,19 @@ export const electroplatingData = {
         "Gold, silver and other precious metal plating for specialized applications requiring superior conductivity and corrosion resistance.",
       image: "/images/electroplating/electroplating-06.webp",
       capabilities: [
-        "Gold plating for electrical contacts and connectors",
+        "Gold plating for asthetics",
         "Silver plating for enhanced conductivity",
-        "Rhodium plating for extreme corrosion resistance",
-        "Platinum plating for specialized applications",
         "Selective plating for cost-effective solutions",
       ],
     },
     {
       title: "Corrosion-Resistant Coatings",
       description:
-        "Specialized electroplating solutions designed specifically for the marine environment, providing maximum protection against saltwater corrosion.",
+        "Specialized powder coating and neutralizing solutions designed for the marine environment, providing maximum protection against corrosion.",
       image: "/images/electroplating/electroplating-05.webp",
       capabilities: [
-        "Zinc and zinc alloy plating for cathodic protection",
-        "Tin plating for food-safe applications",
-        "Cadmium alternatives for environmental compliance",
-        "Nickel-phosphorus alloys for chemical resistance",
+        "Aluminium and Aluminium alloy plating for cathodic protection",
+        "Chrome plating for food-safe applications",
       ],
     },
   ],
@@ -60,7 +56,7 @@ export const electroplatingData = {
     {
       title: "Surface Preparation",
       description:
-        "Thorough cleaning, degreasing and mechanical or chemical preparation of the substrate to ensure proper adhesion and coating quality.",
+        "Thorough degreasing, cleaning  and mechanical or chemical preparation of the substrate to ensure proper adhesion and coating quality.",
     },
     {
       title: "Pre-Treatment",
@@ -75,13 +71,13 @@ export const electroplatingData = {
     {
       title: "Post-Treatment",
       description:
-        "Final processing including rinsing, passivation and application of sealers to enhance performance and appearance of the plated surface.",
+        "Final processing including rinsing, passivation and application of sealant to enhance performance and appearance of the plated surface.",
     },
   ],
 
   qualityAssurance: {
     description:
-      "Our electroplating processes adhere to the highest quality standards in the industry. Each component undergoes rigorous testing to ensure coating thickness, adhesion and corrosion resistance meet or exceed specifications for marine applications.",
+      "Our electroplating processes adhere to the highest quality standards in the industry. Each component undergoes rigorous testing to ensure coating thickness, adhesion and corrosion resistance meet specifications for marine applications.",
     standards: [
       // {
       //   name: "ASTM B117 Salt Spray Testing",
@@ -101,7 +97,7 @@ export const electroplatingData = {
       {
         name: "Environmental Compliance",
         description:
-          "All processes meet or exceed local and international environmental regulations for metal finishing operations.",
+          "All processes meet local and international environmental regulations for metal finishing operations.",
       },
     ],
   },
