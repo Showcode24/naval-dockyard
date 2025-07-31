@@ -71,7 +71,7 @@ export const electroplatingData = {
     {
       title: "Post-Treatment",
       description:
-        "Final processing including rinsing, passivation and application of sealant to enhance performance and appearance of the plated surface.",
+        "Final processing including rinsing, passivation and application of sealant to enhance appearance and performance of the plated surface.",
     },
   ],
 
