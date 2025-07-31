@@ -149,12 +149,12 @@ export const navalArchitectureData = {
       approach:
         "We integrate IMO requirements into our designs from the earliest stages to ensure full compliance with all applicable regulations.",
     },
-    {
-      name: "Flag State Requirements",
-      description:
-        "Compliance with specific requirements of vessel flag states, which may include additional regulations beyond international standards.",
-      approach:
-        "Our team researches and incorporates flag state requirements specific to each project to ensure vessels can be registered as intended.",
-    },
+    // {
+    //   name: "Flag State Requirements",
+    //   description:
+    //     "Compliance with specific requirements of vessel flag states, which may include additional regulations beyond international standards.",
+    //   approach:
+    //     "Our team researches and incorporates flag state requirements specific to each project to ensure vessels can be registered as intended.",
+    // },
   ],
 }
