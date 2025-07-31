@@ -7,7 +7,6 @@ export const galvanizingData = {
     "Metallurgical bond that won't peel, flake, or chip like paint",
     "Abrasion and impact resistance for demanding applications",
     "Environmentally sustainable and 100% recyclable coating",
-    "No maintenance required after application",
   ],
 
   services: [
@@ -38,16 +37,13 @@ export const galvanizingData = {
       ],
     },
     {
-      title: "Quality Testing & Certification",
+      title: "Quality Testing",
       description:
-        "Comprehensive testing of galvanized coatings for thickness, adhesion and uniformity, with certification to relevant marine standards.",
+        "Comprehensive testing of galvanized coatings for thickness, adhesion and uniformity.",
       image: "/images/electroplating/electroplating-04.webp",
       capabilities: [
         "Coating thickness measurement using magnetic gauges",
-        "Adhesion testing to ASTM standards",
         "Visual inspection for surface finish quality",
-        "Documentation and certification packages",
-        "Traceability systems for quality assurance",
       ],
     },
   ],

@@ -5,7 +5,6 @@ export const boatConstructionData = {
   keyFeatures: [
     "Customized design and engineering capabilities",
     "Steel, aluminum and composite construction",
-    "Complete outfitting and systems integration",
     "Rigorous quality control and testing",
     "Regulatory compliance and certification support",
   ],
@@ -14,13 +13,11 @@ export const boatConstructionData = {
     {
       title: "Customized Boat Construction",
       description:
-        "Design and construction of custom boats for merchant, military and specialized applications.",
+        "Design and construction of boats for merchant, military and specialized applications.",
       image: "/images/barge/barge-08.webp",
       capabilities: [
         "Workboats and crew transfer vessels",
-        "Patrol and security craft",
-        "Survey and research vessels",
-        "Specialized service craft",
+        "Patrol and security craft", 
       ],
     },
     {
@@ -32,7 +29,6 @@ export const boatConstructionData = {
         "Deck cargo barges",
         "Liquid cargo barges",
         "Accommodation barges",
-        "Specialized work platforms",
       ],
     },
     {

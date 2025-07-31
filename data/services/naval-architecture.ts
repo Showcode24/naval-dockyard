@@ -21,7 +21,6 @@ export const navalArchitectureData = {
         "Concept design and feasibility studies",
         "Preliminary and contract design packages",
         "Detailed design and production engineering",
-        "Construction oversight and technical support",
         "Sea trial planning and execution",
       ],
     },
@@ -32,7 +31,6 @@ export const navalArchitectureData = {
       capabilities: [
         "Feasibility studies for vessel conversion",
         "Structural modifications and reinforcement design",
-        "System integration and upgrade engineering",
         "Regulatory compliance verification",
         "Stability reassessment after modification",
       ],
@@ -46,7 +44,6 @@ export const navalArchitectureData = {
         "Propulsion system optimization",
         "Fuel efficiency improvements",
         "Seakeeping and maneuverability enhancement",
-        "Operational profile analysis and optimization",
       ],
     },
   ],

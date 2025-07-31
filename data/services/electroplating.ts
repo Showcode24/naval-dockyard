@@ -3,7 +3,7 @@ export const electroplatingData = {
     "Our advanced electroplating services provide superior corrosion resistance and aesthetic finishes for marine components. Using state-of-the-art technology and environmentally responsible processes, we deliver high-quality metal coatings that extend component life in harsh saltwater environments while meeting all regulatory requirements.",
 
   keyFeatures: [
-    "Superior corrosion protection for marine components",
+    "High corrosion protection for marine components",
     "Decorative and functional finishes for various applications",
     "Precise thickness control and uniform coating distribution",
     "Environmentally compliant processes and waste management",
@@ -48,7 +48,6 @@ export const electroplatingData = {
         "Tin plating for food-safe applications",
         "Cadmium alternatives for environmental compliance",
         "Nickel-phosphorus alloys for chemical resistance",
-        "Composite coatings for enhanced performance",
       ],
     },
   ],

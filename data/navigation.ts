@@ -67,13 +67,13 @@ export const navData = [
         description:
           "Construction of tug boats, LPG barges, houseboats and work vessels",
       },
-      {
-        key: "services-logistics",
-        title: "Marine Logistics & Load-out Base Services",
-        href: "/services/marine-logistics",
-        description:
-          "Complete logistics support and base operations for marine services",
-      },
+      // {
+      //   key: "services-logistics",
+      //   title: "Marine Logistics & Load-out Base Services",
+      //   href: "/services/marine-logistics",
+      //   description:
+      //     "Complete logistics support and base operations for marine services",
+      // },
       // {
       //   key: "services-platforms",
       //   title: "Offshore Platform Fabrication",

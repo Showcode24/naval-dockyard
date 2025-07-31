@@ -4,7 +4,7 @@ export const marineLogisticsData = {
   keyFeatures: [
     "Strategic waterfront location with deep water access",
     "Comprehensive vessel support services",
-    "Advanced cargo handling capabilities",
+    "Modern cargo handling capabilities",
     "Secure storage facilities for maritime equipment",
     "24/7 operational support and monitoring",
   ],
