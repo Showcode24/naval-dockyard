@@ -13,7 +13,6 @@ export const berthingData = {
     "Shore power and freshwater connections",
     "24/7 security and monitoring",
     "Integrated vessel support services",
-    "Minimum of 250m",
   ],
   // Adding overview image from existing images
   overviewImage: "/images/img/Berthing3.JPG",
