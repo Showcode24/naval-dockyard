@@ -238,7 +238,7 @@ export const clientsData: Client[] = [
   {
     name: "DormanLong Engineering Limited",
     logo:
-      "https://image.pitchbook.com/Bi1dS4otodVGdUqlGdiETTCvj3K1665398808780_200x200",
+      "/images/img/dorman-long.png",
     highlighted: false,
   },
   {
@@ -262,6 +262,16 @@ export const clientsData: Client[] = [
     name: "GOG Marine",
     logo:
       "https://www.gogmarine.com/wp-content/uploads/2019/10/gogfulllogo.png",
+    highlighted: false,
+  },
+  {
+    name: "cartapillar",
+    logo: "https://cdn.worldvectorlogo.com/logos/caterpillar-2.svg",
+    highlighted: false,
+  },
+    {
+    name: "furuno-hellas",
+    logo: "/images/img/furono-hellas.png",
     highlighted: false,
   },
 ];
