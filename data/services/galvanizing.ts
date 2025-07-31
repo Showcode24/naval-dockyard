@@ -19,7 +19,7 @@ export const galvanizingData = {
         "Processing of large structural components up to 6.5 meters",
         "Double-dipping techniques for oversized structures",
         "Specialized handling for complex geometries",
-        "High-temperature zinc furnace (500°C) for complete coverage",
+        "High-temperature furnace (500°C) for complete coverage",
         "Uniform coating thickness control",
         "Modern environmental friendly automatic burners using the LPG and CNG"
       ],
