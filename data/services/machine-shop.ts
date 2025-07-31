@@ -16,7 +16,7 @@ export const machineShopData = {
       image:
         "https://www.metalockengineering.com/media/4h1d0m0j/cnc-mill-press-machining-2.jpg?mode=crop&width=800&height=600&format=webp&quality=75",
       capabilities: [
-        "Multi-axis CNC milling and turning",
+        "Multi-axis CNC operations",
         "Large-scale machining capabilities",
         "Precision threading and boring",
         "Complex contour machining",
