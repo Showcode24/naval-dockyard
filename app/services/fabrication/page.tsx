@@ -432,7 +432,7 @@ export default function FabricationPage() {
         </div>
       </section>
 
-      <section className="py-16 bg-muted" ref={materialsRef}>
+      {/* <section className="py-16 bg-muted" ref={materialsRef}>
         <div className="container mx-auto">
           <motion.h2
             className="text-3xl font-bold mb-12 text-center"
@@ -479,7 +479,7 @@ export default function FabricationPage() {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       <motion.section
         className="py-16 bg-primary text-white mx-auto container mt-10 mb-10 rounded-2xl"
