@@ -42,6 +42,7 @@ export const berthingData = {
         "Integrated support services for berthed vessels, including technical assistance and logistics support.",
       image: "/images/img/Berthing3.JPG",
       capabilities: [
+        "Shore power connections",
         "Technical support and maintenance",
         "Security and access control",
       ],
