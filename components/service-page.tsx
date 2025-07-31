@@ -321,17 +321,17 @@ export default function ServicePage({
             {data.services.map((service, index) => (
               <motion.div key={index} className="bg-white rounded-lg shadow-md overflow-hidden" variants={fadeInUp}>
                 {service.image && (
-                  <div className="relative h-56 overflow-hidden">
-                    <Image
-                      src={service.image || "/placeholder.svg?height=400&width=600"}
-                      alt={service.title}
-                      fill
-                      className="object-cover"
-                      onError={(e) => {
-                        e.currentTarget.src = "/placeholder.svg?height=400&width=600"
-                      }}
-                    />
-                  </div>
+                  // <div className="relative h-56 overflow-hidden">
+                  //   <Image
+                  //     src={service.image || "/placeholder.svg?height=400&width=600"}
+                  //     alt={service.title}
+                  //     fill
+                  //     className="object-cover"
+                  //     onError={(e) => {
+                  //       e.currentTarget.src = "/placeholder.svg?height=400&width=600"
+                  //     }}
+                  //   />
+                  // </div>
                 )}
                 <div className="p-6">
                   <h3 className="text-xl font-semibold mb-3">{service.title}</h3>
