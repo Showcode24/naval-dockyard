@@ -96,7 +96,7 @@ export const serviceData = {
         {
           title: "Precision Fabrication",
           description:
-            "CNC machining services for high-precision components, ensuring exact specifications for critical parts.",
+            "Computer Numerical Control machining services for high-precision components, ensuring exact specifications for critical parts.",
         },
       ],
     },

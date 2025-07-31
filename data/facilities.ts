@@ -139,7 +139,7 @@ export const facilitiesData = {
         "This workshop supports major steel fabrication and welding operations with advanced equipment for cutting, shaping and pressing.",
       image: "/images/facilities/steel-fabrication-facility.JPG",
       features: [
-        "Plasma CNC machine.",
+        "Plasma Computer Numerical Control machine.",
         "300-ton hydraulic press and 30mm plate rolling machine.",
         "GMAW, MIG/MAG and TIG welding machines.",
         "Pipe bending.",
@@ -180,7 +180,7 @@ export const facilitiesData = {
       icon: Crane,
     },
     {
-      title: "CNC Machining Center",
+      title: "Computer Numerical Coontrol Machining Center",
       description:
         "Advanced computer-controlled machining equipment for precision component manufacturing and repair.",
       capabilities:

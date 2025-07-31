@@ -85,7 +85,7 @@ export const fabricationData = {
 
   equipment: [
     {
-      name: "CNC Plasma Cutting System",
+      name: "Computer Numerical Control Plasma Cutting System",
       description:
         "High-definition plasma cutting system for precise cutting of various metals up to 30mm thick with minimal heat-affected zone.",
       image: "",
