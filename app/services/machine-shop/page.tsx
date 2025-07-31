@@ -254,53 +254,7 @@ export default function MachineShopPage() {
             </motion.div>
           </div>
 
-          <div className="mb-20" ref={servicesRef}>
-            <motion.h2
-              className="text-3xl font-bold mb-12 text-center"
-              variants={fadeInUp}
-              initial="hidden"
-              animate={servicesInView ? "visible" : "hidden"}
-            >
-              Our Foundry Services
-            </motion.h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {machineShopData.services.map((service, index) => (
-                <motion.div
-                  key={index}
-                  className="bg-background rounded-lg overflow-hidden shadow-md border border-border h-full flex flex-col"
-                  variants={cardReveal}
-                  initial="hidden"
-                  animate={servicesInView ? "visible" : "hidden"}
-                  transition={{ delay: index * 0.1 }}
-                  whileHover={{
-                    y: -10,
-                    boxShadow: "0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)",
-                  }}
-                >
-                  {/* <div className="relative h-48">
-                    <Image
-                      src={service.image || `/images/img/machine-shop-${index + 1}.webp`}
-                      alt={service.title}
-                      fill
-                      className="object-cover"
-                    />
-                  </div> */}
-                  <div className="p-6 flex-grow">
-                    <h3 className="text-xl font-bold mb-3">{service.title}</h3>
-                    <p className="text-muted-foreground mb-4">{service.description}</p>
-                    <ul className="space-y-2 mb-4">
-                      {service.capabilities.map((capability, idx) => (
-                        <li key={idx} className="flex items-start">
-                          <ArrowRight className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
-                          <span className="text-sm">{capability}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                </motion.div>
-              ))}
-            </div>
-          </div>
+
 
           <div className="mb-20" ref={processRef}>
             <motion.h2
