@@ -43,7 +43,7 @@ export const electroplatingData = {
       image: "/images/electroplating/electroplating-05.webp",
       capabilities: [
         "Aluminium and Aluminium alloy plating for cathodic protection",
-        "Chrome plating for food-safe applications",
+        "Hard Chrome plating for food-safe applications",
       ],
     },
   ],
