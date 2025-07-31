@@ -186,7 +186,7 @@ export default function MachineShopPage() {
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6, delay: 0.2 }}
             >
-              Machine Shop & Foundry Services
+              Foundry Services
             </motion.h1>
             <motion.p
               className="text-xl text-gray-300"
@@ -261,7 +261,7 @@ export default function MachineShopPage() {
               initial="hidden"
               animate={servicesInView ? "visible" : "hidden"}
             >
-              Our Machine Shop & Foundry Services
+              Our Foundry Services
             </motion.h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {machineShopData.services.map((service, index) => (

@@ -107,7 +107,7 @@ export const navData = [
       // },
       {
         key: "services-machine-shop",
-        title: "Machine Shop & Foundry Services",
+        title: "Foundry Services",
         href: "/services/machine-shop",
         description:
           "Precision Fabrication, foundry and component manufacturing services",

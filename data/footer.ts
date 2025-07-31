@@ -19,7 +19,7 @@ export const footerLinks = {
     { label: "Electroplating", href: "/services/electroplating" },
     { label: "Galvanizing", href: "/services/galvanizing" },
     { label: "Berthing & Jetty Services", href: "/services/berthing" },
-    { label: "Machine Shop & Foundry Services", href: "/services/machine-shop" },
+    { label: "Foundry Services", href: "/services/machine-shop" },
     { label: "Electrical Motor Rewinding", href: "/services/motor-rewinding" },
     { label: "Carpentry & Furniture Works", href: "/services/carpentry" },
   ]
