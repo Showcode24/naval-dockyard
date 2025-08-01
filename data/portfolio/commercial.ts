@@ -1,6 +1,6 @@
 export const commercialProjectsData = {
   overview:
-    "Naval Dockyard Limited continues to affirm its reputation as a leading facility for ship repair, docking and maintenance across Africa. With extensive experience handling naval, merchant and luxury vessels, the Yard delivers top-tier services with precision, efficiency and cost-effectiveness. Recent successful dockings, restorations and upgrades of high-tonnage vessels underscore the Dockyard's strategic role in enhancing maritime safety, national self-reliance and the Blue Economy.",
+    "Naval Dockyard Limited continues to affirm its reputation as a leading facility for ship repair, docking and maintenance globally. With extensive experience handling naval, merchant and luxury vessels, the Yard delivers top-tier services with precision, efficiency and cost-effectiveness. Recent successful dockings, restorations and upgrades of high-tonnage vessels underscore the Dockyard's strategic role in enhancing maritime safety, national self-reliance and the Blue Economy.",
 
   projects: [
     {

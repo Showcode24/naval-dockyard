@@ -101,7 +101,7 @@ export const militaryProjectsData = {
       description:
         "In 2023, the Nigerian Navy began construction of SDB IV and SDB V at NDL as part of its push for self-reliant maritime defense capabilities. These vessels will continue the evolution of SDBs with improved combat readiness and surveillance tech.",
       image:
-        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG0XfP__XLa03JDNzqKTtvRw3oA8IR9JisIQ&s",
+        "/images/military-portfolio/ship-construction-1.JPG",
       category: "construction",
       tags: ["Modern Warships", "Defense Tech", "Surveillance"],
       client: "Nigerian Navy",

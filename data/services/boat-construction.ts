@@ -1,5 +1,5 @@
 export const boatConstructionData = {
-  heroImage: "/images/barge/barge-06.webp",
+  heroImage: "/images/barge/barge-construction.JPG",
   overview:
     "Our Boat & Barge Construction services provide comprehensive design, fabrication and outfitting solutions for merchant and specialized vessels. With advanced facilities and experienced shipbuilders, we deliver high-quality watercraft tailored to your specific operational requirements and performance expectations.",
   keyFeatures: [

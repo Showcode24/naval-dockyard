@@ -96,7 +96,7 @@ export default function CommercialPortfolioPage() {
             </TabsContent>
           </Tabs>
 
-          <div className="mb-20">
+          {/* <div className="mb-20">
             <h2 className="text-3xl font-bold mb-8 text-center">Featured Case Study</h2>
             <div className="bg-background rounded-lg overflow-hidden shadow-xl border border-border">
               <div className="grid grid-cols-1 lg:grid-cols-2">
@@ -131,9 +131,9 @@ export default function CommercialPortfolioPage() {
                 </div>
               </div>
             </div>
-          </div>
+          </div> */}
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+          {/* <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
             <div className="bg-background p-6 rounded-lg shadow-md border border-border">
               <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
                 <Ship className="h-6 w-6 text-primary" />
@@ -164,7 +164,7 @@ export default function CommercialPortfolioPage() {
                 environmental impact.
               </p>
             </div>
-          </div>
+          </div> */}
 
           {/* <div className="bg-muted p-8 rounded-lg">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">

@@ -149,12 +149,12 @@ const ServiceCard: React.FC<{
                   transition: 'all 1000ms cubic-bezier(0.4, 0, 0.2, 1), filter 800ms ease-out'
                 }}
               >
-                <Image
+                {/* <Image
                   src={image}
                   alt={`${service?.title || service?.name || 'Service'} - Image ${imageIdx + 1}`}
                   fill
                   className="object-cover"
-                />
+                /> */}
                 
                 {/* Animated Geometric Shapes */}
                 {isActive && (

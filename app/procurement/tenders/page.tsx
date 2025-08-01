@@ -182,9 +182,9 @@ export default function TendersPage() {
                   To increase your chances of success, ensure your bid is complete, addresses all requirements and
                   clearly demonstrates your capabilities and value proposition.
                 </p>
-                <Button variant="secondary" asChild>
+                {/* <Button variant="secondary" asChild>
                   <Link href="/procurement/bid-guidelines">View Bid Guidelines</Link>
-                </Button>
+                </Button> */}
               </div>
               <div className="bg-white/10 p-6 rounded-lg">
                 <h3 className="text-xl font-bold mb-4">Bid Process Timeline</h3>

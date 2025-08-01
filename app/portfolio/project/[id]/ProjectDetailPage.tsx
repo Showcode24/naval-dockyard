@@ -255,7 +255,7 @@ export default function ProjectDetailPage({ params }: { params: { id: string } }
                     : "For detailed information about this project or similar services, please contact our military division. All inquiries are subject to appropriate security clearance."}
                 </p>
                 <Button asChild>
-                  <Link href="/contact">Contact Our {isCommercialId ? "Merchant" : "Military"} Division</Link>
+                  <Link href="/contact">Contact Us</Link>
                 </Button>
               </div>
             </div>

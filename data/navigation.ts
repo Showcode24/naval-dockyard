@@ -165,18 +165,18 @@ export const navData = [
         href: "/careers/openings",
         description: "Browse current career opportunities",
       },
-      {
-        key: "careers-internships",
-        title: "Internships & Training",
-        href: "/careers/internships",
-        description: "Learn about our training and development programs",
-      },
-      {
-        key: "careers-benefits",
-        title: "Benefits & Culture",
-        href: "/careers/benefits",
-        description: "Discover the advantages of working with us",
-      },
+      // {
+      //   key: "careers-internships",
+      //   title: "Internships & Training",
+      //   href: "/careers/internships",
+      //   description: "Learn about our training and development programs",
+      // },
+      // {
+      //   key: "careers-benefits",
+      //   title: "Benefits & Culture",
+      //   href: "/careers/benefits",
+      //   description: "Discover the advantages of working with us",
+      // },
     ],
   },
   {

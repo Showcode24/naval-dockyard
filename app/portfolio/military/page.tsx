@@ -12,7 +12,7 @@ export default function MilitaryPortfolioPage() {
     <>
       <AnimatedHero
         title="Military Projects"
-        subtitle="Our portfolio of naval and military vessel projects showcasing our expertise in defense sector work"
+        subtitle="Our portfolio of military and merchant vessels projects showcasing our expertise in defense and maritime sector work"
         backgroundImage="/contact-us.jpg"
       />
 
@@ -94,7 +94,7 @@ export default function MilitaryPortfolioPage() {
             </div>
           </div>
 
-          <div className="mb-20">
+          {/* <div className="mb-20">
             <h2 className="text-3xl font-bold mb-8 text-center">Featured Case Study</h2>
             <div className="bg-background rounded-lg overflow-hidden shadow-xl border border-border">
               <div className="grid grid-cols-1 lg:grid-cols-2">
@@ -124,9 +124,9 @@ export default function MilitaryPortfolioPage() {
                 </div>
               </div>
             </div>
-          </div>
+          </div> */}
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          {/* <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div className="bg-background p-6 rounded-lg shadow-md border border-border">
               <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
                 <Shield className="h-6 w-6 text-primary" />
@@ -157,7 +157,7 @@ export default function MilitaryPortfolioPage() {
                 maintenance and repair.
               </p>
             </div>
-          </div>
+          </div> */}
         </div>
       </section>
 
@@ -168,7 +168,7 @@ export default function MilitaryPortfolioPage() {
             Our team is available to discuss your specific needs with appropriate security protocols in place.
           </p>
           <Button variant="secondary" size="lg" asChild>
-            <Link href="/contact">Contact Our Military Division</Link>
+            <Link href="/contact">Contact Us</Link>
           </Button>
         </div>
       </section>
