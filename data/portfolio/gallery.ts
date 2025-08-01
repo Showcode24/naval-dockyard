@@ -38,7 +38,7 @@ export const galleryData = {
     {
       id: "gal-005",
       title: "Patrol Boat Electronics Upgrade",
-      description: "Installation of advanced navigation and communication systems",
+      description: "Installation of Modern navigation and communication systems",
       image: "/images/portfolio/gallery/patrol-electronics.jpg",
       category: "military",
       type: "before-after",

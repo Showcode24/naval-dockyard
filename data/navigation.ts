@@ -21,7 +21,7 @@ export const navData = [
         key: "about-facilities",
         title: "Our Facilities",
         href: "/about/facilities",
-        description: "Explore our advanced shipyard and dockyard facilities",
+        description: "Explore our Modern shipyard and dockyard facilities",
       },
       {
         key: "about-certifications",

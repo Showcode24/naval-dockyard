@@ -126,14 +126,14 @@ export const militaryProjectsData = {
   featuredCase: {
     title: "Commissioning of NNS OJI– Third-Generation Indigenous Warship",
     description:
-      "The commissioning of NNS OJI marked a major milestone in Nigeria's maritime self-sufficiency. Built entirely by Naval Dockyard engineers, it boasts advanced firepower, navigation and durability. The project exemplifies NDL's expertise and dedication to homegrown naval excellence. The ship is deployed for patrol operations in Nigerian maritime space and other naval engagements.",
+      "The commissioning of NNS OJI marked a major milestone in Nigeria's maritime self-sufficiency. Built entirely by Naval Dockyard engineers, it boasts Modern firepower, navigation and durability. The project exemplifies NDL's expertise and dedication to homegrown naval excellence. The ship is deployed for patrol operations in Nigerian maritime space and other naval engagements.",
     image:
       "https://defence.gov.ng/wp-content/uploads/2021/12/Commissioning-of-Ships-5.jpeg",
     category: "Indigenous Warship Construction",
     highlights: [
       "100% locally built by Nigerian Navy engineers at NDL",
       "Commissioned by President Muhammadu Buhari GCFR in December 2021",
-      "Equipped with advanced weaponry including 30mm remote naval gun",
+      "Equipped with Modern weaponry including 30mm remote naval gun",
       "Demonstrates Nigeria's capacity for self-reliant defense",
       "Third in the series after NNS ANDONI and NNS KARADUWA",
       "Elevated NDL's status as a regional naval hub",

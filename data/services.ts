@@ -14,7 +14,7 @@ export const serviceData = {
       title: "Ship Repair & Maintenance",
       slug: "ship-repair",
       description:
-        "Our comprehensive ship repair and maintenance services are designed to keep your vessel operating at peak performance. With experienced engineers and advanced equipment, we handle everything from routine maintenance to complex repairs.",
+        "Our comprehensive ship repair and maintenance services are designed to keep your vessel operating at peak performance. With experienced engineers and Modern equipment, we handle everything from routine maintenance to complex repairs.",
       icon: Wrench,
       image: "/images/img/ship-repair.webp",
       features: [
@@ -44,7 +44,7 @@ export const serviceData = {
       title: "Dry Docking",
       slug: "dry-docking",
       description:
-        "Our advanced dry dock facilities enable complete vessel repairs and thorough inspections. We provide comprehensive services to ensure your vessel meets all regulatory requirements and operates at maximum efficiency.",
+        "Our Modern dry dock facilities enable complete vessel repairs and thorough inspections. We provide comprehensive services to ensure your vessel meets all regulatory requirements and operates at maximum efficiency.",
       icon: Droplets,
       image: "/images/img/dry-docking.webp",
       features: [
@@ -74,7 +74,7 @@ export const serviceData = {
       title: "Fabrication & Engineering",
       slug: "fabrication",
       description:
-        "Our fabrication team specializes in metal fabrication and engineering solutions for marine applications. We combine traditional craftsmanship with advanced technology to deliver precision components for any vessel type.",
+        "Our fabrication team specializes in metal fabrication and engineering solutions for marine applications. We combine traditional craftsmanship with Modern technology to deliver precision components for any vessel type.",
       icon: Hammer,
       image: "/images/img/fabrication.webp",
       features: [
@@ -116,7 +116,7 @@ export const serviceData = {
         {
           title: "3D Modeling & Simulation",
           description:
-            "Advanced 3D modeling and computer simulations to visualize designs and predict performance before construction begins.",
+            "Modern 3D modeling and computer simulations to visualize designs and predict performance before construction begins.",
         },
         {
           title: "Performance Analysis",
@@ -134,7 +134,7 @@ export const serviceData = {
       title: "Electroplating",
       slug: "electroplating",
       description:
-        "Our advanced electroplating services provide superior corrosion resistance and aesthetic finishes for marine components. Using state-of-the-art technology, we deliver high-quality metal coatings that extend component life in harsh saltwater environments.",
+        "Our Modern electroplating services provide superior corrosion resistance and aesthetic finishes for marine components. Using state-of-the-art technology, we deliver high-quality metal coatings that extend component life in harsh saltwater environments.",
       icon: Zap,
       image: "/images/img/electroplating.webp",
       features: [

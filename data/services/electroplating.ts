@@ -1,6 +1,6 @@
 export const electroplatingData = {
   overview:
-    "Our advanced electroplating services provide superior corrosion resistance and aesthetic finishes for marine components. Using state-of-the-art technology and environmentally responsible processes, we deliver high-quality metal coatings that extend component life in harsh saltwater environments while meeting all regulatory requirements.",
+    "Our Modern electroplating services provide superior corrosion resistance and aesthetic finishes for marine components. Using state-of-the-art technology and environmentally responsible processes, we deliver high-quality metal coatings that extend component life in harsh saltwater environments while meeting all regulatory requirements.",
 
   keyFeatures: [
     "High corrosion protection for marine components",

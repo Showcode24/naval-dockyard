@@ -60,7 +60,7 @@ export const machineShopData = {
     {
       title: "Production",
       description:
-        "Precision manufacturing using advanced equipment and skilled technicians.",
+        "Precision manufacturing using Modern equipment and skilled technicians.",
     },
     {
       title: "Quality Assurance",

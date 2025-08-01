@@ -1,6 +1,6 @@
 export const fabricationData = {
   overview:
-    "Our fabrication and engineering team specializes in metal fabrication and engineering solutions for marine applications. We combine traditional craftsmanship with advanced technology to deliver precision components for any vessel type, from small parts to large structural elements.",
+    "Our fabrication and engineering team specializes in metal fabrication and engineering solutions for marine applications. We combine traditional craftsmanship with Modern technology to deliver precision components for any vessel type, from small parts to large structural elements.",
 
   keyFeatures: [
     "Comprehensive metal fabrication capabilities for steel, aluminum and special alloys",
@@ -80,7 +80,14 @@ export const fabricationData = {
   ],
 
   heroImage: "/images/fabrication/fabrication-hero.webp",
-  overviewImage: "/images/fabrication/fabrication-overview.webp",
+  overviewImage: [
+    "/images/fabrication/fabrication-06.webp",
+    "/images/fabrication/painting-1.JPG",
+    "/images/fabrication/painting-2.JPG",
+    "/images/fabrication/fabrication-12.webp",
+    "/images/fabrication/fabrication-07.webp",
+    "/images/fabrication/fabrication-08.webp",
+  ],
   qualityImage: "",
 
   equipment: [
@@ -127,7 +134,7 @@ export const fabricationData = {
     {
       name: "Welding Systems",
       description:
-        "Advanced automated welding systems for consistent, high-quality welds in various materials and joint configurations.",
+        "Modern automated welding systems for consistent, high-quality welds in various materials and joint configurations.",
       image:
         "",
       specifications: [
@@ -179,7 +186,7 @@ export const fabricationData = {
     // {
     //   name: "Composite Materials",
     //   description:
-    //     "Advanced composite materials offering high strength, light weight and corrosion resistance for specialized marine applications.",
+    //     "Modern composite materials offering high strength, light weight and corrosion resistance for specialized marine applications.",
     //   applications:
     //     "Non-structural components, covers, enclosures, specialized equipment",
     // },
@@ -202,7 +209,7 @@ export const fabricationData = {
       // {
       //   name: "Dimensional Inspection",
       //   description:
-      //     "Comprehensive dimensional inspection using advanced metrology equipment ensures that all components meet specified tolerances and fit requirements.",
+      //     "Comprehensive dimensional inspection using Modern metrology equipment ensures that all components meet specified tolerances and fit requirements.",
       // },
       {
         name: "Non-Destructive Testing",

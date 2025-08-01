@@ -5,7 +5,7 @@ export const shipRepairData = {
   keyFeatures: [
     "24/7 Emergency Repair Services",
     "Certified and Experienced Technicians",
-    "Advanced Diagnostic Equipment",
+    "Modern Diagnostic Equipment",
     "Compliance with International Standards",
     "Customized Repair Solutions",
   ],

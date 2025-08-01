@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button"
 
 interface ImageSliderProps {
   images: string[]
-  facilityName: string
+  facilityName?: string
 }
 
 export function ImageSlider({ images, facilityName }: ImageSliderProps) {

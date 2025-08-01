@@ -111,7 +111,7 @@ export const certificationsData = {
 
   environmentalSafety: {
     description:
-      "Our commitment to environmental protection and workplace safety is embedded in all our operations. We implement advanced systems to minimize our environmental footprint and ensure the safety of our employees and clients.",
+      "Our commitment to environmental protection and workplace safety is embedded in all our operations. We implement Modern systems to minimize our environmental footprint and ensure the safety of our employees and clients.",
     standards: [
       {
         name: "Waste Management",
@@ -121,7 +121,7 @@ export const certificationsData = {
       {
         name: "Emissions Control",
         description:
-          "Advanced filtration and containment systems to minimize air and water pollution from our operations.",
+          "Modern filtration and containment systems to minimize air and water pollution from our operations.",
       },
       {
         name: "Safety Protocols",

@@ -10,13 +10,13 @@ import {
 
 export const facilitiesData = {
   overview:
-    "Naval Dockyard Limited operates one of the most advanced ship repair and maintenance facilities in West Africa. Our 75-acre waterfront complex includes multiple dry docks, fabrication workshops and specialized repair facilities equipped with state-of-the-art technology.",
+    "Naval Dockyard Limited operates one of the most Modern ship repair and maintenance facilities in West Africa. Our 75-acre waterfront complex includes multiple dry docks, fabrication workshops and specialized repair facilities equipped with state-of-the-art technology.",
 
   highlights: [
     "75-acre waterfront facility with deep-water access.",
     "Multiple dry docks capable of handling vessels up to 180 meters.",
     "24/7 operations with emergency repair capabilities.",
-    "Advanced fabrication and machining facilities.",
+    "Modern fabrication and machining facilities.",
     "Environmentally compliant waste management systems.",
     "Secure facilities for military vessel servicing.",
   ],
@@ -29,7 +29,7 @@ export const facilitiesData = {
       image: "/images/img/dry-docking-2.webp",
       features: [
         "Computer-controlled pumping system for accurate docking.",
-        "Advanced hull cleaning and surface preparation equipment.",
+        "Modern hull cleaning and surface preparation equipment.",
         "Full overhead crane coverage for heavy component handling.",
         "Integrated environmental containment and filtration systems.",
       ],
@@ -126,7 +126,7 @@ export const facilitiesData = {
     {
       title: "Ship’s Design Centre",
       description:
-        "A modern ship design centre using advanced CAD tools such as Autoship and AutoCAD 3D, with high-performance systems and expert designers.",
+        "A modern ship design centre using Modern CAD tools such as Autoship and AutoCAD 3D, with high-performance systems and expert designers.",
       image: "/images/facilities/shid-design-facility.JPG",
       features: [
         "Autoship and AutoCAD 3D software.",
@@ -136,7 +136,7 @@ export const facilitiesData = {
     {
       title: "Steel Workshop",
       description:
-        "This workshop supports major steel fabrication and welding operations with advanced equipment for cutting, shaping and pressing.",
+        "This workshop supports major steel fabrication and welding operations with Modern equipment for cutting, shaping and pressing.",
       image: "/images/facilities/steel-fabrication-facility.JPG",
       features: [
         "Plasma Computer Numerical Control machine.",
@@ -182,7 +182,7 @@ export const facilitiesData = {
     {
       title: "Computer Numerical Coontrol Machining Center",
       description:
-        "Advanced computer-controlled machining equipment for precision component manufacturing and repair.",
+        "Modern computer-controlled machining equipment for precision component manufacturing and repair.",
       capabilities:
         "5-axis machining, tolerances to 0.01mm, materials including steel, aluminum, bronze and composites.",
       icon: Cog,
@@ -214,7 +214,7 @@ export const facilitiesData = {
     {
       title: "Dimensional Inspection",
       description:
-        "Advanced metrology equipment for precise measurement and alignment verification.",
+        "Modern metrology equipment for precise measurement and alignment verification.",
       capabilities:
         "Laser tracking with accuracy to 0.025mm, 3D scanning for reverse engineering, shaft alignment to 0.001mm.",
       icon: Ruler,

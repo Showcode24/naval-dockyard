@@ -39,7 +39,7 @@ The production site is deployed on [Vercel](https://vercel.com) and optimized fo
 - **Admin CMS Integration**: Enable the team to update content without developer involvement  
 - **Newsletter Signup**: Feature for citizens and naval personnel to subscribe to updates  
 - **Accessibility Compliance**: Improve accessibility to meet international standards (WCAG)  
-- **Advanced Search**: Search functionality across news, projects and services  
+- **Modern Search**: Search functionality across news, projects and services  
 - **Multi-language Support**: Allow content delivery in English and other Nigerian languages  
 
 ## Contributing

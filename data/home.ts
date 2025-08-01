@@ -82,7 +82,7 @@ export const serviceSummaryData: ServiceSummary[] = [
     title: "Dry Docking",
     description: "Complete dry docking services",
     extendedDescription:
-      "With advanced dry dock facilities, we provide docking services for vessels of various sizes in compliance with the International Association of Classification Societies and International Maritime Organization regulations.",
+      "With Modern dry dock facilities, we provide docking services for vessels of various sizes in compliance with the International Association of Classification Societies and International Maritime Organization regulations.",
     image: "/images/img/dry-docking.webp",
     icon: Droplets,
     features: [
@@ -138,7 +138,7 @@ export const serviceSummaryData: ServiceSummary[] = [
     description:
       "High-quality metal electroplating services for marine applications",
     extendedDescription:
-      "Our advanced electroplating services provide superior corrosion resistance and aesthetic finishes for marine components operating in harsh saltwater environments.",
+      "Our Modern electroplating services provide superior corrosion resistance and aesthetic finishes for marine components operating in harsh saltwater environments.",
     image: "/images/electroplating/electroplating-05.webp",
     icon: Zap,
     features: [

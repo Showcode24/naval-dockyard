@@ -6,7 +6,7 @@ export default function ElectroplatingPage() {
   const pageData = {
     heroImage: electroplatingData.heroImage,
     heroTitle: "Electroplating Services",
-    heroSubtitle: "Advanced solutions for marine applications",
+    heroSubtitle: "Modern solutions for marine applications",
     overview: electroplatingData.overview,
     keyFeatures: electroplatingData.keyFeatures,
     overviewImage: electroplatingData.overviewImage,

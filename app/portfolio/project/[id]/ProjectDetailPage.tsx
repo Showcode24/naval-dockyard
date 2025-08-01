@@ -188,7 +188,7 @@ export default function ProjectDetailPage({ params }: { params: { id: string } }
                           <li>Primary armament: 30mm remote-operated naval gun</li>
                           <li>Secondary armament: Three 12.7mm machine guns</li>
                           <li>Optional: 40mm grenade launcher</li>
-                          <li>Advanced navigation and communication systems</li>
+                          <li>Modern navigation and communication systems</li>
                           <li>Enhanced hull design for improved seaworthiness</li>
                         </>
                       )}
@@ -207,7 +207,7 @@ export default function ProjectDetailPage({ params }: { params: { id: string } }
                           <li>Length: 38 meters</li>
                           <li>Enhanced speed capabilities</li>
                           <li>Improved firepower over first-generation SDB</li>
-                          <li>Advanced surveillance systems</li>
+                          <li>Modern surveillance systems</li>
                           <li>Reinforced hull design</li>
                           <li>Extended operational range</li>
                         </>

@@ -204,7 +204,7 @@ export default function LoadOutPage() {
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-20" ref={overviewRef}>
             <motion.div initial="hidden" animate={overviewInView ? "visible" : "hidden"} variants={fadeInUp}>
-              <h2 className="text-3xl font-bold mb-6">Advanced Load-out Solutions</h2>
+              <h2 className="text-3xl font-bold mb-6">Modern Load-out Solutions</h2>
               <p className="text-lg text-muted-foreground mb-6">{loadOutData.overview}</p>
               <motion.ul
                 className="space-y-4"

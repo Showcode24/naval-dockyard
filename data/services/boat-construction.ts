@@ -1,7 +1,7 @@
 export const boatConstructionData = {
   heroImage: "/images/barge/barge-construction.JPG",
   overview:
-    "Our Boat & Barge Construction services provide comprehensive design, fabrication and outfitting solutions for merchant and specialized vessels. With advanced facilities and experienced shipbuilders, we deliver high-quality watercraft tailored to your specific operational requirements and performance expectations.",
+    "Our Boat & Barge Construction services provide comprehensive design, fabrication and outfitting solutions for merchant and specialized vessels. With Modern facilities and experienced shipbuilders, we deliver high-quality watercraft tailored to your specific operational requirements and performance expectations.",
   keyFeatures: [
     "Customized design and engineering capabilities",
     "Steel, aluminum and composite construction",
@@ -53,7 +53,7 @@ export const boatConstructionData = {
     {
       title: "Hull Construction",
       description:
-        "Precision fabrication of vessel hull using advanced welding and assembly techniques.",
+        "Precision fabrication of vessel hull using Modern welding and assembly techniques.",
     },
     {
       title: "Systems Integration",

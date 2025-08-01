@@ -10,7 +10,7 @@ export const motorRewindingData = {
   keyFeatures: [
     "Comprehensive motor assessment and diagnostics",
     "Precision rewinding for all motor types",
-    "Advanced testing and quality verification",
+    "Modern testing and quality verification",
     "Preventive maintenance programs",
     "Emergency repair services",
   ],

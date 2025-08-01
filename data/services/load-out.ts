@@ -1,9 +1,9 @@
 export const loadOutData = {
   overview:
-    "Our Load-out Services provide specialized solutions for the safe and efficient transfer of heavy structures from land to water. With advanced equipment and experienced personnel, we handle complex load-out operations for offshore platforms, modules and other large-scale maritime structures.",
+    "Our Load-out Services provide specialized solutions for the safe and efficient transfer of heavy structures from land to water. With Modern equipment and experienced personnel, we handle complex load-out operations for offshore platforms, modules and other large-scale maritime structures.",
   keyFeatures: [
     "Comprehensive engineering and planning for load-out operations",
-    "Advanced hydraulic systems for controlled movement",
+    "Modern hydraulic systems for controlled movement",
     "High-capacity skidding and jacking equipment",
     "Real-time monitoring and control systems",
     "Experienced load-out engineers and technicians",

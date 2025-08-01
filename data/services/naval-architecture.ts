@@ -4,7 +4,7 @@ export const navalArchitectureData = {
 
   keyFeatures: [
     "Comprehensive vessel design from concept to detailed engineering design",
-    "Advanced 3D modeling and simulation capabilities",
+    "Modern 3D modeling and simulation capabilities",
     "Structural analysis and optimization",
     "Hydrodynamics performance evaluation",
     "Stability analysis and compliance verification",
@@ -52,7 +52,7 @@ export const navalArchitectureData = {
     {
       name: "3D Modeling & CAD Systems",
       description:
-        "Advanced computer-aided design tools for precise modeling of vessel structures, systems and components.",
+        "Modern computer-aided design tools for precise modeling of vessel structures, systems and components.",
       capabilities: [
         "AVEVA Marine",
         "Rhino 3D with naval architecture plugins",

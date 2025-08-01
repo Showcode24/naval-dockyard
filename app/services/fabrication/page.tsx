@@ -1,43 +1,59 @@
-"use client"
+"use client";
 
-import { useRef, useEffect } from "react"
-import Image from "next/image"
-import { Button } from "@/components/ui/button"
-import Link from "next/link"
-import { fabricationData } from "@/data/services/fabrication"
-import { CheckCircle2, ArrowRight } from "lucide-react"
-import { motion, useInView, useAnimation } from "framer-motion"
+import { useRef, useEffect } from "react";
+import Image from "next/image";
+import { Button } from "@/components/ui/button";
+import Link from "next/link";
+import { fabricationData } from "@/data/services/fabrication";
+import { CheckCircle2, ArrowRight } from "lucide-react";
+import { motion, useInView, useAnimation } from "framer-motion";
+import { ImageSlider } from "@/components/image-slider";
 
 export default function FabricationPage() {
-  const controls = useAnimation()
-  const heroY = useAnimation()
+  const controls = useAnimation();
+  const heroY = useAnimation();
 
   // Refs for scroll detection
-  const heroRef = useRef<HTMLDivElement>(null)
-  const overviewRef = useRef<HTMLDivElement>(null)
-  const servicesRef = useRef<HTMLDivElement>(null)
-  const equipmentRef = useRef<HTMLDivElement>(null)
-  const qualityRef = useRef<HTMLDivElement>(null)
-  const materialsRef = useRef<HTMLDivElement>(null)
+  const heroRef = useRef<HTMLDivElement>(null);
+  const overviewRef = useRef<HTMLDivElement>(null);
+  const servicesRef = useRef<HTMLDivElement>(null);
+  const equipmentRef = useRef<HTMLDivElement>(null);
+  const qualityRef = useRef<HTMLDivElement>(null);
+  const materialsRef = useRef<HTMLDivElement>(null);
 
   // Check if sections are in view
-  const heroInView = useInView(heroRef, { once: true, margin: "-100px 0px" })
-  const overviewInView = useInView(overviewRef, { once: true, margin: "-100px 0px" })
-  const servicesInView = useInView(servicesRef, { once: true, margin: "-100px 0px" })
-  const equipmentInView = useInView(equipmentRef, { once: true, margin: "-100px 0px" })
-  const qualityInView = useInView(qualityRef, { once: true, margin: "-100px 0px" })
-  const materialsInView = useInView(materialsRef, { once: true, margin: "-100px 0px" })
+  const heroInView = useInView(heroRef, { once: true, margin: "-100px 0px" });
+  const overviewInView = useInView(overviewRef, {
+    once: true,
+    margin: "-100px 0px",
+  });
+  const servicesInView = useInView(servicesRef, {
+    once: true,
+    margin: "-100px 0px",
+  });
+  const equipmentInView = useInView(equipmentRef, {
+    once: true,
+    margin: "-100px 0px",
+  });
+  const qualityInView = useInView(qualityRef, {
+    once: true,
+    margin: "-100px 0px",
+  });
+  const materialsInView = useInView(materialsRef, {
+    once: true,
+    margin: "-100px 0px",
+  });
 
   // Parallax effect for hero section
   useEffect(() => {
     const handleScroll = () => {
-      const scrollY = window.scrollY
-      heroY.start({ y: scrollY * 0.5 })
-    }
+      const scrollY = window.scrollY;
+      heroY.start({ y: scrollY * 0.5 });
+    };
 
-    window.addEventListener("scroll", handleScroll)
-    return () => window.removeEventListener("scroll", handleScroll)
-  }, [heroY])
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, [heroY]);
 
   // Animation variants
   const fadeInUp = {
@@ -50,7 +66,7 @@ export default function FabricationPage() {
         ease: [0.22, 1, 0.36, 1],
       },
     },
-  }
+  };
 
   const fadeIn = {
     hidden: { opacity: 0 },
@@ -61,7 +77,7 @@ export default function FabricationPage() {
         ease: "easeOut",
       },
     },
-  }
+  };
 
   const staggerChildren = {
     hidden: { opacity: 0 },
@@ -72,7 +88,7 @@ export default function FabricationPage() {
         delayChildren: 0.2,
       },
     },
-  }
+  };
 
   const itemFadeIn = {
     hidden: { opacity: 0, y: 10 },
@@ -84,7 +100,7 @@ export default function FabricationPage() {
         ease: "easeOut",
       },
     },
-  }
+  };
 
   const imageReveal = {
     hidden: {
@@ -101,7 +117,7 @@ export default function FabricationPage() {
         ease: [0.22, 1, 0.36, 1],
       },
     },
-  }
+  };
 
   const cardReveal = {
     hidden: {
@@ -116,7 +132,7 @@ export default function FabricationPage() {
         ease: [0.22, 1, 0.36, 1],
       },
     },
-  }
+  };
 
   return (
     <>
@@ -161,7 +177,8 @@ export default function FabricationPage() {
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6, delay: 0.4 }}
             >
-              Metal fabrication and engineering solutions for marine applications
+              Metal fabrication and engineering solutions for marine
+              applications
             </motion.p>
           </div>
         </div>
@@ -169,7 +186,10 @@ export default function FabricationPage() {
 
       <section className="py-16 md:py-24">
         <div className="container mx-auto">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-20" ref={overviewRef}>
+          <div
+            className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-20"
+            ref={overviewRef}
+          >
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               animate={overviewInView ? { opacity: 1, x: 0 } : {}}
@@ -181,7 +201,7 @@ export default function FabricationPage() {
                 animate={overviewInView ? { opacity: 1, x: 0 } : {}}
                 transition={{ duration: 0.6 }}
               >
-                Advanced Fabrication Capabilities
+                Modern Fabrication Capabilities
               </motion.h2>
               <motion.p
                 className="text-lg text-muted-foreground mb-6"
@@ -198,7 +218,11 @@ export default function FabricationPage() {
                 animate={overviewInView ? "visible" : "hidden"}
               >
                 {fabricationData.keyFeatures.map((feature, index) => (
-                  <motion.li key={index} className="flex items-start" variants={itemFadeIn}>
+                  <motion.li
+                    key={index}
+                    className="flex items-start"
+                    variants={itemFadeIn}
+                  >
                     <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-3 flex-shrink-0" />
                     <span>{feature}</span>
                   </motion.li>
@@ -222,12 +246,12 @@ export default function FabricationPage() {
                 damping: 10,
               }}
             >
-              <Image
-                src="/images/img/fab-2.JPG"
-                alt="Fabrication Workshop"
-                width={600}
-                height={400}
-                className="w-full h-auto"
+              <ImageSlider
+                images={
+                  Array.isArray(fabricationData.overviewImage)
+                    ? fabricationData.overviewImage
+                    : [fabricationData.overviewImage || "/placeholder.svg"]
+                }
               />
 
               {/* Overlay effect on hover */}
@@ -236,7 +260,7 @@ export default function FabricationPage() {
                 whileHover={{ opacity: 1 }}
                 transition={{ duration: 0.3 }}
               />
-            </motion.div>
+            </motion.div> 
           </div>
 
           <div className="mb-20" ref={servicesRef}>
@@ -259,12 +283,15 @@ export default function FabricationPage() {
                   transition={{ delay: index * 0.1 }}
                   whileHover={{
                     y: -10,
-                    boxShadow: "0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)",
+                    boxShadow:
+                      "0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)",
                   }}
                 >
                   <div className="p-6 flex-grow">
                     <h3 className="text-xl font-bold mb-3">{service.title}</h3>
-                    <p className="text-muted-foreground mb-4">{service.description}</p>
+                    <p className="text-muted-foreground mb-4">
+                      {service.description}
+                    </p>
                     <ul className="space-y-2 mb-4">
                       {service.capabilities.map((capability, idx) => (
                         <li key={idx} className="flex items-start">
@@ -298,15 +325,23 @@ export default function FabricationPage() {
                   transition={{ delay: index * 0.1, duration: 0.6 }}
                   whileHover={{
                     y: -10,
-                    boxShadow: "0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)",
+                    boxShadow:
+                      "0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)",
                   }}
                 >
                   <div className="relative h-64">
-                    <Image src={item.image || "/placeholder.svg"} alt={item.name} fill className="object-cover" />
+                    <Image
+                      src={item.image || "/placeholder.svg"}
+                      alt={item.name}
+                      fill
+                      className="object-cover"
+                    />
                   </div>
                   <div className="p-6 flex-grow">
                     <h3 className="text-xl font-bold mb-3">{item.name}</h3>
-                    <p className="text-muted-foreground mb-4">{item.description}</p>
+                    <p className="text-muted-foreground mb-4">
+                      {item.description}
+                    </p>
                     {/* <div>
                       <h4 className="font-medium mb-2">Specifications:</h4>
                       <ul className="text-sm space-y-1">
@@ -330,7 +365,10 @@ export default function FabricationPage() {
             </div>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center" ref={qualityRef}>
+          <div
+            className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center"
+            ref={qualityRef}
+          >
             <motion.div
               className="order-2 lg:order-1"
               initial={{ opacity: 0, x: -30 }}
@@ -338,47 +376,58 @@ export default function FabricationPage() {
               transition={{ duration: 0.6 }}
             >
               <h2 className="text-3xl font-bold mb-6">Quality Assurance</h2>
-              <p className="text-lg text-muted-foreground mb-6">{fabricationData.qualityAssurance.description}</p>
+              <p className="text-lg text-muted-foreground mb-6">
+                {fabricationData.qualityAssurance.description}
+              </p>
               <motion.ul
                 className="space-y-4 mb-8"
                 variants={staggerChildren}
                 initial="hidden"
                 animate={qualityInView ? "visible" : "hidden"}
               >
-                {fabricationData.qualityAssurance.standards.map((standard, index) => (
-                  <motion.li
-                    key={index}
-                    className="flex items-start"
-                    initial={{ opacity: 0, x: -20 }}
-                    animate={qualityInView ? { opacity: 1, x: 0 } : {}}
-                    transition={{ duration: 0.5, delay: 0.1 * index + 0.3 }}
-                    whileHover={{ x: 5 }}
-                  >
-                    <motion.div whileHover={{ scale: 1.2, rotate: 360 }} transition={{ duration: 0.4 }}>
-                      <div className="h-5 w-5 text-primary mt-1 mr-3 flex-shrink-0 rounded-full bg-primary flex items-center justify-center">
-                        <svg
-                          xmlns="http://www.w3.org/2000/svg"
-                          width="12"
-                          height="12"
-                          viewBox="0 0 24 24"
-                          fill="none"
-                          stroke="currentColor"
-                          strokeWidth="3"
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          className="text-white"
-                        >
-                          <polyline points="20 6 9 17 4 12"></polyline>
-                        </svg>
+                {fabricationData.qualityAssurance.standards.map(
+                  (standard, index) => (
+                    <motion.li
+                      key={index}
+                      className="flex items-start"
+                      initial={{ opacity: 0, x: -20 }}
+                      animate={qualityInView ? { opacity: 1, x: 0 } : {}}
+                      transition={{ duration: 0.5, delay: 0.1 * index + 0.3 }}
+                      whileHover={{ x: 5 }}
+                    >
+                      <motion.div
+                        whileHover={{ scale: 1.2, rotate: 360 }}
+                        transition={{ duration: 0.4 }}
+                      >
+                        <div className="h-5 w-5 text-primary mt-1 mr-3 flex-shrink-0 rounded-full bg-primary flex items-center justify-center">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="12"
+                            height="12"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            strokeWidth="3"
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            className="text-white"
+                          >
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                          </svg>
+                        </div>
+                      </motion.div>
+                      <div>
+                        <strong>{standard.name}:</strong> {standard.description}
                       </div>
-                    </motion.div>
-                    <div>
-                      <strong>{standard.name}:</strong> {standard.description}
-                    </div>
-                  </motion.li>
-                ))}
+                    </motion.li>
+                  )
+                )}
               </motion.ul>
-              <motion.div className="mt-8" whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
+              <motion.div
+                className="mt-8"
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+              >
                 <Button asChild>
                   <Link href="/contact">Request Fabrication Quote</Link>
                 </Button>
@@ -497,8 +546,9 @@ export default function FabricationPage() {
             transition={{ duration: 0.6, delay: 0.2 }}
             viewport={{ once: true }}
           >
-            Our engineering team is ready to discuss your custom fabrication needs. From concept to completion, we
-            provide comprehensive solutions for even the most complex marine applications.
+            Our engineering team is ready to discuss your custom fabrication
+            needs. From concept to completion, we provide comprehensive
+            solutions for even the most complex marine applications.
           </motion.p>
           <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
             <Button variant="secondary" size="lg" asChild>
@@ -508,5 +558,5 @@ export default function FabricationPage() {
         </div>
       </motion.section>
     </>
-  )
+  );
 }
