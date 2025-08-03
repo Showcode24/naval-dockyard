@@ -75,11 +75,6 @@ export const boatConstructionData = {
         description:
           "Construction to International Association of Classified Society (IACS) and other classification society standards.",
       },
-      // {
-      //   name: "Regulatory Compliance",
-      //   description:
-      //     "Adherence to USCG, MCA, or other relevant regulatory requirements.",
-      // },
       {
         name: "Welding Certification",
         description: "WPS certified welders and documented welding procedures.",
