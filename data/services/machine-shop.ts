@@ -1,4 +1,7 @@
 export const machineShopData = {
+
+
+
   overview:
     "Our Foundry Services offers comprehensive metal fabrication, machining and casting solutions for maritime and industrial applications. With state-of-the-art equipment and skilled craftsmen, we deliver precision components and customized fabrications to meet your exact specifications.",
   keyFeatures: [
@@ -7,19 +10,19 @@ export const machineShopData = {
     "Quality control and material testing",
   ],
   services: [
-    {
-      title: "Computer Numerical Control Machining",
-      description:
-        "Precision Fabrication services using Plasma Computer Numerical Control equipment for the production of complex components.",
-      image:
-        "https://www.metalockengineering.com/media/4h1d0m0j/cnc-mill-press-machining-2.jpg?mode=crop&width=800&height=600&format=webp&quality=75",
-      capabilities: [
-        "Multi-axis CNC operations",
-        "Large-scale machining capabilities",
-        "Precision threading and boring",
-        "Complex contour machining",
-      ],
-    },
+    // {
+    //   title: "Computer Numerical Control Machining",
+    //   description:
+    //     "Precision Fabrication services using Plasma Computer Numerical Control equipment for the production of complex components.",
+    //   image:
+    //     "https://www.metalockengineering.com/media/4h1d0m0j/cnc-mill-press-machining-2.jpg?mode=crop&width=800&height=600&format=webp&quality=75",
+    //   capabilities: [
+    //     "Multi-axis CNC operations",
+    //     "Large-scale machining capabilities",
+    //     "Precision threading and boring",
+    //     "Complex contour machining",
+    //   ],
+    // },
     {
       title: "Foundry Services",
       description:
@@ -33,18 +36,18 @@ export const machineShopData = {
         "Pattern making and mold design",
       ],
     },
-    {
-      title: "Fabrication & Welding",
-      description:
-        "Metal fabrication and welding services for maritime and industrial applications.",
-      image: "/images/img/welding.PNG",
-      capabilities: [
-        "Structural steel fabrication",
-        "Pipe fitting and fabrication",
-        "Certified welding in various processes",
-        "Sheet metal work and forming",
-      ],
-    },
+    // {
+    //   title: "Fabrication & Welding",
+    //   description:
+    //     "Metal fabrication and welding services for maritime and industrial applications.",
+    //   image: "/images/img/welding.PNG",
+    //   capabilities: [
+    //     "Structural steel fabrication",
+    //     "Pipe fitting and fabrication",
+    //     "Certified welding in various processes",
+    //     "Sheet metal work and forming",
+    //   ],
+    // },
   ],
   process: {
 steps: [

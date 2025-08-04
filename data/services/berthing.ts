@@ -1,5 +1,29 @@
 export const berthingData = {
-  // Adding hero image from existing images
+ 
+      heroSlides: [
+    {
+      image: "/images/img/Berthing.JPG",
+      title: "Main Graving Dock",
+      // subtitle: "180m Capacity Facility",
+      // description:
+      //   "Our largest dry dock facility accommodating vessels up to 180 meters in length with comprehensive maintenance capabilities",
+    },
+    {
+      image: "/images/img/Berthing1.JPG",
+      title: "Hull Maintenance",
+      // subtitle: "Professional Surface Treatment",
+      // description:
+      //   "Advanced hull cleaning, coating, and structural repair services using environmentally friendly methods",
+    },
+    {
+      image: "/images/img/Berthing3.JPG",
+      title: "Propulsion Systems",
+      // subtitle: "Underwater Equipment Overhaul",
+      // description:
+      //   "Complete propeller, rudder, and thruster maintenance with precision alignment and balancing services",
+    },
+  ],
+  
   heroImage: "/images/commercial/mv-stark/mc-stark-01.jpg",
   heroTitle: "Berthing & Jetty Services",
   heroSubtitle:
