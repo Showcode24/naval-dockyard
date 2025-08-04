@@ -45,7 +45,7 @@ export default function HistoryPage() {
   return (
     <>
       <motion.section
-        className="pt-32 pb-16 bg-secondary text-white relative overflow-hidden"
+        className="pt-32 pb-16 bg-primary text-white relative overflow-hidden"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.8 }}
@@ -53,7 +53,7 @@ export default function HistoryPage() {
       >
         {/* Animated background elements */}
         <motion.div
-          className="absolute inset-0 opacity-10"
+          className="absolute inset-0 opacity-20"
           animate={{
             backgroundPosition: ["0% 0%", "100% 100%"],
           }}

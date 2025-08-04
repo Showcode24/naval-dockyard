@@ -181,7 +181,7 @@ export const facilitiesData = {
       icon: Crane,
     },
     {
-      title: "Computer Numerical Coontrol Machining Center",
+      title: "Computer Numerical Control Machining Center",
       description:
         "Modern computer-controlled machining equipment for precision component manufacturing and repair.",
       capabilities:
