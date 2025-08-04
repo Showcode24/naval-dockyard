@@ -46,8 +46,9 @@ export const machineShopData = {
       ],
     },
   ],
-  process: [
-    {
+  process: {
+steps: [
+      {
       title: "Design & Evaluation",
       description:
         "Collaborative design and engineering process to develop optimal manufacturing solutions.",
@@ -67,7 +68,8 @@ export const machineShopData = {
       description:
         "Rigorous inspection and testing to ensure components meet all specifications and standards.",
     },
-  ],
+]
+},
   qualityAssurance: {
     description:
       "Our Foundry Services adhere to the highest standards of quality and precision. We implement comprehensive quality control measures throughout the manufacturing process to ensure components meet all specifications.",

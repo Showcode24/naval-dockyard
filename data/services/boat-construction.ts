@@ -1,4 +1,28 @@
 export const boatConstructionData = {
+    heroSlides: [
+    {
+      image: "/images/barge/barge-construction.JPG",
+      title: "Main Graving Dock",
+      // subtitle: "180m Capacity Facility",
+      // description:
+      //   "Our largest dry dock facility accommodating vessels up to 180 meters in length with comprehensive maintenance capabilities",
+    },
+    {
+      image: "/images/barge/barge-06.webp",
+      title: "Hull Maintenance",
+      // subtitle: "Professional Surface Treatment",
+      // description:
+      //   "Advanced hull cleaning, coating, and structural repair services using environmentally friendly methods",
+    },
+    {
+      image: "/images/barge/barge-04.webp",
+      title: "Propulsion Systems",
+      // subtitle: "Underwater Equipment Overhaul",
+      // description:
+      //   "Complete propeller, rudder, and thruster maintenance with precision alignment and balancing services",
+    },
+  ],
+
   heroImage: "/images/barge/barge-construction.JPG",
   overview:
     "Our Boat & Barge Construction services provide comprehensive design, fabrication and outfitting solutions for merchant and specialized vessels. With Modern facilities and experienced shipbuilders, we deliver high-quality watercraft tailored to your specific operational requirements and performance expectations.",
@@ -44,8 +68,9 @@ export const boatConstructionData = {
       ],
     },
   ],
-  process: [
-    {
+  process: {
+steps: [
+      {
       title: "Design & Evaluation",
       description:
         "Collaborative design process to develop vessel specifications that meet operational requirements and regulatory standards.",
@@ -65,7 +90,8 @@ export const boatConstructionData = {
       description:
         "Comprehensive testing and sea trials to verify performance and compliance with all specifications.",
     },
-  ],
+]
+},
   qualityAssurance: {
     description:
       "Our Boat & Barge Construction services adhere to the highest standards of quality and safety. We implement rigorous quality control measures throughout the construction process to ensure vessels meet all performance requirements and regulatory standards.",

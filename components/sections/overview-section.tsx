@@ -9,7 +9,7 @@ interface OverviewSectionProps {
   title: string
   description: string
   features: string[]
-  image: string
+  image?: string
   imageAlt: string
   backgroundColor?: string
   imagePosition?: "left" | "right"

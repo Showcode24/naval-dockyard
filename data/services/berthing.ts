@@ -48,8 +48,9 @@ export const berthingData = {
       ],
     },
   ],
-  process: [
-    {
+  process: {
+steps: [
+      {
       title: "Berthing Request",
       description:
         "Simple and efficient process for requesting berthing space and associated services.",
@@ -69,7 +70,8 @@ export const berthingData = {
       description:
         "Continuous support throughout the vessel's stay, with regular monitoring and service provision.",
     },
-  ],
+]
+},
   qualityAssurance: {
     description:
       "Our Berthing & Jetty Services adhere to the highest standards of safety and operational excellence. We implement rigorous quality control measures throughout our operations to ensure secure and efficient berthing for all vessels.",

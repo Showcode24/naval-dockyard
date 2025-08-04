@@ -12,7 +12,7 @@ import { ImageSlider } from "@/components/image-slider"
 interface Facility {
   name: string
   description: string
-  image: string | string[]
+  image?: string | string[]
   specifications: string[]
   capabilities?: string[]
 }
@@ -147,64 +147,40 @@ export function FacilitiesSection({
               >
                 {/* Main Facility Card */}
                 <div className="relative bg-card rounded-3xl shadow-2xl overflow-hidden border border-border group-hover:shadow-3xl transition-all duration-700">
-                  {/* Hero Section with Overlay */}
-                  <div className="relative h-80 sm:h-96 overflow-hidden">
-                    {/* Background Image */}
-                    {Array.isArray(facility.image) && facility.image.length > 0 ? (
-                      <div className="relative w-full h-full">
-                        <ImageSlider images={facility.image} facilityName={facility.name} />
-                        <div className="absolute inset-0 bg-gradient-to-t from-foreground/90 via-foreground/40 to-transparent z-10" />
-                      </div>
-                    ) : facility.image ? (
-                      <>
-                        <Image
-                          src={facility.image || "/placeholder.svg"}
-                          alt={facility.name}
-                          width={800}
-                          height={600}
-                          className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-t from-foreground/90 via-foreground/40 to-transparent z-10" />
-                      </>
-                    ) : (
-                      <div className="w-full h-full bg-gradient-to-br from-muted to-muted/50 flex items-center justify-center">
-                        <Building2 className="w-24 h-24 text-muted-foreground/50" />
-                        <div className="absolute inset-0 bg-gradient-to-t from-foreground/90 via-foreground/40 to-transparent z-10" />
-                      </div>
-                    )}
-
-                    {/* Floating Elements */}
+                  {/* Header Section with Icon and Title */}
+                  <div className="relative p-8 sm:p-10 pb-6">
+                    {/* Floating Icon */}
                     <motion.div
-                      className="absolute top-6 right-6 z-20"
+                      className="flex items-center justify-between mb-6"
                       initial={{ opacity: 0, scale: 0 }}
                       animate={facilitiesInView ? { opacity: 1, scale: 1 } : {}}
                       transition={{ delay: 0.5 + index * 0.2, duration: 0.6 }}
                     >
-                      <div className="w-16 h-16 bg-background/20 backdrop-blur-xl rounded-2xl flex items-center justify-center border border-background/30">
-                        <Anchor className="w-8 h-8 text-background" />
+                      <div className="w-16 h-16 bg-primary/10 backdrop-blur-xl rounded-2xl flex items-center justify-center border border-primary/20">
+                        <Anchor className="w-8 h-8 text-primary" />
+                      </div>
+                      
+                      {/* Decorative Line */}
+                      <div className="flex-1 mx-6">
+                        <div className="w-full h-1 bg-gradient-to-r from-blue-400 to-purple-400 rounded-full" />
                       </div>
                     </motion.div>
 
-                    {/* Facility Title Overlay */}
-                    <div className="absolute bottom-0 left-0 right-0 p-8 z-20">
-                      <motion.div
-                        initial={{ opacity: 0, y: 30 }}
-                        animate={facilitiesInView ? { opacity: 1, y: 0 } : {}}
-                        transition={{ delay: 0.7 + index * 0.2, duration: 0.8 }}
-                      >
-                        <div className="flex items-center mb-4">
-                          <div className="w-12 h-1 bg-gradient-to-r from-blue-400 to-purple-400 rounded-full mr-4" />
-                        </div>
-                        <h3 className="text-3xl sm:text-4xl font-bold text-background mb-2 group-hover:text-blue-200 transition-colors duration-500">
-                          {facility.name}
-                        </h3>
-                      </motion.div>
-                    </div>
+                    {/* Facility Title */}
+                    <motion.div
+                      initial={{ opacity: 0, y: 30 }}
+                      animate={facilitiesInView ? { opacity: 1, y: 0 } : {}}
+                      transition={{ delay: 0.7 + index * 0.2, duration: 0.8 }}
+                    >
+                      <h3 className="text-3xl sm:text-4xl font-bold text-foreground mb-4 group-hover:text-primary transition-colors duration-500">
+                        {facility.name}
+                      </h3>
+                    </motion.div>
 
                     {/* Animated Corner Accents */}
                     <motion.div
-                      className="absolute top-0 left-0 w-32 h-32 bg-gradient-to-br from-primary/20 to-transparent"
-                      style={{ clipPath: "polygon(0 0, 100% 0, 0 100%)" }}
+                      className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-bl from-primary/20 to-transparent"
+                      style={{ clipPath: "polygon(100% 0, 100% 100%, 0 0)" }}
                       animate={{
                         scale: [1, 1.1, 1],
                       }}
@@ -218,7 +194,7 @@ export function FacilitiesSection({
                   </div>
 
                   {/* Content Section */}
-                  <div className="p-8 sm:p-10">
+                  <div className="px-8 sm:px-10 pb-8 sm:pb-10">
                     {/* Description */}
                     <motion.p
                       className="text-muted-foreground text-lg leading-relaxed mb-8"

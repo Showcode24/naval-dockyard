@@ -1,4 +1,20 @@
 export const galvanizingData = {
+      heroSlides: [
+    {
+      image: "/images/electroplating/electroplating-02.webp",
+      title: "Main Graving Dock",
+      // subtitle: "180m Capacity Facility",
+      // description:
+      //   "Our largest dry dock facility accommodating vessels up to 180 meters in length with comprehensive maintenance capabilities",
+    },
+    {
+      image: "/images/electroplating/electroplating-03.webp",
+      title: "Hull Maintenance",
+      // subtitle: "Professional Surface Treatment",
+      // description:
+      //   "Advanced hull cleaning, coating, and structural repair services using environmentally friendly methods",
+    },
+  ],
   overview:
     "Our industrial-scale hot-dip galvanizing services provide long-lasting protection against corrosion for steel components used in marine and offshore applications. This process creates a metallurgically bonded zinc coating that shields steel from harsh environmental conditions, significantly extending service life and reducing maintenance costs.",
 
@@ -54,8 +70,9 @@ export const galvanizingData = {
   qualityImage:
     "",
 
-  process: [
-    {
+  process: {
+steps: [
+      {
       title: "Surface Preparation",
       description:
         "Thorough cleaning through caustic degreasing, acid pickling and fluxing to remove all contaminants and prepare the steel surface.",
@@ -75,7 +92,8 @@ export const galvanizingData = {
       description:
         "Final processing including quality testing and preparation of certification documentation.",
     },
-  ],
+],
+},
 
   qualityAssurance: {
     description:

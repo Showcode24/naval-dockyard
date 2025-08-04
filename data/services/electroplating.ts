@@ -1,4 +1,20 @@
 export const electroplatingData = {
+    heroSlides: [
+    {
+      image: "/images/electroplating/electroplating-01.webp",
+      title: "Main Graving Dock",
+      // subtitle: "180m Capacity Facility",
+      // description:
+      //   "Our largest dry dock facility accommodating vessels up to 180 meters in length with comprehensive maintenance capabilities",
+    },
+    {
+      image: "/images/electroplating/electroplating-06.webp",
+      title: "Hull Maintenance",
+      // subtitle: "Professional Surface Treatment",
+      // description:
+      //   "Advanced hull cleaning, coating, and structural repair services using environmentally friendly methods",
+    },
+  ],
   overview:
     "Our Modern electroplating services provide superior corrosion resistance and aesthetic finishes for marine components. Using state-of-the-art technology and environmentally responsible processes, we deliver high-quality metal coatings that extend component life in harsh saltwater environments while meeting all regulatory requirements.",
 
@@ -52,8 +68,9 @@ export const electroplatingData = {
   overviewImage: "/images/electroplating/electroplating-05.webp",
   qualityImage: "",
 
-  process: [
-    {
+  process: {
+steps: [
+      {
       title: "Surface Preparation",
       description:
         "Thorough degreasing, cleaning  and mechanical or chemical preparation of the substrate to ensure proper adhesion and coating quality.",
@@ -73,7 +90,8 @@ export const electroplatingData = {
       description:
         "Final processing including rinsing, passivation and application of sealant to enhance appearance and performance of the plated surface.",
     },
-  ],
+]
+},
 
   qualityAssurance: {
     description:

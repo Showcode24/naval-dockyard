@@ -17,6 +17,24 @@ const sortByNewestDate = (a: Article, b: Article): number =>
 // All articles in one array
 const allArticles: Article[] = [
   {
+  title: "Compass Survey Limited Launches Cutting-Edge Remote-Controlled Survey Boat",
+  slug: "compass-survey-boat-launch",
+  excerpt:
+    "Compass Survey, with the support of Naval Dockyard Limited, successfully launched a state-of-the-art remote-controlled survey boat on Friday, 11 July 2025.",
+  content:
+    "On Friday, 11 July 2025, in a significant stride toward maritime innovation, Compass Survey Limited, with the support of Naval Dockyard Limited, successfully launched a state-of-the-art remote-controlled survey boat. The advanced vessel, equipped with high-precision sensors and autonomous navigation systems, is designed to enhance underwater data collection, hydrographic surveying, and ocean floor mapping.\n\nCapable of operating in challenging marine environments, the vessel will support naval operations, environmental research, and coastal security efforts aimed at boosting maritime activities. Senior naval officials and engineers attended the launch ceremony, praising the project as a leap forward in marine technology.\n\nThe boat’s deployment is expected to revolutionize surveying missions while significantly reducing risks to personnel. This milestone underscores the commitment of Compass Survey, the Nigerian Navy, the National Hydrography Agency, and Naval Dockyard Limited to integrating smart solutions for maritime excellence. The successful launch marks a new era in autonomous marine exploration and data-driven decision-making.",
+  image:
+    "/images/news/visit-001.JPG",
+  additionalImages: [
+    "/images/news/visit-002.JPG",
+    "/images/news/visit-003.JPG",
+  ],
+  date: "July 11, 2025",
+  author: "Info",
+  category: "Technology"
+},
+
+  {
     title:
       "Unscheduled Visit of The Chief of the Naval Staff to Naval Dockyard Limited",
     slug: "unscheduled-visit-cns-ndl",

@@ -55,8 +55,9 @@ export const motorRewindingData = {
       ],
     },
   ],
-  process: [
-    {
+  process: {
+steps: [
+      {
       title: "Inspection & Diagnosis",
       description:
         "Comprehensive assessment to identify all electrical and mechanical issues affecting motor performance.",
@@ -76,7 +77,8 @@ export const motorRewindingData = {
       description:
         "Rigorous testing to ensure the motor meets or exceeds original performance specifications.",
     },
-  ],
+],
+},
   qualityAssurance: {
     description:
       "Our Electrical Motor Rewinding services adhere to the highest standards of quality and reliability. We implement rigorous quality control measures throughout the repair process to ensure motors perform optimally and reliably in demanding applications.",

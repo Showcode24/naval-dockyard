@@ -1,30 +1,61 @@
-import ServicePage from "@/components/service-page"
+"use client"
+
+import { Phone, Mail, Wrench, Star, Users, Award } from "lucide-react"
+import { HeroSection } from "@/components/sections/hero-section"
+import { StatsSection } from "@/components/sections/stats-section"
+import { OverviewSection } from "@/components/sections/overview-section"
+import { ServicesSection } from "@/components/sections/services-section"
+import { FacilitiesSection } from "@/components/sections/facilities-section"
+import { ProcessSection } from "@/components/sections/process-section"
+import { QualityAssuranceSection } from "@/components/sections/quality-assurance-section"
 import { motorRewindingData } from "@/data/services/motor-rewinding"
 
-export default function motorRewindingPage() {
-  // Transform the data to match the ServicePageData interface
-  const pageData = {
-    heroImage: motorRewindingData.heroImage,
-    heroTitle: "Electrical Motor Rewinding",
-    heroSubtitle: "Expert motor repair, rewinding and maintenance services to extend service life and improve performance",
-    overview: motorRewindingData.overview,
-    keyFeatures: motorRewindingData.keyFeatures,
-    overviewImage: motorRewindingData.overviewImage,
-    services: motorRewindingData.services,
-    process: motorRewindingData.process,
-    qualityAssurance: motorRewindingData.qualityAssurance,
-    qualityImage: motorRewindingData.qualityImage,
-    emergencyServices: motorRewindingData.emergencyServices,
-    emergencyPhone: motorRewindingData.emergencyPhone,
-  }
-
+export default function MotorRewindingPage() {
   return (
-    <ServicePage
-      data={pageData}
-      serviceSectionTitle="Our Motor Rewinding Services"
-      processSectionTitle="Our Motor Rewinding Process"
-    />
+    <div className="min-h-screen bg-background">
+      {/* Hero Section */}
+      <HeroSection
+        title={{
+          main: "Electrical Motor Rewinding",
+          highlight: "Services",
+        }}
+        description="Expert motor repair, rewinding and maintenance services to extend service life and improve performance"
+        slides={motorRewindingData.heroSlides}
+        autoplayInterval={6000}
+      />
+
+      {/* Overview Section */}
+      <OverviewSection
+        title="Expert Motor Rewinding Operations"
+        description={motorRewindingData.overview}
+        features={motorRewindingData.keyFeatures}
+        image=""
+        imageAlt=""
+      />
+
+      {/* Services Section */}
+      <ServicesSection
+        title="Our Motor Rewinding Services"
+        description="Professional motor repair and rewinding solutions for marine and industrial applications with guaranteed performance"
+        services={motorRewindingData.services}
+        defaultIcon={Wrench}
+      />
+
+*      {/* Process Section */}
+      <ProcessSection
+        title="Our Motor Rewinding Process"
+        steps={motorRewindingData.process.steps}
+        cta={{
+          text: "Request Motor Rewinding Quote",
+          href: "/contact",
+        }}
+      />
+
+      {/* Quality Assurance Section */}
+      <QualityAssuranceSection
+        title="Quality Assurance"
+        description="Our Motor Rewinding services adhere to the highest electrical standards and safety protocols. We implement comprehensive testing and quality control measures to ensure motors meet or exceed original performance specifications."
+      />
+    </div>
   )
 }
-
-

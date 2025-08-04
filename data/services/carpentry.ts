@@ -1,8 +1,24 @@
 export const carpentryData = {
+      heroSlides: [
+    {
+      image: "/images/facilities/carpentry-facility.JPG",
+      title: "Main Graving Dock",
+      // subtitle: "180m Capacity Facility",
+      // description:
+      //   "Our largest dry dock facility accommodating vessels up to 180 meters in length with comprehensive maintenance capabilities",
+    },
+    {
+      image: "/images/carpentry/carpentry1.jpg",
+      title: "Propulsion Systems",
+      // subtitle: "Underwater Equipment Overhaul",
+      // description:
+      //   "Complete propeller, rudder, and thruster maintenance with precision alignment and balancing services",
+    },
+  ],
   heroImage:
-    "/images/facilities/carpentry-facility.JPG",
+    "",
   overviewImage:
-    "/images/carpentry/carpentry1.jpg",
+    "",
   qualityImage:
     "",
   overview:
@@ -55,8 +71,9 @@ export const carpentryData = {
       ],
     },
   ],
-  process: [
-    {
+  process: {
+steps: [
+      {
       title: "Design Consultation",
       description:
         "Collaborative design process to develop customized woodworking solutions that meet your specific needs.",
@@ -76,7 +93,8 @@ export const carpentryData = {
       description:
         "Professional installation and application of marine-grade finishes for lasting protection and beauty.",
     },
-  ],
+],
+},
   qualityAssurance: {
     description:
       "Our Carpentry & Furniture Works adhere to the highest standards of craftsmanship and quality. We implement rigorous quality control measures throughout the fabrication process to ensure beautiful, functional and durable results.",

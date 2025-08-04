@@ -1,5 +1,42 @@
 //Export
 export const shipRepairData = {
+      heroSlides: [
+    {
+      image: "/images/ship-repair/ship-repair-1.JPG",
+      title: "Main Graving Dock",
+      // subtitle: "180m Capacity Facility",
+      // description:
+      //   "Our largest dry dock facility accommodating vessels up to 180 meters in length with comprehensive maintenance capabilities",
+    },
+    {
+      image: "/images/ship-repair/ship-repair-102.jpg",
+      title: "Hull Maintenance",
+      // subtitle: "Professional Surface Treatment",
+      // description:
+      //   "Advanced hull cleaning, coating, and structural repair services using environmentally friendly methods",
+    },
+    {
+      image: "/images/ship-repair/ship-repair-3.JPG",
+      title: "Propulsion Systems",
+      // subtitle: "Underwater Equipment Overhaul",
+      // description:
+      //   "Complete propeller, rudder, and thruster maintenance with precision alignment and balancing services",
+    },
+    {
+      image: "/images/ship-repair/ship-repair-100.jpg",
+      title: "Twin Dock Facility",
+      // subtitle: "Versatile Medium Vessel Service",
+      // description: "Specialized twin docks designed for efficient servicing of patrol boats and medium-sized vessels",
+    },
+    {
+      image: "/images/ship-repair/ship-repair-101.jpg",
+      title: "Emergency Services",
+      // subtitle: "24/7 Rapid Response",
+      // description:
+      //   "Round-the-clock emergency dry docking services with expedited scheduling for critical maritime situations",
+    },
+  ],
+
   overview:
     "Our ship repair services cover a wide range of needs, ensuring your vessel is operating at peak performance. We handle everything from hull repairs to engine overhauls with precision and expertise.",
   keyFeatures: [
@@ -77,8 +114,9 @@ export const shipRepairData = {
       ],
     },
   ],
-  process: [
-    {
+  process: {
+steps: [
+      {
       title: "Initial Assessment",
       description:
         "Our team conducts a thorough inspection to identify the scope of the repair and provide an accurate estimate.",
@@ -98,7 +136,8 @@ export const shipRepairData = {
       description:
         "We conduct rigorous testing and inspection to ensure the repair meets our high standards and your expectations.",
     },
-  ],
+],
+},
   qualityAssurance: {
     description:
       "We are committed to providing the highest quality ship repair services, adhering to strict industry standards and regulations.",

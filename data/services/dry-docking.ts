@@ -101,12 +101,12 @@ export const dryDockingData = {
       name: "Main Graving Dock",
       description:
         "Our largest dry dock facility, capable of accommodating vessels up to 180 meters in length, including naval destroyers, merchant tankers, container ships and bulk carriers.",
-      image: [
-        "/images/main-dock/main-dock-1.jpg",
-        "/images/main-dock/main-dock-2.jpg",
-        "/images/main-dock/main-dock-3.jpg",
-        "/images/main-dock/main-dock-4.jpg",
-      ],
+      // image: [
+      //   "/images/main-dock/main-dock-1.jpg",
+      //   "/images/main-dock/main-dock-2.jpg",
+      //   "/images/main-dock/main-dock-3.jpg",
+      //   "/images/main-dock/main-dock-4.jpg",
+      // ],
       specifications: [
         "Length: 180 meters",
         "Width: 24 meters",
@@ -114,17 +114,13 @@ export const dryDockingData = {
         "Tonnage: 10,000 tons",
       ],
       capabilities: [
-        // "Naval vessels up to destroyer class",
-        // "Merchant vessels up to Panamax size",
-        // "Multiple smaller vessels simultaneously",
-        // "Year-round operation",
       ],
     },
     {
       name: "Twin Dock",
       description:
         "The twin docks are designed to efficiently service small to medium-sized vessels. It provides a stable and structural support for maintenance and repairs.",
-      image: "",
+      // image: "",
       specifications: [
         "Length: 50 meters",
         "Width: 15 meters",
@@ -132,9 +128,6 @@ export const dryDockingData = {
         "Tonnage: 250 tons",
       ],
       capabilities: [
-        // "Small-Medium-sized merchant vessels",
-        // "Offshore support vessels",
-        // "Rapid deployment capability",
       ],
     },
   ],
@@ -142,7 +135,42 @@ export const dryDockingData = {
   heroImage: "/images/dry-docking/dry-dock-01.webp",
   overviewImage: "/images/dry-docking/dry-dock-02.webp",
   processImage: "/images/dry-docking/dry-dock-03.webp",
-
+  heroSlides: [
+    {
+      image: "/images/main-dock/main-dock-1.jpg",
+      title: "Main Graving Dock",
+      // subtitle: "180m Capacity Facility",
+      // description:
+      //   "Our largest dry dock facility accommodating vessels up to 180 meters in length with comprehensive maintenance capabilities",
+    },
+    {
+      image: "/images/main-dock/main-dock-2.jpg",
+      title: "Hull Maintenance",
+      // subtitle: "Professional Surface Treatment",
+      // description:
+      //   "Advanced hull cleaning, coating, and structural repair services using environmentally friendly methods",
+    },
+    {
+      image: "/images/main-dock/main-dock-3.jpg",
+      title: "Propulsion Systems",
+      // subtitle: "Underwater Equipment Overhaul",
+      // description:
+      //   "Complete propeller, rudder, and thruster maintenance with precision alignment and balancing services",
+    },
+    {
+      image: "/images/img/twin-dock.JPG",
+      title: "Twin Dock Facility",
+      // subtitle: "Versatile Medium Vessel Service",
+      // description: "Specialized twin docks designed for efficient servicing of patrol boats and medium-sized vessels",
+    },
+    {
+      image: "/images/main-dock/main-dock-4.jpg",
+      title: "Emergency Services",
+      // subtitle: "24/7 Rapid Response",
+      // description:
+      //   "Round-the-clock emergency dry docking services with expedited scheduling for critical maritime situations",
+    },
+  ],
   process: {
     description:
       "Our dry docking process is designed to ensure safety, efficiency and quality throughout the vessel's time in our facility. From initial planning to final undocking, we maintain rigorous standards and clear communication with vessel owners and operators.",

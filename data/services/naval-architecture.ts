@@ -50,7 +50,7 @@ export const navalArchitectureData = {
 
   designTools: [
     {
-      name: "3D Modeling & CAD Systems",
+      title: "3D Modeling & CAD Systems",
       description:
         "Modern computer-aided design tools for precise modeling of vessel structures, systems and components.",
       capabilities: [
@@ -62,7 +62,7 @@ export const navalArchitectureData = {
       ],
     },
     {
-      name: "Hydrodynamic Analysis Software",
+      title: "Hydrodynamic Analysis Software",
       description:
         "Specialized software for analyzing vessel performance in various sea conditions and operational scenarios.",
       capabilities: [
@@ -74,7 +74,7 @@ export const navalArchitectureData = {
       ],
     },
     {
-      name: "Structural Analysis Tools",
+      title: "Structural Analysis Tools",
       description:
         "Engineering software for analyzing structural integrity, strength and compliance with classification society rules.",
       capabilities: [
@@ -86,7 +86,7 @@ export const navalArchitectureData = {
       ],
     },
     {
-      name: "Stability & Loading Software",
+      title: "Stability & Loading Software",
       description: "Specialized tools for analyzing vessel stability, loading conditions and regulatory compliance.",
       capabilities: [
         "Intact stability analysis",

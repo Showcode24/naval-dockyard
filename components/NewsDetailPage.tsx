@@ -371,7 +371,7 @@ export default function NewsDetailPage({ article }: { article: ArticleWithOption
                   <input
                     type="email"
                     placeholder="Your email address"
-                    className="w-full px-4 py-2 rounded-md text-foreground transition-all duration-300 focus:ring-2 focus:ring-white/50"
+                    className="w-full px-4 py-2 rounded-md text-white transition-all duration-300 focus:ring-2 focus:ring-white/50"
                   />
                   <Button variant="secondary" className="w-full transition-transform duration-300 hover:scale-105">
                     Subscribe

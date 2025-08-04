@@ -8,12 +8,12 @@ import { ArrowRight } from "lucide-react"
 
 interface ProcessStep {
   title: string
-  description: string
+  description?: string
 }
 
 interface ProcessSectionProps {
   title: string
-  description: string
+  description?: string
   steps: ProcessStep[]
   cta?: {
     text: string

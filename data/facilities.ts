@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 
 export const facilitiesData = {
+
   overview:
     "Naval Dockyard Limited operates one of the most Modern ship repair and maintenance facilities in West Africa. Our 75-acre waterfront complex includes multiple dry docks, fabrication workshops and specialized repair facilities equipped with state-of-the-art technology.",
 
