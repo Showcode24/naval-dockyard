@@ -23,7 +23,7 @@ export const berthingData = {
       //   "Complete propeller, rudder, and thruster maintenance with precision alignment and balancing services",
     },
   ],
-  
+
   heroImage: "/images/commercial/mv-stark/mc-stark-01.jpg",
   heroTitle: "Berthing & Jetty Services",
   heroSubtitle:

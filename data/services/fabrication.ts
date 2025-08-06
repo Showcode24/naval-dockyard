@@ -1,34 +1,34 @@
 export const fabricationData = {
   heroSlides: [
     {
-      image: "/images/fabrication/fabrication-06.webp",
+      image: "/images/new-fabrication/fabrication-06.webp",
       title: "Main Graving Dock",
       // subtitle: "180m Capacity Facility",
       // description:
       //   "Our largest dry dock facility accommodating vessels up to 180 meters in length with comprehensive maintenance capabilities",
     },
     {
-      image: "/images/fabrication/painting-1.JPG",
+      image: "/images/new-fabrication/painting-1.JPG",
       title: "Hull Maintenance",
       // subtitle: "Professional Surface Treatment",
       // description:
       //   "Advanced hull cleaning, coating, and structural repair services using environmentally friendly methods",
     },
     {
-      image: "/images/fabrication/painting-2.JPG",
+      image: "/images/new-fabrication/painting-2.JPG",
       title: "Propulsion Systems",
       // subtitle: "Underwater Equipment Overhaul",
       // description:
       //   "Complete propeller, rudder, and thruster maintenance with precision alignment and balancing services",
     },
     {
-      image: "/images/fabrication/fabrication-12.webp",
+      image: "/images/new-fabrication/fabrication-12.webp",
       title: "Twin Dock Facility",
       // subtitle: "Versatile Medium Vessel Service",
       // description: "Specialized twin docks designed for efficient servicing of patrol boats and medium-sized vessels",
     },
     {
-      image: "/images/fabrication/fabrication-07.webp",
+      image: "/images/new-fabrication/fabrication-07.webp",
       title: "Emergency Services",
       // subtitle: "24/7 Rapid Response",
       // description:
