@@ -57,10 +57,10 @@ export default function DryDocking() {
             href: "/contact",
             icon: Mail,
           },
-          secondaryButton: {
-            text: "Emergency Line",
-            icon: Phone,
-          },
+          // secondaryButton: {
+          //   text: "Emergency Line",
+          //   icon: Phone,
+          // },
         }}
       />
 
