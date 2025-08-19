@@ -56,39 +56,27 @@ export const militaryProjectsData = {
     //   duration: "3 months",
     //   year: 2023,
     // },
-    {
-      id: "mil-005",
-      title: "Repair of NIMASA Patrol Vessels",
-      description:
-        "NDL provided repair and upgrade services for three NIMASA patrol vessels, ensuring continued effectiveness in maritime regulation and safety.",
-      image:
-        "https://onepageafrica.com/wp-content/uploads/2020/02/IMG-20200226-WA0001.jpg",
-      category: "maintenance",
-      tags: ["Patrol Boats", "NIMASA", "Maritime Safety"],
-      client: "NIMASA",
-      duration: "4 months",
-      year: 2023,
-    },
-    {
-      id: "mil-006",
-      title: "Construction of Coastal LPG Gas Barge",
-      description:
-        "In partnership with Dateline Energy, NDL began construction of a 4,000-metric-ton LPG coastal gas barge to support Nigeria's domestic gas transportation infrastructure.",
-      image:
-        "https://i0.wp.com/newtelegraphng.com/wp-content/uploads/2020/08/navy.jpg?fit=520%2C346&ssl=1",
-      category: "construction",
-      tags: ["Energy Sector", "Gas Logistics", "Coastal Transport"],
-      client: "Dateline Energy Services",
-      duration: "Under Construction",
-      year: 2023,
-    },
+
+    // {
+    //   id: "mil-006",
+    //   title: "Construction of Coastal LPG Gas Barge",
+    //   description:
+    //     "In partnership with Dateline Energy, NDL began construction of a 4,000-metric-ton LPG coastal gas barge to support Nigeria's domestic gas transportation infrastructure.",
+    //   image:
+    //     "https://i0.wp.com/newtelegraphng.com/wp-content/uploads/2020/08/navy.jpg?fit=520%2C346&ssl=1",
+    //   category: "construction",
+    //   tags: ["Energy Sector", "Gas Logistics", "Coastal Transport"],
+    //   client: "Dateline Energy Services",
+    //   duration: "Under Construction",
+    //   year: 2023,
+    // },
     {
       id: "mil-007",
       title: "Construction of NNS ANDONI – Nigeria's First Indigenous Warship",
       description:
         "NNS ANDONI (P-100), launched in 2012, was the first warship designed and constructed locally at NDL. This pioneering 31-meter SDB laid the foundation for future indigenous shipbuilding efforts.",
       image:
-        "https://beegeagle.wordpress.com/wp-content/uploads/2013/02/lagos-20120414-00187.jpg?w=300",
+        "/images/img/andoni.jpg",
       category: "construction",
       tags: ["Pioneer Vessel", "Indigenous Build", "Naval Innovation"],
       client: "Nigerian Navy",
