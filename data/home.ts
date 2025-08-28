@@ -176,7 +176,7 @@ export const testimonialData: Testimonial[] = [
     name: "Lukman Conge",
     position: "Coorperate Security Services Manager, Nigeria NLG limited",
     quote:
-      "We are quite impressed with the level of work that has been carried out at the yard. The personnel are quite competent and the partnership with the larger society is enormous. Thank you to the Rear Admiral Orderedu and his officers for the opportunity",
+      "We are quite impressed with the level of work that has been carried out at the yard. The personnel are quite competent and the partnership with the larger society is enormous. Thank you to the Rear Admiral Orederedu and his officers for the opportunity",
   },
   {
     name: "Engr. Felicia Agubata PhD FNSE",
