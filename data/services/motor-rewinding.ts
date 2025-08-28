@@ -1,6 +1,27 @@
 export const motorRewindingData = {
-  heroImage:
-    "https://media.istockphoto.com/id/910154416/photo/rewinding-an-electric-motor-african-man-at-work.jpg?s=612x612&w=0&k=20&c=Jaj6BiEjRrcm6xf_H8qOQqWgmp-qMuRan-w8cGzyzDI=",
+  heroSlides: [
+    {
+      image: "/images/motor/motor-01.jpg",
+      title: "Main Graving Dock",
+      // subtitle: "180m Capacity Facility",
+      // description:
+      //   "Our largest dry dock facility accommodating vessels up to 180 meters in length with comprehensive maintenance capabilities",
+    },
+    {
+      image: "/images/motor/motor-02.jpg",
+      title: "Hull Maintenance",
+      // subtitle: "Professional Surface Treatment",
+      // description:
+      //   "Advanced hull cleaning, coating, and structural repair services using environmentally friendly methods",
+    },
+    {
+      image: "/images/motor/motor-03.jpg",
+      title: "Hull Maintenance",
+      // subtitle: '"Professional Surface Treatment",
+      // description:
+      //   "Advanced hull cleaning, coating, and structural repair services using environmentally friendly methods",
+    },
+  ],
   overviewImage:
     "/images/img/electrical-repair.jpg",
   qualityImage:
