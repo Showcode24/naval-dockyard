@@ -13,7 +13,7 @@ export const footerLinks = {
     { label: "Fabrication & Engineering", href: "/services/fabrication" },
     { label: "Ship Design & Construction", href: "/services/naval-architecture" },
     { label: "Boat & Barge Construction", href: "/services/boat-construction" },
-    { label: "Marine Logistics & Load-out Base Services", href: "/services/marine-logistics" },
+    // { label: "Marine Logistics & Load-out Base Services", href: "/services/marine-logistics" },
   ],
   services2: [
     { label: "Electroplating", href: "/services/electroplating" },
