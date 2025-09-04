@@ -24,10 +24,13 @@ const allArticles: Article[] = [
   content:
     "November 15, 2025, marked another milestone for Naval Dockyard Limited as the facility successfully dry docked the Benin Navy Ships (BNS) ZOU and BNS OUEME, while simultaneously undocking BNS MBK—all accomplished within an impressive two-day period.\n\nThe flawless execution of these synchronized operations showcased Naval Dockyard Limited’s exceptional engineering capacity, meticulous planning, and adherence to the highest global naval standards. This achievement highlighted the dedication, expertise, and teamwork of the Dockyard’s skilled workforce, further reinforcing its reputation for technical precision and operational excellence.\n\nBy delivering efficient and high-quality results within a limited timeframe, the Dockyard once again demonstrated its unwavering commitment to supporting the Benin Navy’s operational readiness in line with its transformation agenda. The trust continually placed in Naval Dockyard Limited by the Benin Navy underscores a strong alliance built on reliability, performance, and shared objectives.\n\nThis accomplishment further cements Naval Dockyard Limited’s standing as a hub of naval engineering, maintenance, and innovation—setting new benchmarks in maritime excellence and pushing the boundaries of what can be achieved in modern naval operations.",
   image:
-    "/images/news/bns-zou-oueme-001.JPG",
+    "/images/bns-zou-oueme/bns-01.JPG",
   additionalImages: [
-    "/images/news/bns-zou-oueme-002.JPG",
-    "/images/news/bns-zou-oueme-003.JPG",
+    "/images/bns-zou-oueme/bns-02.JPG",
+    "/images/bns-zou-oueme/bns-03.JPG",
+    "/images/bns-zou-oueme/bns-04.JPG",
+    "/images/bns-zou-oueme/bns-05.JPG",
+    "/images/bns-zou-oueme/bns-07.JPG",
   ],
   date: "November 15, 2025",
   author: "Info",
@@ -42,10 +45,14 @@ const allArticles: Article[] = [
   content:
     "On Saturday, 15 November 2025, Naval Dockyard Limited achieved another milestone in naval engineering with the successful undocking of the Benin Navy Ship (BNS) MBK. The operation was executed flawlessly while simultaneously dry docking two additional ships from the Benin Navy.\n\nThis achievement reflects the dedication, expertise, and teamwork of Naval Dockyard Limited’s highly skilled workforce. By delivering efficient and high-quality results, the yard reinforced its unwavering commitment to supporting the Benin Navy’s operational readiness and advancing the transformation agenda of the Navy.\n\nThe seamless execution of the undocking and dry docking operations stands as a testament to the Dockyard’s capacity to deliver complex maritime projects, further strengthening regional naval capabilities and maritime excellence.",
   image:
-    "/images/news/bns-mbk-001.JPG",
+    "/images/bns-mbk/bns-mbk-01.jpg",
   additionalImages: [
-    "/images/news/bns-mbk-002.JPG",
-    "/images/news/bns-mbk-003.JPG",
+    "/images/bns-mbk/bns-mbk-02.jpg",
+    "/images/bns-mbk/bns-mbk-03.jpg",
+    "/images/bns-mbk/bns-mbk-04.jpg",
+    "/images/bns-mbk/bns-mbk-05.jpg",
+    "/images/bns-mbk/bns-mbk-06.jpg",
+    "/images/bns-mbk/bns-mbk-07.jpg",
   ],
   date: "November 15, 2025",
   author: "Info",
