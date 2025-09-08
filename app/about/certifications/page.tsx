@@ -79,7 +79,7 @@ export default function CertificationsPage() {
               transition={{ duration: 0.6, delay: 0.2 }}
               style={{ x: mousePosition.x * 10, y: mousePosition.y * 10 }}
             >
-              Certifications & Accreditations
+              Certifications, Accreditations & Awards
             </motion.h1>
             <motion.p
               className="text-xl text-gray-300"

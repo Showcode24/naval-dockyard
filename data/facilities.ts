@@ -29,7 +29,7 @@ export const facilitiesData = {
         "Our primary dry docking facility, designed to accommodate large vessels up to 180 meters in length. Ideal for naval destroyers, merchant tankers and container ships, this dock ensures operational efficiency and safety.",
       image: "/images/img/dry-docking-2.webp",
       features: [
-        "Computer-controlled pumping system for accurate docking.",
+        "Electrically controlled pumping system for accurate docking.",
         "Modern hull cleaning and surface preparation equipment.",
         "Full overhead crane coverage for heavy component handling.",
         "Integrated environmental containment and filtration systems.",
@@ -125,7 +125,7 @@ export const facilitiesData = {
       ],
     },
     {
-      title: "Ship’s Design Centre",
+      title: "Ship Design Centre",
       description:
         "A modern ship design centre using Modern CAD tools such as Autoship and AutoCAD 3D, with high-performance systems and expert designers.",
       image: "/images/facilities/shid-design-facility.JPG",
