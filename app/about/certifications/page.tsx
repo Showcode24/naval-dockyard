@@ -73,7 +73,7 @@ export default function CertificationsPage() {
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-3xl">
             <motion.h1
-              className="text-4xl md:text-5xl font-bold mb-6"
+              className="text-4xl md:text-5xl font-bold mb-6 text-black"
               initial={{ opacity: 0, y: -20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.2 }}
@@ -82,7 +82,7 @@ export default function CertificationsPage() {
               Certifications, Accreditations & Awards
             </motion.h1>
             <motion.p
-              className="text-xl text-gray-300"
+              className="text-xl text-gray-500"
               initial={{ opacity: 0, y: -20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.4 }}
@@ -129,14 +129,14 @@ export default function CertificationsPage() {
                   <div className="p-6 md:p-8">
                     <div className="flex items-start justify-between mb-6">
                       <div className="flex items-center">
-                        <div className="relative h-16 w-32 mr-4">
+                        {/* <div className="relative h-16 w-32 mr-4">
                           <Image
                             src={certificationsData.certifications[selectedCertification].logo || "/placeholder.svg"}
                             alt={certificationsData.certifications[selectedCertification].name}
                             fill
                             className="object-contain"
                           />
-                        </div>
+                        </div> */}
                         <div>
                           <h3 className="text-2xl font-bold">
                             {certificationsData.certifications[selectedCertification].name}
@@ -237,7 +237,7 @@ export default function CertificationsPage() {
               >
                 <div className="p-6">
                   <div className="flex items-center justify-between mb-4">
-                    <motion.div
+                    {/* <motion.div
                       className="relative h-16 w-32"
                       whileHover={{ scale: 1.1 }}
                       transition={{ duration: 0.3 }}
@@ -248,7 +248,7 @@ export default function CertificationsPage() {
                         fill
                         className="object-contain"
                       />
-                    </motion.div>
+                    </motion.div> */}
 
                   </div>
                   <motion.h3

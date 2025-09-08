@@ -83,7 +83,7 @@ export const facilitiesData = {
     {
       title: "Electrical Workshop",
       description:
-        "This workshop provides high-quality services including electric motor and alternator rewinding, electrical installations. Staffed with skilled technicians, it handles diagnostics and precision repairs efficiently.",
+        "This workshop provides high-quality services including electric motor and alternator rewinding, electrical installations.",
       image: "/images/img/electrical-repair.jpg",
       features: [
         "Electric motor and alternator rewinding up to 1000kW.",
@@ -95,6 +95,27 @@ export const facilitiesData = {
         "Service Type: Installation, Repair, Diagnosis",
       ],
     },
+    {
+  "title": "Arsenal Workshop",
+  "description": "This workshop is designed for the testing, diagnosis, and repair of naval guns, electronic warfare systems, communication equipment for the Navy.",
+  "image": "",
+  "features": [
+    "Electronic Component Store",
+    "Communication Equipment Repair",
+    "Radar and Electronic Warfare Area",
+    "Gyro and Log Maintenance",
+    "Fire Control System Section",
+    "Calibration Laboratory",
+    "Mechanical Storage Area",
+    "Hydro Acoustic & Special System Testing"
+  ],
+  "specs": [
+    "Library: Archives 1,111 books and 93 vital technical drawings",
+    "Status: Renovation complete; equipping and manning pending",
+    "Capability Gap: Requires modern test equipment and trained personnel for current systems",
+    "Calibration: Aims to provide certified warranties upon setup"
+  ]
+},
     {
       title: "Foundry",
       description:
