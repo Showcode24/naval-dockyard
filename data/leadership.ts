@@ -50,13 +50,13 @@ export const leadershipData = {
         "The General Manager Finance provides strategic oversight of all financial operations and ensures fiscal discipline across departments. The General Manager’s financial acumen and commitment to transparency support the dockyard’s long-term sustainability and growth.",
       image: "/images/executives/finance (2).png",
     },
-    {
-      name: "Captain MT Abdullahi",
-      position: "General Manager Special Projects",
-      bio:
-        "The General Manager Special Projects oversees the execution of high-impact initiatives and specialized programs critical to the dockyard’s strategic development. The General Manager’s leadership and project management skills drive innovation and ensure the successful delivery of complex naval undertakings.",
-      image: "/images/executives/gm-special-services-02.png",
-    },
+    // {
+    //   name: "Captain MT Abdullahi",
+    //   position: "General Manager Special Projects",
+    //   bio:
+    //     "The General Manager Special Projects oversees the execution of high-impact initiatives and specialized programs critical to the dockyard’s strategic development. The General Manager’s leadership and project management skills drive innovation and ensure the successful delivery of complex naval undertakings.",
+    //   image: "/images/executives/gm-special-services-02.png",
+    // },
     {
       name: "Captain CO Obute",
       position:
