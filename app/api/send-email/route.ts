@@ -33,7 +33,7 @@ export async function POST(req: NextRequest) {
         vesselType: vesselType || "N/A",
         vesselLocation: vesselLocation || "N/A",
         projectTimeline: projectTimeline || "N/A",
-      }),
+      })
     );
 
     const userEmailInfo = await resend.emails.send({
