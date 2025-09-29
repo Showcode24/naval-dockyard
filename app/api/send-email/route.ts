@@ -18,20 +18,22 @@ export async function POST(req: NextRequest) {
       company,
       serviceType,
       vesselType,
+      vesselLocation,
       projectTimeline,
       message,
       tabType,
     } = body;
 
-    // Send confirmation email to the user
+    // Send confirmation email to the user with ALL required props
     const userEmailHtml = await render(
       ConfirmationEmail({
         name,
         tabType,
         serviceType: serviceType || "N/A",
         vesselType: vesselType || "N/A",
+        vesselLocation: vesselLocation || "N/A",
         projectTimeline: projectTimeline || "N/A",
-      }),
+      })
     );
 
     const userEmailInfo = await resend.emails.send({
@@ -58,6 +60,7 @@ export async function POST(req: NextRequest) {
         company,
         serviceType: serviceType || "N/A",
         vesselType: vesselType || "N/A",
+        vesselLocation: vesselLocation || "N/A",
         projectTimeline: projectTimeline || "N/A",
         message,
         tabType,
@@ -84,7 +87,8 @@ export async function POST(req: NextRequest) {
       adminEmailId: adminEmailInfo.data?.id,
     });
   } catch (error) {
-    return NextResponse.json({ error });
+    console.error("Error in email API:", error);
+    return NextResponse.json({ error: error.message || "Unknown error" });
   }
 }
 

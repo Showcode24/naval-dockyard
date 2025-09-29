@@ -17,65 +17,109 @@ const sortByNewestDate = (a: Article, b: Article): number =>
 // All articles in one array
 const allArticles: Article[] = [
   {
-  title: "Naval Dockyard Limited Completes Dry Docking of BNS ZOU and BNS OUEME",
-  slug: "bns-zou-oueme-drydocking",
-  excerpt:
-    "On November 15, 2025, Naval Dockyard Limited successfully dry docked BNS ZOU and BNS OUEME while simultaneously undocking BNS MBK—all within just two days.",
-  content:
-    "November 15, 2025, marked another milestone for Naval Dockyard Limited as the facility successfully dry docked the Benin Navy Ships (BNS) ZOU and BNS OUEME, while simultaneously undocking BNS MBK—all accomplished within an impressive two-day period.\n\nThe flawless execution of these synchronized operations showcased Naval Dockyard Limited’s exceptional engineering capacity, meticulous planning, and adherence to the highest global naval standards. This achievement highlighted the dedication, expertise, and teamwork of the Dockyard’s skilled workforce, further reinforcing its reputation for technical precision and operational excellence.\n\nBy delivering efficient and high-quality results within a limited timeframe, the Dockyard once again demonstrated its unwavering commitment to supporting the Benin Navy’s operational readiness in line with its transformation agenda. The trust continually placed in Naval Dockyard Limited by the Benin Navy underscores a strong alliance built on reliability, performance, and shared objectives.\n\nThis accomplishment further cements Naval Dockyard Limited’s standing as a hub of naval engineering, maintenance, and innovation—setting new benchmarks in maritime excellence and pushing the boundaries of what can be achieved in modern naval operations.",
-  image:
-    "/images/bns-zou-oueme/bns-01.JPG",
-  additionalImages: [
-    "/images/bns-zou-oueme/bns-02.JPG",
-    "/images/bns-zou-oueme/bns-03.JPG",
-    "/images/bns-zou-oueme/bns-04.JPG",
-    "/images/bns-zou-oueme/bns-05.JPG",
-    "/images/bns-zou-oueme/bns-07.JPG",
-  ],
-  date: "November 15, 2025",
-  author: "Info",
-  category: "Maritime"
-},
+    title:
+      "Naval Dockyard Limited Completes Dry Docking of BNS ZOU and BNS OUEME",
+    slug: "bns-zou-oueme-drydocking",
+    excerpt:
+      "On November 15, 2025, Naval Dockyard Limited successfully dry docked BNS ZOU and BNS OUEME while simultaneously undocking BNS MBK—all within just two days.",
+    content:
+      "November 15, 2025, marked another milestone for Naval Dockyard Limited as the facility successfully dry docked the Benin Navy Ships (BNS) ZOU and BNS OUEME, while simultaneously undocking BNS MBK—all accomplished within an impressive two-day period.\n\nThe flawless execution of these synchronized operations showcased Naval Dockyard Limited’s exceptional engineering capacity, meticulous planning, and adherence to the highest global naval standards. This achievement highlighted the dedication, expertise, and teamwork of the Dockyard’s skilled workforce, further reinforcing its reputation for technical precision and operational excellence.\n\nBy delivering efficient and high-quality results within a limited timeframe, the Dockyard once again demonstrated its unwavering commitment to supporting the Benin Navy’s operational readiness in line with its transformation agenda. The trust continually placed in Naval Dockyard Limited by the Benin Navy underscores a strong alliance built on reliability, performance, and shared objectives.\n\nThis accomplishment further cements Naval Dockyard Limited’s standing as a hub of naval engineering, maintenance, and innovation—setting new benchmarks in maritime excellence and pushing the boundaries of what can be achieved in modern naval operations.",
+    image: "/images/bns-zou-oueme/bns-01.JPG",
+    additionalImages: [
+      "/images/bns-zou-oueme/bns-02.JPG",
+      "/images/bns-zou-oueme/bns-03.JPG",
+      "/images/bns-zou-oueme/bns-04.JPG",
+      "/images/bns-zou-oueme/bns-05.JPG",
+      "/images/bns-zou-oueme/bns-07.JPG",
+    ],
+    date: "November 15, 2025",
+    author: "Info",
+    category: "Maritime",
+  },
 
   {
-  title: "Naval Dockyard Limited Successfully Undocks BNS MBK",
-  slug: "bns-mbk-undocking",
-  excerpt:
-    "On November 15, 2025, Naval Dockyard Limited successfully undocked the Benin Navy Ship (BNS) MBK while simultaneously dry docking two other vessels from the Benin Navy.",
-  content:
-    "On Saturday, 15 November 2025, Naval Dockyard Limited achieved another milestone in naval engineering with the successful undocking of the Benin Navy Ship (BNS) MBK. The operation was executed flawlessly while simultaneously dry docking two additional ships from the Benin Navy.\n\nThis achievement reflects the dedication, expertise, and teamwork of Naval Dockyard Limited’s highly skilled workforce. By delivering efficient and high-quality results, the yard reinforced its unwavering commitment to supporting the Benin Navy’s operational readiness and advancing the transformation agenda of the Navy.\n\nThe seamless execution of the undocking and dry docking operations stands as a testament to the Dockyard’s capacity to deliver complex maritime projects, further strengthening regional naval capabilities and maritime excellence.",
-  image:
-    "/images/bns-mbk/bns-mbk-01.jpg",
-  additionalImages: [
-    "/images/bns-mbk/bns-mbk-02.jpg",
-    "/images/bns-mbk/bns-mbk-03.jpg",
-    "/images/bns-mbk/bns-mbk-04.jpg",
-    "/images/bns-mbk/bns-mbk-05.jpg",
-    "/images/bns-mbk/bns-mbk-06.jpg",
-    "/images/bns-mbk/bns-mbk-07.jpg",
-  ],
-  date: "November 15, 2025",
-  author: "Info",
-  category: "Maritime"
-},
+    title: "Naval Dockyard Limited Successfully Undocks BNS MBK",
+    slug: "bns-mbk-undocking",
+    excerpt:
+      "On November 15, 2025, Naval Dockyard Limited successfully undocked the Benin Navy Ship (BNS) MBK while simultaneously dry docking two other vessels from the Benin Navy.",
+    content:
+      "On Saturday, 15 November 2025, Naval Dockyard Limited achieved another milestone in naval engineering with the successful undocking of the Benin Navy Ship (BNS) MBK. The operation was executed flawlessly while simultaneously dry docking two additional ships from the Benin Navy.\n\nThis achievement reflects the dedication, expertise, and teamwork of Naval Dockyard Limited’s highly skilled workforce. By delivering efficient and high-quality results, the yard reinforced its unwavering commitment to supporting the Benin Navy’s operational readiness and advancing the transformation agenda of the Navy.\n\nThe seamless execution of the undocking and dry docking operations stands as a testament to the Dockyard’s capacity to deliver complex maritime projects, further strengthening regional naval capabilities and maritime excellence.",
+    image: "/images/bns-mbk/bns-mbk-01.jpg",
+    additionalImages: [
+      "/images/bns-mbk/bns-mbk-02.jpg",
+      "/images/bns-mbk/bns-mbk-03.jpg",
+      "/images/bns-mbk/bns-mbk-04.jpg",
+      "/images/bns-mbk/bns-mbk-05.jpg",
+      "/images/bns-mbk/bns-mbk-06.jpg",
+      "/images/bns-mbk/bns-mbk-07.jpg",
+    ],
+    date: "November 15, 2025",
+    author: "Info",
+    category: "Maritime",
+  },
+  {
+    title:
+      "Nigeria Hosts 2025 African Chiefs of Defense Conference Showcasing Naval Dockyard Achievements",
+    slug: "2025-african-chiefs-of-defense-conference",
+    excerpt:
+      "From August 25th to 27th, Abuja became the epicenter of African defense collaboration, with Nigeria's Naval Dockyard Limited making a bold statement by showcasing its homegrown shipbuilding capabilities.",
+    content:
+      "From August 25th to 27th, 2025, Abuja was the epicenter of African defense collaboration, hosting the crucial African Chiefs of Defense Conference (ACHOD). This vital forum brought together the continent's top military leaders with a dual mission: confronting complex transnational security threats that spill over borders, and empowering nations to address and solve their own domestic security issues.\n\nA defining highlight of the event was the impressive exhibition by Nigeria's Naval Dockyard Limited (NDL). They seized the stage to showcase formidable engineering prowess and state-of-the-art facilities. The centerpiece of their display were detailed models of three iconic vessels: NNS ANDONI, NNS KARADUWA, and NNS ORJI. The significance of this showcase lies in the fact that these ships were entirely designed, built, and finished in-country by NDL. The announcement of upcoming Seaward Defense Boats IV and V further reinforced this achievement, underscoring NDL's complete end-to-end capabilities.\n\nThis demonstration represents more than a national milestone—it signifies a leap toward regional ownership, self-reliance, and meaningful cooperation. By fostering homegrown expertise, ACHOD advances the cause of stability and collective defense across Africa. NDL's participation also highlighted its tangible contribution to the Blue Economy project and overall national security, proving that safeguarding Nigeria's maritime domain is crucial for national growth and prosperity.",
+    image: "/images/news/exhibition_01.jpg",
+    additionalImages: [
+      "/images/news/exhibition_02.jpg",
+      "/images/news/exhibition_03.jpg",
+      "/images/news/exhibition_04.jpg",
+      "/images/news/exhibition_05.jpg",
+      "/images/news/exhibition_06.jpg",
+      "/images/news/exhibition_07.jpg",
+      "/images/news/exhibition_08.jpg",
+    ],
+    date: "August 25, 2025",
+    author: "Info",
+    category: "Defense",
+  },
+  {
+    title: "Naval Dockyard Limited Successfully Undocks Two Merchant Vessels",
+    slug: "ndl-undocks-two-merchant-vessels",
+    excerpt:
+      "On September 3, 2025, Naval Dockyard Limited flawlessly undocked the MV Ajemisan and MV United Trader (renamed Fiyobo), marking the successful completion of extensive repairs and maintenance.",
+    content:
+      "On Wednesday, September 3, 2025, Naval Dockyard Limited carried out a flawless simultaneous undocking operation for two merchant vessels, the MV Ajemisan and the MV United Trader (now renamed Fiyobo). This milestone marked the successful completion of extensive repairs and comprehensive maintenance for both ships.\n\nThe transformations included a complete interior overhaul, meticulous engine servicing and repairs, and thorough hull cleaning and repainting. The entire procedure was executed with impeccable precision and expert coordination, without error.\n\nThis seamless undocking serves as a powerful testament to NDL's growing expertise and capacity in marine engineering. It underscores NDL’s vital role in supporting the maritime industry and ensuring vessels are returned to service in pristine and optimal condition.",
+    image: "/images/news/undocking-01.jpeg",
+    additionalImages: [
+      "/images/news/undocking-02.jpeg",
+      "/images/news/undocking-03.jpeg",
+      "/images/news/undocking-04.jpeg",
+      "/images/news/undocking-05.jpeg",
+      "/images/news/undocking-06.jpeg",
+      "/images/news/undocking-07.jpeg",
+      "/images/news/undocking-08.jpeg",
+      "/images/news/undocking-09.jpeg",
+      "/images/news/undocking-10.jpeg",
+    ],
+    date: "September 3, 2025",
+    author: "Info",
+    category: "Marine Engineering",
+  },
 
   {
-  title: "Compass Survey Limited Launches Cutting-Edge Remote-Controlled Survey Boat",
-  slug: "compass-survey-boat-launch",
-  excerpt:
-    "Compass Survey, with the support of Naval Dockyard Limited, successfully launched a state-of-the-art remote-controlled survey boat on Friday, 11 July 2025.",
-  content:
-    "On Friday, 11 July 2025, in a significant stride toward maritime innovation, Compass Survey Limited, with the support of Naval Dockyard Limited, successfully launched a state-of-the-art remote-controlled survey boat. The advanced vessel, equipped with high-precision sensors and autonomous navigation systems, is designed to enhance underwater data collection, hydrographic surveying, and ocean floor mapping.\n\nCapable of operating in challenging marine environments, the vessel will support naval operations, environmental research, and coastal security efforts aimed at boosting maritime activities. Senior naval officials and engineers attended the launch ceremony, praising the project as a leap forward in marine technology.\n\nThe boat’s deployment is expected to revolutionize surveying missions while significantly reducing risks to personnel. This milestone underscores the commitment of Compass Survey, the Nigerian Navy, the National Hydrography Agency, and Naval Dockyard Limited to integrating smart solutions for maritime excellence. The successful launch marks a new era in autonomous marine exploration and data-driven decision-making.",
-  image:
-    "/images/news/visit-001.JPG",
-  additionalImages: [
-    "/images/news/visit-002.JPG",
-    "/images/news/visit-003.JPG",
-  ],
-  date: "July 11, 2025",
-  author: "Info",
-  category: "Technology"
-},
+    title:
+      "Compass Survey Limited Launches Cutting-Edge Remote-Controlled Survey Boat",
+    slug: "compass-survey-boat-launch",
+    excerpt:
+      "Compass Survey, with the support of Naval Dockyard Limited, successfully launched a state-of-the-art remote-controlled survey boat on Friday, 11 July 2025.",
+    content:
+      "On Friday, 11 July 2025, in a significant stride toward maritime innovation, Compass Survey Limited, with the support of Naval Dockyard Limited, successfully launched a state-of-the-art remote-controlled survey boat. The advanced vessel, equipped with high-precision sensors and autonomous navigation systems, is designed to enhance underwater data collection, hydrographic surveying, and ocean floor mapping.\n\nCapable of operating in challenging marine environments, the vessel will support naval operations, environmental research, and coastal security efforts aimed at boosting maritime activities. Senior naval officials and engineers attended the launch ceremony, praising the project as a leap forward in marine technology.\n\nThe boat’s deployment is expected to revolutionize surveying missions while significantly reducing risks to personnel. This milestone underscores the commitment of Compass Survey, the Nigerian Navy, the National Hydrography Agency, and Naval Dockyard Limited to integrating smart solutions for maritime excellence. The successful launch marks a new era in autonomous marine exploration and data-driven decision-making.",
+    image: "/images/news/visit-001.JPG",
+    additionalImages: [
+      "/images/news/visit-002.JPG",
+      "/images/news/visit-003.JPG",
+    ],
+    date: "July 11, 2025",
+    author: "Info",
+    category: "Technology",
+  },
 
   {
     title:

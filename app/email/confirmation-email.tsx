@@ -4,13 +4,11 @@ import {
   Head,
   Heading,
   Html,
-  Img,
   Link,
   Preview,
   Section,
   Text,
   Hr,
-  Button,
 } from "@react-email/components";
 import { Tailwind } from "@react-email/tailwind";
 
@@ -64,105 +62,126 @@ export default function ConfirmationEmail({
       <Tailwind>
         <Body className="bg-gray-100 font-sans">
           <Container className="mx-auto p-4 max-w-[600px]">
-            <Section className="bg-white rounded-lg overflow-hidden shadow-lg">
-              {/* Header with Logo */}
-              <Section className="bg-blue-900 p-8 text-center">
-                <Img
-                  src="/images/logo/dockyard-logo-2.png"
-                  alt="Naval Dockyard Logo"
-                  width="200"
-                  height="60"
-                  className="mx-auto"
-                />
-              </Section>
+            <Section className="bg-white rounded-lg overflow-hidden shadow-lg p-8">
+              {/* Header - Simplified, no logo */}
+              <Heading className="text-xl font-bold text-gray-800 mb-4">
+                Thank You for Contacting Naval Dockyard, {name}!
+              </Heading>
 
-              {/* Main content */}
-              <Section className="px-8 py-10 bg-white">
-                <Heading className="text-2xl font-bold text-gray-800 mb-4">
-                  Thank You for Contacting Us, {name}!
+              <Text className="text-gray-700 mb-6">
+                We have received your {getSubject().toLowerCase()} and our team
+                is reviewing your submission. We appreciate your interest in
+                Naval Dockyard's services and will get back to you within{" "}
+                {getResponseTime()}.
+              </Text>
+
+              {/* Contact Information Section - Same structure as admin email */}
+              <Section className="bg-gray-50 rounded-lg p-6 mb-6">
+                <Heading className="text-lg font-semibold text-gray-800 mb-4">
+                  Contact Information
                 </Heading>
 
-                <Text className="text-gray-700 mb-6">
-                  We have received your {getSubject().toLowerCase()} and our
-                  team is reviewing your submission. We appreciate your interest
-                  in Naval Dockyard's services and will get back to you within{" "}
-                  {getResponseTime()}.
-                </Text>
-
-                {tabType === "quote" && (
-                  <Section className="bg-gray-50 rounded-lg p-6 mb-6">
-                    <Heading className="text-lg font-semibold text-gray-800 mb-3">
-                      Request Summary
-                    </Heading>
-                    <Section className="mb-4">
-                      <Text className="text-sm text-gray-500 mb-1">
-                        Service Type:
-                      </Text>
-                      <Text className="text-gray-700 font-medium">
-                        {serviceType}
-                      </Text>
-                    </Section>
-                    <Section className="mb-4">
-                      <Text className="text-sm text-gray-500 mb-1">
-                        Vessel Type:
-                      </Text>
-                      <Text className="text-gray-700 font-medium">
-                        {vesselType}
-                      </Text>
-                    </Section>
-                    <Section className="mb-3">
-                      <Text className="text-sm text-gray-500 mb-1">
-                        Vessel Location:
-                      </Text>
-                      <Text className="text-gray-700 font-medium">
-                        {vesselLocation}
-                      </Text>
-                    </Section>
-                    <Section>
-                      <Text className="text-sm text-gray-500 mb-1">
-                        Project Timeline:
-                      </Text>
-                      <Text className="text-gray-700 font-medium">
-                        {projectTimeline}
-                      </Text>
-                    </Section>
-                  </Section>
-                )}
-
-                <Text className="text-gray-700 mb-6">
-                  If you have any urgent questions or need to provide additional
-                  information, please don't hesitate to contact us directly:
-                </Text>
-
-                <Section className="mb-6">
-                  <Text className="text-gray-700 mb-2">
-                    <strong>Phone:</strong> +234 913 9381 685
-                  </Text>
-                  <Text className="text-gray-700">
-                    <strong>Email:</strong> service@navaldockyard.com
+                <Section className="mb-3">
+                  <Text className="text-sm text-gray-500 mb-1">Phone:</Text>
+                  <Text className="text-gray-700 font-medium">
+                    +234 913 9381 685
                   </Text>
                 </Section>
 
-                <Hr className="border-gray-200 my-6" />
+                <Section className="mb-3">
+                  <Text className="text-sm text-gray-500 mb-1">Email:</Text>
+                  <Text className="text-gray-700 font-medium">
+                    info@navaldockyardltd.com
+                  </Text>
+                </Section>
 
-                <Section className="text-center">
-                  <Button
-                    href="https://www.navaldockyardltd.org/services"
-                    className="bg-blue-700 text-white font-bold px-6 py-3 rounded-md"
-                  >
-                    Explore Our Services
-                  </Button>
+                <Section className="mb-3">
+                  <Text className="text-sm text-gray-500 mb-1">Address:</Text>
+                  <Text className="text-gray-700 font-medium">
+                    Ahmadu Bello Way, Victoria Island, Lagos, Nigeria
+                  </Text>
                 </Section>
               </Section>
 
-              {/* Footer */}
-              <Section className="px-8 py-6 bg-gray-50 text-center text-sm text-gray-600">
-                <Text>
+              {/* Request Summary - Only for quotes, same structure as admin */}
+              {tabType === "quote" && (
+                <Section className="bg-gray-50 rounded-lg p-6 mb-6">
+                  <Heading className="text-lg font-semibold text-gray-800 mb-4">
+                    Your Request Summary
+                  </Heading>
+
+                  <Section className="mb-3">
+                    <Text className="text-sm text-gray-500 mb-1">
+                      Service Type:
+                    </Text>
+                    <Text className="text-gray-700 font-medium">
+                      {serviceType}
+                    </Text>
+                  </Section>
+
+                  <Section className="mb-3">
+                    <Text className="text-sm text-gray-500 mb-1">
+                      Vessel Type:
+                    </Text>
+                    <Text className="text-gray-700 font-medium">
+                      {vesselType}
+                    </Text>
+                  </Section>
+
+                  <Section className="mb-3">
+                    <Text className="text-sm text-gray-500 mb-1">
+                      Vessel Location:
+                    </Text>
+                    <Text className="text-gray-700 font-medium">
+                      {vesselLocation}
+                    </Text>
+                  </Section>
+
+                  <Section className="mb-3">
+                    <Text className="text-sm text-gray-500 mb-1">
+                      Project Timeline:
+                    </Text>
+                    <Text className="text-gray-700 font-medium">
+                      {projectTimeline}
+                    </Text>
+                  </Section>
+                </Section>
+              )}
+
+              {/* Next Steps Section */}
+              <Section className="bg-gray-50 rounded-lg p-6 mb-6">
+                <Heading className="text-lg font-semibold text-gray-800 mb-3">
+                  What Happens Next?
+                </Heading>
+                <Text className="text-gray-700">
+                  Our team will review your {getSubject().toLowerCase()} and get
+                  back to you within {getResponseTime()}. If you have any urgent
+                  questions or need to provide additional information, please
+                  don't hesitate to contact us directly using the information
+                  above.
+                </Text>
+              </Section>
+
+              <Hr className="border-gray-200 my-6" />
+
+              {/* Footer - Simplified links */}
+              <Section className="text-center">
+                <Text className="text-gray-700 mb-4">
+                  Visit our website:{" "}
+                  <Link
+                    href="https://www.navaldockyardltd.org"
+                    className="text-blue-600 hover:underline"
+                  >
+                    www.navaldockyardltd.org
+                  </Link>
+                </Text>
+
+                <Text className="text-sm text-gray-500">
                   © {new Date().getFullYear()} Naval Dockyard Limited. All
                   rights reserved.
                 </Text>
-                <Text>Ahmadu Bello Way, Victoria Island, Lagos, Nigeria</Text>
-                <Text className="mt-4">
+
+                <Text className="text-sm text-gray-500 mt-2">
                   <Link
                     href="https://navaldockyard.com/privacy"
                     className="text-blue-600 hover:underline"
@@ -178,6 +197,10 @@ export default function ConfirmationEmail({
                   </Link>
                 </Text>
               </Section>
+
+              <Text className="text-sm text-gray-500 italic mt-6">
+                This is an automated confirmation from Naval Dockyard Limited.
+              </Text>
             </Section>
           </Container>
         </Body>
