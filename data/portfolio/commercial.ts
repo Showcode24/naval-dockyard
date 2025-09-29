@@ -7,7 +7,7 @@ export const commercialProjectsData = {
       id: "com-001",
       title: "Docking and Repair of Luxury Yacht MV APARNA",
       description:
-        "The Naval Dockyard Limited recently docked the Luxury Yacht MV APARNA for routine preservative maintenance. The successful operation underscores the Yard's ability to seamlessly manage a range of vessel types—from naval and merchant ships to luxury yachts—while maintaining quality, speed and cost efficiency. This feat reflects the Dockyard's reputation as a leader in ship construction, repairs and engineering support within the maritime sector.",
+        "The Naval Dockyard Limited docked the Luxury Yacht MV APARNA for routine preservative maintenance. The successful operation underscores the Yard's ability to seamlessly manage a range of vessel types—from naval and merchant ships to luxury yachts—while maintaining quality, speed and cost efficiency. This feat reflects the Dockyard's reputation as a leader in ship construction, repairs and engineering support within the maritime sector.",
       image: "/images/commercial/mv-aparna/mv-aparna-01.jpg",
       vesselType: "passenger",
       services: [
@@ -35,7 +35,7 @@ export const commercialProjectsData = {
       id: "com-002",
       title: "Undocking of MV BLACK PEARL",
       description:
-        "Naval Dockyard Limited docked and repaired the MV BLACK PEARL, with over 8,000 Gross Tonnage, in its 10,000-Ton Main Graving Dock. The Yard executed extensive preservation and restorative maintenance including hull sandblasting and painting, shaft/rudder bearing replacement, ultrasonic testing and steel/anode renewal. These efforts enhanced the vessels' operational readiness and contributed to maritime safety in the Gulf of Guinea.",
+        "Naval Dockyard Limited docked and repaired MV BLACK PEARL, with over 8,000 Gross Tonnage, in its 10,000-Ton Main Graving Dock. The Yard executed extensive preservation and restorative maintenance including hull sandblasting and painting, shaft/rudder bearing replacement, ultrasonic testing and steel/anode renewal. These efforts enhanced the vessels' operational readiness and contributed to maritime safety in the Gulf of Guinea.",
       image: "/images/commercial/mv-black-pearl/mv-black-pearl-01.jpg",
       vesselType: "cargo",
       services: [

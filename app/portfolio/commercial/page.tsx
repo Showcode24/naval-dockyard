@@ -217,7 +217,7 @@ function ProjectCard({ project }) {
       </div>
       <div className="p-6 flex-grow flex flex-col">
         <h3 className="text-xl font-bold mb-2">{project.title}</h3>
-        <p className="text-sm text-muted-foreground mb-4 flex-grow">{project.description}</p>
+        <p className="text-sm text-muted-foreground mb-4 flex-grow text-justify">{project.description}</p>
         <div className="flex flex-wrap gap-2 mb-4">
           {project.services.map((service, index) => (
             <span key={index} className="bg-muted px-2 py-1 rounded-full text-xs">
