@@ -17,13 +17,119 @@ const sortByNewestDate = (a: Article, b: Article): number =>
 // All articles in one array
 const allArticles: Article[] = [
   {
+title:
+"Naval Dockyard Limited Showcases Engineering Prowess at African Chiefs of Defense Conference",
+slug: "ndl-achod-2025-showcase",
+excerpt:
+"From August 25–27, 2025, Naval Dockyard Limited made a powerful statement at the African Chiefs of Defense Conference in Abuja, showcasing its homegrown shipbuilding capabilities and unveiling future projects.",
+content:
+"From August 25th to 27th, 2025, Abuja became the epicenter of African defense collaboration as it hosted the African Chiefs of Defense Conference (ACHOD). This vital forum brought together the continent’s top military leaders with a dual mission: confronting complex transnational security threats and empowering nations to effectively address their domestic security challenges.\n\nA defining highlight of the event was the impressive exhibition by Nigeria’s Naval Dockyard Limited (NDL). Taking center stage, NDL showcased its formidable engineering prowess and state-of-the-art facilities, making a powerful statement of national capability. The centerpiece of the display featured detailed models of three iconic vessels—NNS ANDONI, NNS KARADUWA, and NNS OJI. These vessels carry profound significance as they were entirely designed, built, and completed in-country by NDL.\n\nThe announcement of the upcoming Seaward Defense Boats IV and V further cemented NDL’s reputation for complete end-to-end naval engineering capability. More than a national milestone, this demonstration signified a major leap toward regional ownership, self-reliance, and enhanced cooperation in maritime security.\n\nBy fostering homegrown expertise, ACHOD 2025 advanced the cause of stability and collective defense across Africa. Naval Dockyard Limited’s participation also underscored its tangible contribution to Nigeria’s Blue Economy project and national security, reaffirming that safeguarding the nation’s maritime domain remains critical to driving growth and prosperity.",
+image: "/images/ndl-achod-2025/achod-01.JPG",
+additionalImages: [
+"/images/ndl-achod-2025/achod-02.JPG",
+"/images/ndl-achod-2025/achod-03.JPG",
+"/images/ndl-achod-2025/achod-04.JPG",
+"/images/ndl-achod-2025/achod-05.JPG"
+],
+date: "August 27, 2025",
+author: "Info",
+category: "Maritime",
+},
+
+  {
+title:
+"Naval Dockyard Limited Successfully Undocks MV Ajemisan and MV United Trader",
+slug: "mv-ajemisan-united-trader-undocking",
+excerpt:
+"On September 3, 2025, Naval Dockyard Limited flawlessly undocked MV Ajemisan and MV United Trader (now renamed Fiyoubo) following extensive repairs and maintenance.",
+content:
+"On Wednesday, September 3, 2025, Naval Dockyard Limited (NDL) carried out the simultaneous undocking of two merchant vessels—the MV Ajemisan and the MV United Trader (now renamed Fiyoubo). This event marked the successful completion of extensive repairs and comprehensive maintenance for both ships.\n\nThe scope of work included a complete interior overhaul, meticulous engine servicing and repairs, and thorough hull cleaning and repainting, among other critical tasks. These transformations restored the vessels to pristine condition, ensuring they returned to service in peak operational state.\n\nThe entire procedure was executed with impeccable precision, expert coordination, and zero errors—demonstrating NDL’s growing expertise and capacity in marine engineering. This achievement underscores Naval Dockyard Limited’s vital role in supporting the maritime industry and reinforces its reputation as a hub for technical excellence and operational reliability.",
+image: "/images/mv-ajemisan-unitedtrader/undocking-01.JPG",
+additionalImages: [
+"/images/mv-ajemisan-unitedtrader/undocking-02.JPG",
+"/images/mv-ajemisan-unitedtrader/undocking-03.JPG",
+"/images/mv-ajemisan-unitedtrader/undocking-04.JPG",
+"/images/mv-ajemisan-unitedtrader/undocking-05.JPG"
+],
+date: "September 3, 2025",
+author: "Info",
+category: "Maritime",
+},
+
+  {
+title:
+"ASNDL and Delegation Visit Republic of Benin Navy",
+slug: "asndl-benin-navy-visit",
+excerpt:
+"Rear Admiral IE Shehu, ASNDL, led a delegation to the Republic of Benin Navy, resulting in a landmark agreement for continuous maintenance of the Benin Navy fleet by Naval Dockyard Limited.",
+content:
+"Admiral Superintendent Naval Dockyard Limited (ASNDL), Rear Admiral IE Shehu, accompanied by a delegation of senior officers, conducted a significant visit to the Republic of Benin Navy in Cotonou. The delegation was warmly received by the Chief of Naval Staff of Benin, and after the observance of formal protocols, both parties engaged in substantive discussions.\n\nThe dialogue centered on the successful refit of Benin Navy Ships (BNS) previously undertaken by Naval Dockyard Limited (NDL), as well as vessels currently undergoing maintenance. The Beninese Chief of Naval Staff expressed profound satisfaction with NDL’s high-quality service, commending the Yard for restoring the operational readiness of his fleet.\n\nDiscussions concluded on a highly positive note with the signing of a landmark agreement for NDL to provide continuous maintenance support for the entire Benin Navy fleet. This milestone not only underscored the Dockyard’s reputation for excellence but also marked a significant step in strengthening bilateral defence cooperation between Nigeria and the Republic of Benin.\n\nThe visit, capped by contract signings, reinforced NDL’s role as a trusted partner in regional maritime security and a hub for naval engineering expertise in West Africa.",
+image: "/images/asndl-benin-visit/benin-01.JPG",
+additionalImages: [
+"/images/asndl-benin-visit/benin-02.JPG",
+"/images/asndl-benin-visit/benin-03.JPG",
+"/images/asndl-benin-visit/benin-04.JPG",
+"/images/asndl-benin-visit/benin-05.JPG"
+],
+date: "September 21, 2025",
+author: "Info",
+category: "Maritime",
+},
+
+  {
+title:
+"Nigerian Navy Route March at Naval Dockyard Limited",
+slug: "nigerian-navy-route-march-ndl",
+excerpt:
+"On September 20, 2025, Naval Dockyard Limited organized a Route March to reinforce fitness, discipline, and teamwork among its personnel.",
+content:
+"On Saturday, September 20, 2025, Naval Dockyard Limited (NDL) conducted a Route March for its personnel. The exercise underscored the Nigerian Navy’s core values of physical fitness, mental alertness, and discipline—all vital to achieving and sustaining operational readiness.\n\nThe Route March also fostered teamwork, camaraderie, and a strong sense of unity among officers and ratings, further strengthening the culture of discipline within the Dockyard. This demonstration of collective resolve reaffirmed NDL’s dedication to national security and its unwavering commitment to carrying out its responsibilities with professionalism and excellence.\n\nThrough such initiatives, Naval Dockyard Limited continues to prepare its workforce for the demands of naval operations, ensuring that both officers and ratings remain mission-ready at all times.",
+image: "/images/ndl-route-march/route-01.JPG",
+additionalImages: [
+"/images/ndl-route-march/route-02.JPG",
+"/images/ndl-route-march/route-03.JPG",
+"/images/ndl-route-march/route-04.JPG",
+"/images/ndl-route-march/route-05.JPG"
+],
+date: "September 20, 2025",
+author: "Info",
+category: "Maritime",
+},
+
+  {
+title:
+"Chief of Naval Staff Advanced Inspection Team Visits Naval Dockyard Limited",
+slug: "cns-ait-inspection-ndl",
+excerpt:
+"On September 23, 2025, the Chief of Naval Staff Advanced Inspection Team, led by Rear Admiral PS Anabrabra, conducted a comprehensive inspection of Naval Dockyard Limited.",
+content:
+"On September 23, 2025, the Chief of Naval Staff Advanced Inspection Team (CNS AIT), led by Rear Admiral PS Anabrabra, conducted an official visit to Naval Dockyard Limited (NDL). The delegation was formally received by the Yard’s General Managers and senior officers, followed by a briefing session with the Admiral Superintendent, Rear Admiral IE Shehu.\n\nA comprehensive facility tour was then carried out, covering critical units including the Ship Design Workshop, Heavy Duty Workshop, Arsenal, and the Galvanizing and Electroplating Workshop, before culminating at the Twin Docks. During the tour, the CNS AIT expressed considerable satisfaction with the state of the facilities, affirming that all inspected areas met the required standards and expectations.\n\nThe visit concluded at the NDL Gallery with the traditional signing of the visitor’s book, a souvenir presentation by the ASNDL, and a commemorative group photograph. This successful inspection reaffirmed Naval Dockyard Limited’s operational readiness, technical standards, and commitment to excellence in naval engineering and support services.",
+image: "/images/cns-ait-inspection/cns-01.JPG",
+additionalImages: [
+"/images/cns-ait-inspection/cns-02.JPG",
+"/images/cns-ait-inspection/cns-03.JPG",
+"/images/cns-ait-inspection/cns-04.JPG",
+"/images/cns-ait-inspection/cns-05.JPG",
+"/images/cns-ait-inspection/cns-06.JPG"
+],
+date: "September 23, 2025",
+author: "Info",
+category: "Maritime",
+},
+
+
+
+
+
+
+  {
     title:
       "Naval Dockyard Limited Completes Dry Docking of BNS ZOU and BNS OUEME",
     slug: "bns-zou-oueme-drydocking",
     excerpt:
-      "On November 15, 2025, Naval Dockyard Limited successfully dry docked BNS ZOU and BNS OUEME while simultaneously undocking BNS MBK—all within just two days.",
+      "On September 15, 2025, Naval Dockyard Limited successfully dry docked BNS ZOU and BNS OUEME while simultaneously undocking BNS MBK—all within just two days.",
     content:
-      "November 15, 2025, marked another milestone for Naval Dockyard Limited as the facility successfully dry docked the Benin Navy Ships (BNS) ZOU and BNS OUEME, while simultaneously undocking BNS MBK—all accomplished within an impressive two-day period.\n\nThe flawless execution of these synchronized operations showcased Naval Dockyard Limited’s exceptional engineering capacity, meticulous planning, and adherence to the highest global naval standards. This achievement highlighted the dedication, expertise, and teamwork of the Dockyard’s skilled workforce, further reinforcing its reputation for technical precision and operational excellence.\n\nBy delivering efficient and high-quality results within a limited timeframe, the Dockyard once again demonstrated its unwavering commitment to supporting the Benin Navy’s operational readiness in line with its transformation agenda. The trust continually placed in Naval Dockyard Limited by the Benin Navy underscores a strong alliance built on reliability, performance, and shared objectives.\n\nThis accomplishment further cements Naval Dockyard Limited’s standing as a hub of naval engineering, maintenance, and innovation—setting new benchmarks in maritime excellence and pushing the boundaries of what can be achieved in modern naval operations.",
+      "September 15, 2025, marked another milestone for Naval Dockyard Limited as the facility successfully dry docked the Benin Navy Ships (BNS) ZOU and BNS OUEME, while simultaneously undocking BNS MBK—all accomplished within an impressive two-day period.\n\nThe flawless execution of these synchronized operations showcased Naval Dockyard Limited’s exceptional engineering capacity, meticulous planning, and adherence to the highest global naval standards. This achievement highlighted the dedication, expertise, and teamwork of the Dockyard’s skilled workforce, further reinforcing its reputation for technical precision and operational excellence.\n\nBy delivering efficient and high-quality results within a limited timeframe, the Dockyard once again demonstrated its unwavering commitment to supporting the Benin Navy’s operational readiness in line with its transformation agenda. The trust continually placed in Naval Dockyard Limited by the Benin Navy underscores a strong alliance built on reliability, performance, and shared objectives.\n\nThis accomplishment further cements Naval Dockyard Limited’s standing as a hub of naval engineering, maintenance, and innovation—setting new benchmarks in maritime excellence and pushing the boundaries of what can be achieved in modern naval operations.",
     image: "/images/bns-zou-oueme/bns-01.JPG",
     additionalImages: [
       "/images/bns-zou-oueme/bns-02.JPG",
