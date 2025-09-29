@@ -17,15 +17,38 @@ export const motorRewindingData = {
     {
       image: "/images/motor/motor-03.jpg",
       title: "Hull Maintenance",
-      // subtitle: '"Professional Surface Treatment",
-      // description:
-      //   "Advanced hull cleaning, coating, and structural repair services using environmentally friendly methods",
+    },
+    {
+      image: "/images/electrical/electrical-image-01.jpeg",
+      title: "Hull Maintenance",
+    },
+    {
+      image: "/images/electrical/electrical-image-02.jpeg",
+      title: "Hull Maintenance",
+    },
+    {
+      image: "/images/electrical/electrical-image-03.jpeg",
+      title: "Hull Maintenance",
+    },
+    {
+      image: "/images/electrical/electrical-image-04.jpeg",
+      title: "Hull Maintenance",
+    },
+    {
+      image: "/images/electrical/electrical-image-05.jpeg",
+      title: "Hull Maintenance",
+    },
+    {
+      image: "/images/electrical/electrical-image-06.jpeg",
+      title: "Hull Maintenance",
+    },
+    {
+      image: "/images/electrical/electrical-image-07.jpeg",
+      title: "Hull Maintenance",
     },
   ],
-  overviewImage:
-    "/images/img/electrical-repair.jpg",
-  qualityImage:
-    "",
+  overviewImage: "/images/img/electrical-repair.jpg",
+  qualityImage: "",
   overview:
     "Our Electrical Motor Rewinding services provide comprehensive repair, maintenance and rewinding solutions for all types of electric motors. With specialized equipment and experienced technicians, we restore motors to optimal performance, extending their service life and improving operational efficiency.",
   keyFeatures: [
@@ -77,29 +100,29 @@ export const motorRewindingData = {
     },
   ],
   process: {
-steps: [
+    steps: [
       {
-      title: "Inspection & Diagnosis",
-      description:
-        "Comprehensive assessment to identify all electrical and mechanical issues affecting motor performance.",
-    },
-    {
-      title: "Disassembly & Documentation",
-      description:
-        "Careful disassembly with detailed documentation of all components and winding patterns.",
-    },
-    {
-      title: "Rewinding & Repair",
-      description:
-        "Precision rewinding using high-quality materials and repair of all damaged components.",
-    },
-    {
-      title: "Testing & Verification",
-      description:
-        "Rigorous testing to ensure the motor meets or exceeds original performance specifications.",
-    },
-],
-},
+        title: "Inspection & Diagnosis",
+        description:
+          "Comprehensive assessment to identify all electrical and mechanical issues affecting motor performance.",
+      },
+      {
+        title: "Disassembly & Documentation",
+        description:
+          "Careful disassembly with detailed documentation of all components and winding patterns.",
+      },
+      {
+        title: "Rewinding & Repair",
+        description:
+          "Precision rewinding using high-quality materials and repair of all damaged components.",
+      },
+      {
+        title: "Testing & Verification",
+        description:
+          "Rigorous testing to ensure the motor meets or exceeds original performance specifications.",
+      },
+    ],
+  },
   qualityAssurance: {
     description:
       "Our Electrical Motor Rewinding services adhere to the highest standards of quality and reliability. We implement rigorous quality control measures throughout the repair process to ensure motors perform optimally and reliably in demanding applications.",

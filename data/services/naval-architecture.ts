@@ -1,4 +1,34 @@
 export const navalArchitectureData = {
+  heroSlides: [
+    {
+      image: "/images/ship-design/ship-design-03.jpeg",
+      title: "Ship Design & Construction",
+    },
+    {
+      image: "/images/ship-design/ship-design-04.jpeg",
+      title: "Ship Design & Construction",
+    },
+    {
+      image: "/images/ship-design/ship-design-07.jpeg",
+      title: "Ship Design & Construction",
+    },
+    {
+      image: "/images/ship-design/ship-design-06.jpeg",
+      title: "Ship Design & Construction",
+    },
+    {
+      image: "/images/ship-design/ship-design-08.jpeg",
+      title: "Ship Design & Construction",
+    },
+    {
+      image: "/images/ship-design/ship-design-09.jpeg",
+      title: "Ship Design & Construction",
+    },
+    {
+      image: "/images/ship-design/ship-design-10.jpeg",
+      title: "Ship Design & Construction",
+    },
+  ],
   overview:
     "Our naval architects and marine engineering team provides comprehensive design services for new vessel constructions, modifications and performance optimizations. With decades of combined experience and state-of-the-art design tools, we deliver innovative solutions that meet the highest standards of safety, efficiency and regulatory compliance.",
 
@@ -87,7 +117,8 @@ export const navalArchitectureData = {
     },
     {
       title: "Stability & Loading Software",
-      description: "Specialized tools for analyzing vessel stability, loading conditions and regulatory compliance.",
+      description:
+        "Specialized tools for analyzing vessel stability, loading conditions and regulatory compliance.",
       capabilities: [
         "Intact stability analysis",
         "Damage stability assessment",
@@ -109,7 +140,8 @@ export const navalArchitectureData = {
       },
       {
         title: "Concept Design",
-        description: "Development of initial design concepts, general arrangement and key performance parameters.",
+        description:
+          "Development of initial design concepts, general arrangement and key performance parameters.",
       },
       {
         title: "Preliminary Design",
@@ -157,4 +189,4 @@ export const navalArchitectureData = {
     //     "Our team researches and incorporates flag state requirements specific to each project to ensure vessels can be registered as intended.",
     // },
   ],
-}
+};
