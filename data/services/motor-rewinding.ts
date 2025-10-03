@@ -27,10 +27,10 @@ export const motorRewindingData = {
   qualityImage:
     "",
   overview:
-    "Our Electrical Motor Rewinding services provide comprehensive repair, maintenance and rewinding solutions for all types of electric motors. With specialized equipment and experienced technicians, we restore motors to optimal performance, extending their service life and improving operational efficiency.",
+    "Our services for rewinding electric motors and generators provide complete repair, maintenance, and rewinding solutions for motors rated up to 650 kW and generators up to 750 kVA. With specialized equipment and skilled technicians, we restore your equipment to peak performance, extending its lifespan and enhancing operational efficiency.",
   keyFeatures: [
     "Comprehensive motor assessment and diagnostics",
-    "Precision rewinding for all motor types",
+    "Precision rewinding for motors and generators",
     "Modern testing and quality verification",
     "Preventive maintenance programs",
     "Emergency repair services",
@@ -44,7 +44,6 @@ export const motorRewindingData = {
       //   "https://media.istockphoto.com/id/910154416/photo/rewinding-an-electric-motor-african-man-at-work.jpg?s=612x612&w=0&k=20&c=Jaj6BiEjRrcm6xf_H8qOQqWgmp-qMuRan-w8cGzyzDI=",
       capabilities: [
         "Stator and rotor rewinding",
-        "Customized coil manufacturing",
         "Insulation system upgrades",
         "Vacuum pressure impregnation (VPI)",
       ],
@@ -56,10 +55,7 @@ export const motorRewindingData = {
       // image:
       //   "https://www.teuntin.co.za/wp-content/uploads/2016/07/Rewinding-1.jpg",
       capabilities: [
-        "Bearing replacement and shaft repair",
-        "Commutator and slip ring reconditioning",
         "Housing and end shield repair",
-        "Dynamic balancing and alignment",
       ],
     },
     {
@@ -70,7 +66,6 @@ export const motorRewindingData = {
       //   "https://dam-assets.fluke.com/s3fs-public/novice2-F-tis60_15a_h-1500x1000_0.jpg",
       capabilities: [
         "Insulation resistance testing",
-        "Surge comparison testing",
         "Load testing and performance verification",
         "Vibration analysis and thermal imaging",
       ],
