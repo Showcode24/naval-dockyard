@@ -8,6 +8,7 @@ import { ThemeProvider } from "@/components/theme-provider"
 import PreLoader from "@/components/ui/preloader"
 import { Suspense } from "react"
 import { Analytics } from '@vercel/analytics/next';
+import VisitorInfoPopup from "@/components/visitor-info-popup"
 
 // Font definitions - Plus Jakarta Sans and DM Sans are similar to Sailec
 const plusJakarta = Plus_Jakarta_Sans({
@@ -56,6 +57,7 @@ export default function RootLayout({
           </Suspense>
           <div className="flex min-h-screen flex-col">
             <Navbar />
+            <VisitorInfoPopup />
             <main className="flex-1">{children}</main>
             <Footer />
           </div>
