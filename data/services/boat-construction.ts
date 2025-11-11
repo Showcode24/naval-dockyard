@@ -1,5 +1,5 @@
 export const boatConstructionData = {
-    heroSlides: [
+  heroSlides: [
     {
       image: "/images/barge/barge-construction.JPG",
       title: "Main Graving Dock",
@@ -41,7 +41,7 @@ export const boatConstructionData = {
       image: "/images/barge/barge-08.webp",
       capabilities: [
         "Workboats and crew transfer vessels",
-        "Patrol and security craft", 
+        "Patrol and security craft",
       ],
     },
     {
@@ -69,29 +69,29 @@ export const boatConstructionData = {
     },
   ],
   process: {
-steps: [
+    steps: [
       {
-      title: "Design & Evaluation",
-      description:
-        "Collaborative design process to develop vessel specifications that meet operational requirements and regulatory standards.",
-    },
-    {
-      title: "Hull Construction",
-      description:
-        "Precision fabrication of vessel hull using Modern welding and assembly techniques.",
-    },
-    {
-      title: "Systems Integration",
-      description:
-        "Installation and integration of mechanical, electrical and navigational systems.",
-    },
-    {
-      title: "Testing & Delivery",
-      description:
-        "Comprehensive testing and sea trials to verify performance and compliance with all specifications.",
-    },
-]
-},
+        title: "Design & Evaluation",
+        description:
+          "Collaborative design process to develop vessel specifications that meet operational requirements and regulatory standards.",
+      },
+      {
+        title: "Hull Construction",
+        description:
+          "Precision fabrication of vessel hull using Modern welding and assembly techniques.",
+      },
+      {
+        title: "Systems Integration",
+        description:
+          "Installation and integration of mechanical, electrical and navigational systems.",
+      },
+      {
+        title: "Testing & Delivery",
+        description:
+          "Comprehensive testing and sea trials to verify performance and compliance with all specifications.",
+      },
+    ],
+  },
   qualityAssurance: {
     description:
       "Our Boat & Barge Construction services adhere to the highest standards of quality and safety. We implement rigorous quality control measures throughout the construction process to ensure vessels meet all performance requirements and regulatory standards.",
@@ -110,5 +110,5 @@ steps: [
   qualityImage: "",
   emergencyServices:
     "We offer expedited vessel repair and modification services for urgent operational needs. Our skilled team can provide rapid response to address critical issues and minimize downtime for your fleet.",
-  emergencyPhone: "+234 913 9381 685",
+  emergencyPhone: "+234 704 7000 236",
 };

@@ -1,37 +1,52 @@
-import Image from "next/image"
-import Link from "next/link"
-import { Button } from "@/components/ui/button"
-import { newsData } from "@/data/news"
-import { Calendar, User, ArrowLeft } from "lucide-react"
-import { notFound } from "next/navigation"
+import Image from "next/image";
+import Link from "next/link";
+import { Button } from "@/components/ui/button";
+import { newsData } from "@/data/news";
+import { Calendar, User, ArrowLeft } from "lucide-react";
+import { notFound } from "next/navigation";
 
-export default function NewsCategoryPage({ params }: { params: { slug: string } }) {
+export default function NewsCategoryPage({
+  params,
+}: {
+  params: { slug: string };
+}) {
   // Find the category with the matching slug
-  const category = newsData.categories.find((cat) => cat.slug === params.slug)
+  const category = newsData.categories.find((cat) => cat.slug === params.slug);
 
   // If no category is found, return 404
   if (!category) {
-    notFound()
+    notFound();
   }
 
   // Filter articles by category
-  const articles = [...newsData.featuredArticles, ...newsData.recentArticles].filter(
+  const articles = [
+    ...newsData.featuredArticles,
+    ...newsData.recentArticles,
+  ].filter(
     (article) =>
-      "category" in article && article.category && article.category.toLowerCase() === category.name.toLowerCase(),
-  )
+      "category" in article &&
+      article.category &&
+      article.category.toLowerCase() === category.name.toLowerCase()
+  );
 
   return (
     <>
       <section className="pt-32 pb-16 page-header text-white">
         <div className="container mx-auto page-header-content">
           <div className="max-w-3xl">
-            <Link href="/news" className="flex items-center text-gray-300 hover:text-white mb-4">
+            <Link
+              href="/news"
+              className="flex items-center text-gray-300 hover:text-white mb-4"
+            >
               <ArrowLeft className="mr-2 h-4 w-4" />
               Back to News
             </Link>
-            <h1 className="text-4xl md:text-5xl font-bold mb-6">{category.name}</h1>
+            <h1 className="text-4xl md:text-5xl font-bold mb-6">
+              {category.name}
+            </h1>
             <p className="text-xl text-gray-300">
-              Browse all news and updates in the {category.name.toLowerCase()} category
+              Browse all news and updates in the {category.name.toLowerCase()}{" "}
+              category
             </p>
           </div>
         </div>
@@ -61,7 +76,10 @@ export default function NewsCategoryPage({ params }: { params: { slug: string } 
                         )}
                         <div className="p-6">
                           <h2 className="text-2xl font-bold mb-2">
-                            <Link href={`/news/${article.slug}`} className="hover:text-primary">
+                            <Link
+                              href={`/news/${article.slug}`}
+                              className="hover:text-primary"
+                            >
                               {article.title}
                             </Link>
                           </h2>
@@ -77,9 +95,15 @@ export default function NewsCategoryPage({ params }: { params: { slug: string } 
                               </div>
                             )}
                           </div>
-                          {"excerpt" in article && <p className="text-muted-foreground mb-4">{article.excerpt}</p>}
+                          {"excerpt" in article && (
+                            <p className="text-muted-foreground mb-4">
+                              {article.excerpt}
+                            </p>
+                          )}
                           <Button variant="outline" size="sm" asChild>
-                            <Link href={`/news/${article.slug}`}>Read More</Link>
+                            <Link href={`/news/${article.slug}`}>
+                              Read More
+                            </Link>
                           </Button>
                         </div>
                       </div>
@@ -90,7 +114,8 @@ export default function NewsCategoryPage({ params }: { params: { slug: string } 
                 <div className="bg-muted p-8 rounded-lg text-center">
                   <h2 className="text-2xl font-bold mb-4">No Articles Found</h2>
                   <p className="text-muted-foreground mb-6">
-                    There are currently no articles in this category. Please check back later for updates.
+                    There are currently no articles in this category. Please
+                    check back later for updates.
                   </p>
                   <Button asChild>
                     <Link href="/news">View All News</Link>
@@ -107,11 +132,16 @@ export default function NewsCategoryPage({ params }: { params: { slug: string } 
                     <li key={index}>
                       <Link
                         href={`/news/category/${cat.slug}`}
-                        className={`flex items-center justify-between py-2 hover:text-primary transition-colors ${cat.slug === params.slug ? "text-primary font-medium" : ""
-                          }`}
+                        className={`flex items-center justify-between py-2 hover:text-primary transition-colors ${
+                          cat.slug === params.slug
+                            ? "text-primary font-medium"
+                            : ""
+                        }`}
                       >
                         <span>{cat.name}</span>
-                        <span className="bg-background px-2 py-1 rounded-full text-xs">{cat.count}</span>
+                        <span className="bg-background px-2 py-1 rounded-full text-xs">
+                          {cat.count}
+                        </span>
                       </Link>
                     </li>
                   ))}
@@ -122,10 +152,18 @@ export default function NewsCategoryPage({ params }: { params: { slug: string } 
                 <h3 className="text-xl font-bold mb-4">Press Releases</h3>
                 <ul className="space-y-4">
                   {newsData.pressReleases.map((release, index) => (
-                    <li key={index} className="border-b border-border pb-4 last:border-0 last:pb-0">
-                      <Link href={`/news/${release.slug}`} className="hover:text-primary">
+                    <li
+                      key={index}
+                      className="border-b border-border pb-4 last:border-0 last:pb-0"
+                    >
+                      <Link
+                        href={`/news/${release.slug}`}
+                        className="hover:text-primary"
+                      >
                         <h4 className="font-medium">{release.title}</h4>
-                        <p className="text-sm text-muted-foreground mt-1">{release.date}</p>
+                        <p className="text-sm text-muted-foreground mt-1">
+                          {release.date}
+                        </p>
                       </Link>
                     </li>
                   ))}
@@ -137,10 +175,13 @@ export default function NewsCategoryPage({ params }: { params: { slug: string } 
 
               <div className="bg-primary text-white p-6 rounded-lg">
                 <h3 className="text-xl font-bold mb-4">Media Contact</h3>
-                <p className="mb-4">For media inquiries, please contact our communications department:</p>
+                <p className="mb-4">
+                  For media inquiries, please contact our communications
+                  department:
+                </p>
                 <ul className="space-y-2 mb-6">
                   <li>Email: info@navaldockyard.com</li>
-                  <li>Phone: +234 913 9381 685</li>
+                  <li>Phone: +234 704 7000 236</li>
                 </ul>
                 <Button variant="secondary" asChild>
                   <Link href="/contact">Contact Media Relations</Link>
@@ -151,6 +192,5 @@ export default function NewsCategoryPage({ params }: { params: { slug: string } 
         </div>
       </section>
     </>
-  )
+  );
 }
-

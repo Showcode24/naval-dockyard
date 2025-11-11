@@ -154,5 +154,5 @@ export const motorRewindingData = {
   },
   emergencyServices:
     "We offer 24/7 emergency motor repair services to minimize downtime in critical applications. Our rapid response team can provide immediate assessment and expedited repair services to get your equipment back in operation quickly.",
-  emergencyPhone: "+234 913 9381 685",
+  emergencyPhone: "+234 704 7000 236",
 };

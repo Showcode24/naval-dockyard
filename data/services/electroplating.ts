@@ -1,5 +1,5 @@
 export const electroplatingData = {
-    heroSlides: [
+  heroSlides: [
     {
       image: "/images/electroplating/electroplating-01.webp",
       title: "Main Graving Dock",
@@ -69,29 +69,29 @@ export const electroplatingData = {
   qualityImage: "",
 
   process: {
-steps: [
+    steps: [
       {
-      title: "Surface Preparation",
-      description:
-        "Thorough degreasing, cleaning  and mechanical or chemical preparation of the substrate to ensure proper adhesion and coating quality.",
-    },
-    {
-      title: "Pre-Treatment",
-      description:
-        "Application of specialized chemical treatments to activate the surface and prepare it for the electroplating process.",
-    },
-    {
-      title: "Electroplating",
-      description:
-        "Immersion in carefully controlled electrolytic baths where precise electrical currents deposit metal ions onto the substrate surface.",
-    },
-    {
-      title: "Post-Treatment",
-      description:
-        "Final processing including rinsing, passivation and application of sealant to enhance appearance and performance of the plated surface.",
-    },
-]
-},
+        title: "Surface Preparation",
+        description:
+          "Thorough degreasing, cleaning  and mechanical or chemical preparation of the substrate to ensure proper adhesion and coating quality.",
+      },
+      {
+        title: "Pre-Treatment",
+        description:
+          "Application of specialized chemical treatments to activate the surface and prepare it for the electroplating process.",
+      },
+      {
+        title: "Electroplating",
+        description:
+          "Immersion in carefully controlled electrolytic baths where precise electrical currents deposit metal ions onto the substrate surface.",
+      },
+      {
+        title: "Post-Treatment",
+        description:
+          "Final processing including rinsing, passivation and application of sealant to enhance appearance and performance of the plated surface.",
+      },
+    ],
+  },
 
   qualityAssurance: {
     description:
@@ -122,5 +122,5 @@ steps: [
 
   emergencyServices:
     "We understand that equipment downtime can be costly. Our expedited electroplating services are available for urgent projects, with dedicated capacity for emergency situations.",
-  emergencyPhone: "+234 913 9381 685",
+  emergencyPhone: "+234 704 7000 236",
 };

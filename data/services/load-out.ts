@@ -99,5 +99,5 @@ export const loadOutData = {
   },
   emergencyServices:
     "We offer specialized emergency support for load-out operations facing unexpected challenges or critical situations. Our rapid response team can provide immediate assistance to address technical issues and ensure safe completion of your project.",
-  emergencyPhone: "+234 913 9381 685",
+  emergencyPhone: "+234 704 7000 236",
 };
