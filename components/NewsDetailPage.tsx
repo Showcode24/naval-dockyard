@@ -306,7 +306,7 @@ export default function NewsDetailPage({
                     style={{ animationDelay: "0.5s" }}
                   >
                     {article.content ? (
-                      article.content.includes("<br />") ? (
+                      article.content.includes("<") ? (
                         <div
                           dangerouslySetInnerHTML={{ __html: article.content }}
                         />
@@ -519,6 +519,38 @@ export default function NewsDetailPage({
         .animate-in {
           opacity: 1 !important;
           transform: translateY(0) translateX(0) !important;
+        }
+
+        /* Styling for article content */
+        .prose p {
+          margin-bottom: 1.5rem;
+        }
+
+        .prose h2 {
+          font-size: 1.75rem;
+          font-weight: bold;
+          margin-top: 2rem;
+          margin-bottom: 1rem;
+        }
+
+        .prose ul {
+          margin-top: 1rem;
+          margin-bottom: 1rem;
+          padding-left: 1.5rem;
+        }
+
+        .prose li {
+          margin-bottom: 0.75rem;
+        }
+
+        .prose a {
+          color: #0066cc;
+          text-decoration: underline;
+        }
+
+        .prose a:hover {
+          color: #0052a3;
+          text-decoration: none;
         }
       `}</style>
     </>
