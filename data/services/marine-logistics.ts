@@ -96,5 +96,5 @@ export const marineLogisticsData = {
   },
   emergencyServices:
     "We offer 24/7 emergency logistics support for vessels in distress or requiring urgent assistance. Our rapid response team can mobilize resources quickly to address critical situations and minimize operational disruptions.",
-  emergencyPhone: "+234 704 7000 236",
+  emergencyPhone: "+234 704 7000 236, +234 903 9113 471",
 };

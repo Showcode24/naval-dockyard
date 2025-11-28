@@ -36,7 +36,7 @@ export default function Footer() {
                   href="tel:+2349139381685"
                   className="text-sm hover:text-secondary transition-colors"
                 >
-                  +234 704 7000 236
+                  +234 704 7000 236, +234 903 9113 471
                 </a>
               </li>
               <li className="flex items-center space-x-3">

@@ -181,7 +181,7 @@ export default function NewsCategoryPage({
                 </p>
                 <ul className="space-y-2 mb-6">
                   <li>Email: info@navaldockyard.com</li>
-                  <li>Phone: +234 704 7000 236</li>
+                  <li>Phone: +234 704 7000 236, +234 903 9113 471</li>
                 </ul>
                 <Button variant="secondary" asChild>
                   <Link href="/contact">Contact Media Relations</Link>

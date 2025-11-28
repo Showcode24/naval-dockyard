@@ -122,5 +122,5 @@ export const galvanizingData = {
 
   emergencyServices:
     "We understand that project timelines can be critical. Our facility maintains capacity for expedited processing of urgent galvanizing requirements to minimize project delays.",
-  emergencyPhone: "+234 704 7000 236",
+  emergencyPhone: "+234 704 7000 236, +234 903 9113 471",
 };

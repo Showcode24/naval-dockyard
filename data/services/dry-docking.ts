@@ -214,5 +214,5 @@ export const dryDockingData = {
   emergencyServices:
     "We understand that vessel emergencies require immediate attention. Our dry dock facilities can be made available for emergency situations with expedited scheduling and 24/7 operations to minimize vessel downtime and merchant impact.",
 
-  emergencyPhone: "+234 704 7000 236",
+  emergencyPhone: "+234 704 7000 236, +234 903 9113 471",
 };

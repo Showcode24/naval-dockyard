@@ -98,5 +98,5 @@ export const machineShopData = {
   },
   emergencyServices:
     "We offer expedited manufacturing services for urgent component requirements. Our emergency response team can provide rapid production of critical parts to minimize downtime and operational disruptions.",
-  emergencyPhone: "+234 704 7000 236",
+  emergencyPhone: "+234 704 7000 236, +234 903 9113 471",
 };

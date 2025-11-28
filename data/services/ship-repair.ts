@@ -155,5 +155,5 @@ export const shipRepairData = {
   },
   emergencyServices:
     "Our emergency repair team is available 24/7 to respond to urgent repair needs, minimizing downtime and ensuring the safety of your vessel and crew.",
-  emergencyPhone: "+234 704 7000 236",
+  emergencyPhone: "+234 704 7000 236, +234 903 9113 471",
 };

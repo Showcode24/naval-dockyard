@@ -124,5 +124,5 @@ export const berthingData = {
 
   emergencyServices:
     "We offer priority berthing services for vessels requiring emergency docking or support. Our rapid response team can provide immediate assistance for vessels in distress or requiring urgent services.",
-  emergencyPhone: "+234 704 7000 236",
+  emergencyPhone: "+234 704 7000 236, +234 903 9113 471",
 };

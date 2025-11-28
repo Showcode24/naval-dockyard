@@ -84,7 +84,7 @@ export default function ConfirmationEmail({
                 <Section className="mb-3">
                   <Text className="text-sm text-gray-500 mb-1">Phone:</Text>
                   <Text className="text-gray-700 font-medium">
-                    +234 704 7000 236
+                    +234 704 7000 236, +234 903 9113 471
                   </Text>
                 </Section>
 

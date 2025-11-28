@@ -117,5 +117,5 @@ export const carpentryData = {
   },
   emergencyServices:
     "We offer expedited carpentry services for urgent repairs and modifications. Our skilled craftsmen can provide rapid response to address critical woodworking needs and minimize operational disruptions.",
-  emergencyPhone: "+234 704 7000 236",
+  emergencyPhone: "+234 704 7000 236, +234 903 9113 471",
 };

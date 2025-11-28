@@ -222,5 +222,5 @@ export const arsenalWorkshopData = {
     emergencyServices:
         "While not primarily an emergency repair facility, the Arsenal Workshop can provide immediate technical support in critical naval situations once fully equipped and manned.",
 
-    emergencyPhone: "+234 704 7000 236",
+    emergencyPhone: "+234 704 7000 236, +234 903 9113 471",
 };

@@ -190,7 +190,7 @@ export default function MediaResourcesPage() {
                   <div>
                     <p className="font-medium">Contact Information:</p>
                     <p>Email: media@navaldockyard.com</p>
-                    <p>Phone: +234 704 7000 236</p>
+                    <p>Phone: +234 704 7000 236, +234 903 9113 471</p>
                   </div>
                 </div>
                 <Button variant="secondary" asChild>

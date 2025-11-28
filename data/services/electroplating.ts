@@ -122,5 +122,5 @@ export const electroplatingData = {
 
   emergencyServices:
     "We understand that equipment downtime can be costly. Our expedited electroplating services are available for urgent projects, with dedicated capacity for emergency situations.",
-  emergencyPhone: "+234 704 7000 236",
+  emergencyPhone: "+234 704 7000 236, +234 903 9113 471",
 };
