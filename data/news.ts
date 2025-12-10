@@ -57,6 +57,28 @@ const allArticles: Article[] = [
     author: "Info",
     category: "Maritime",
   },
+  {
+    "title":
+      "Naval Dockyard Limited Celebrates Shipping of Stripes for Newly Promoted Officers",
+    "slug": "ndl-shipping-of-stripes-2025",
+    "excerpt":
+      "Naval Dockyard Limited hosted a prestigious ceremony to honour the newly promoted officers, Captain OEA Izilein and Captain O Teniola, as they received their stripes and advanced to the rank of Commodore.",
+    "content":
+      "The Naval Dockyard Limited (NDL) recently staged a remarkable ceremony in honour of two distinguished officers—Captain OEA Izilein and Captain O Teniola—as they were decorated with their new ranks following their promotion to Commodore. The advancement marks a significant milestone in their naval careers, earned through years of dedication, professionalism, and steadfast leadership.\n\nPresiding over the ceremony, the Chief of Naval Staff, Vice Admiral Idi Abbas, applauded the officers for their exemplary service and urged them to continue upholding the high standards that define the Nigerian Navy. He emphasized that their new responsibilities would further strengthen the Service’s leadership capacity and strategic direction.\n\nThe event was graced by the Admiral Superintendent Naval Dockyard Limited, Rear Admiral IE Shehu, senior naval officers, and an enthusiastic gathering of family members, friends, and well-wishers. Their presence heightened the celebratory atmosphere, reflecting pride, unity, and collective achievement.\n\nThe ceremony radiated joy and camaraderie as all in attendance commemorated the officers’ accomplishments. It served not only as a recognition of personal success but also as a testament to NDL’s enduring commitment to excellence, growth, and the continuous development of naval leadership.",
+    "image": "/images/img/shipping-07.png",
+    "additionalImages": [
+      "/images/img/stripe-01.jpg",
+      "/images/img/stripe-02.jpg",
+      "/images/img/stripe-03.jpg",
+      "/images/img/stripe-04.jpg",
+      "/images/img/stripe-05.jpg",
+      "/images/img/stripe-06.jpg",
+      "/images/img/stripe-07.jpg",
+    ],
+    "date": "December 3, 2025",
+    "author": "Info",
+    "category": "Maritime",
+  },
 
   {
     title:
