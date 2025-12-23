@@ -1,7 +1,4 @@
 export const machineShopData = {
-
-
-
   overview:
     "Our Foundry Services offers comprehensive metal fabrication, machining and casting solutions for maritime and industrial applications. With state-of-the-art equipment and skilled craftsmen, we deliver precision components and customized fabrications to meet your exact specifications.",
   keyFeatures: [
@@ -50,29 +47,29 @@ export const machineShopData = {
     // },
   ],
   process: {
-steps: [
+    steps: [
       {
-      title: "Design & Evaluation",
-      description:
-        "Collaborative design and engineering process to develop optimal manufacturing solutions.",
-    },
-    {
-      title: "Material Selection",
-      description:
-        "Expert guidance on material selection based on application requirements and operating conditions.",
-    },
-    {
-      title: "Production",
-      description:
-        "Precision manufacturing using Modern equipment and skilled technicians.",
-    },
-    {
-      title: "Quality Assurance",
-      description:
-        "Rigorous inspection and testing to ensure components meet all specifications and standards.",
-    },
-]
-},
+        title: "Design & Evaluation",
+        description:
+          "Collaborative design and engineering process to develop optimal manufacturing solutions.",
+      },
+      {
+        title: "Material Selection",
+        description:
+          "Expert guidance on material selection based on application requirements and operating conditions.",
+      },
+      {
+        title: "Production",
+        description:
+          "Precision manufacturing using Modern equipment and skilled technicians.",
+      },
+      {
+        title: "Quality Assurance",
+        description:
+          "Rigorous inspection and testing to ensure components meet all specifications and standards.",
+      },
+    ],
+  },
   qualityAssurance: {
     description:
       "Our Foundry Services adhere to the highest standards of quality and precision. We implement comprehensive quality control measures throughout the manufacturing process to ensure components meet all specifications.",
@@ -101,5 +98,5 @@ steps: [
   },
   emergencyServices:
     "We offer expedited manufacturing services for urgent component requirements. Our emergency response team can provide rapid production of critical parts to minimize downtime and operational disruptions.",
-  emergencyPhone: "+234 913 9381 685",
+  emergencyPhone: "+234 704 7000 236, +234 903 9113 471",
 };

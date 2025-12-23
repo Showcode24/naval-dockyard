@@ -12,12 +12,12 @@ export const commercialProjectsData = {
       vesselType: "passenger",
       services: [
         "Preservative Maintenance",
-        "Luxury Vessel Servicing",
+        "Luxury Vessel Servicing",   
         "Engineering Support",
       ],
       client: "Private Client",
       duration: "15 days",
-      year: 2024,
+      year: 2024,   
       detailedServices: [
         "Complete hull inspection and maintenance",
         "Propulsion system servicing",

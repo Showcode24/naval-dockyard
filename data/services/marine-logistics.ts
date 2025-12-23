@@ -13,8 +13,7 @@ export const marineLogisticsData = {
       title: "Supply Chain Management",
       description:
         "Comprehensive maritime supply chain solutions ensuring timely delivery of parts, equipment and consumables to vessels.",
-      image:
-        "",
+      image: "",
       capabilities: [
         "Inventory management systems",
         "Just-in-time delivery services",
@@ -38,8 +37,7 @@ export const marineLogisticsData = {
       title: "Crew Logistics",
       description:
         "End-to-end crew logistics services including transportation, accommodation and documentation support.",
-      image:
-        "",
+      image: "",
       capabilities: [
         "Crew transportation services",
         "Accommodation arrangements",
@@ -98,5 +96,5 @@ export const marineLogisticsData = {
   },
   emergencyServices:
     "We offer 24/7 emergency logistics support for vessels in distress or requiring urgent assistance. Our rapid response team can mobilize resources quickly to address critical situations and minimize operational disruptions.",
-  emergencyPhone: "+234 913 9381 685",
+  emergencyPhone: "+234 704 7000 236, +234 903 9113 471",
 };

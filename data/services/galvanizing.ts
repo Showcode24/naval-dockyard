@@ -1,5 +1,5 @@
 export const galvanizingData = {
-      heroSlides: [
+  heroSlides: [
     {
       image: "/images/electroplating/electroplating-02.webp",
       title: "Main Graving Dock",
@@ -37,7 +37,7 @@ export const galvanizingData = {
         "Specialized handling for complex geometries",
         "High-temperature furnace (500°C) for complete coverage",
         "Uniform coating thickness control",
-        "Modern environmental friendly automatic burners using the LPG and CNG"
+        "Modern environmental friendly automatic burners using the LPG and CNG",
       ],
     },
     {
@@ -65,35 +65,33 @@ export const galvanizingData = {
   ],
 
   heroImage: "/images/electroplating/electroplating-03.webp",
-  overviewImage:
-     "",
-  qualityImage:
-    "",
+  overviewImage: "",
+  qualityImage: "",
 
   process: {
-steps: [
+    steps: [
       {
-      title: "Surface Preparation",
-      description:
-        "Thorough cleaning through caustic degreasing, acid pickling and fluxing to remove all contaminants and prepare the steel surface.",
-    },
-    {
-      title: "Galvanizing",
-      description:
-        "Immersion in a bath of molten zinc at approximately 500°C, where a metallurgical reaction creates zinc-iron alloy layers.",
-    },
-    {
-      title: "Cooling & Inspection",
-      description:
-        "Natural cooling followed by detailed inspection to ensure complete coverage and proper coating thickness.",
-    },
-    {
-      title: "Finishing & Certification",
-      description:
-        "Final processing including quality testing and preparation of certification documentation.",
-    },
-],
-},
+        title: "Surface Preparation",
+        description:
+          "Thorough cleaning through caustic degreasing, acid pickling and fluxing to remove all contaminants and prepare the steel surface.",
+      },
+      {
+        title: "Galvanizing",
+        description:
+          "Immersion in a bath of molten zinc at approximately 500°C, where a metallurgical reaction creates zinc-iron alloy layers.",
+      },
+      {
+        title: "Cooling & Inspection",
+        description:
+          "Natural cooling followed by detailed inspection to ensure complete coverage and proper coating thickness.",
+      },
+      {
+        title: "Finishing & Certification",
+        description:
+          "Final processing including quality testing and preparation of certification documentation.",
+      },
+    ],
+  },
 
   qualityAssurance: {
     description:
@@ -124,5 +122,5 @@ steps: [
 
   emergencyServices:
     "We understand that project timelines can be critical. Our facility maintains capacity for expedited processing of urgent galvanizing requirements to minimize project delays.",
-  emergencyPhone: "+234 913 9381 685",
+  emergencyPhone: "+234 704 7000 236, +234 903 9113 471",
 };

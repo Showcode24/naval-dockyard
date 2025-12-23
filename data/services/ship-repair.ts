@@ -1,6 +1,6 @@
 //Export
 export const shipRepairData = {
-      heroSlides: [
+  heroSlides: [
     {
       image: "/images/ship-repair/ship-repair-1.JPG",
       title: "Main Graving Dock",
@@ -82,8 +82,7 @@ export const shipRepairData = {
       title: "Pipe fabrication and Networking",
       description:
         "Installation repair and maintenance of piping systems including hydraulic, cooling and fuel lines, to prevent leaks and ensure optimal performance.",
-      image:
-        "/images/fabrication/fabrication-09.webp",
+      image: "/images/fabrication/fabrication-09.webp",
       capabilities: [
         "Pipe welding and fabrication",
         "Valve overhaul and pressure testing",
@@ -93,8 +92,7 @@ export const shipRepairData = {
       title: "Navigation & Communication Systems",
       description:
         "Maintenance and repair of navigation and communication systems to ensure safe and reliable vessel operation.",
-      image:
-        "/images/fabrication/fabrication-02.webp",
+      image: "/images/fabrication/fabrication-02.webp",
       capabilities: [
         "Radar and GPS repairs",
         "Radio and satellite communication repairs",
@@ -105,8 +103,7 @@ export const shipRepairData = {
       title: "HVAC Systems Repair",
       description:
         "Repair and maintenance of heating, ventilation and air conditioning systems to ensure crew comfort and equipment reliability.",
-      image:
-        "/images/fabrication/fabrication-10.webp",
+      image: "/images/fabrication/fabrication-10.webp",
       capabilities: [
         "Refrigeration system repairs",
         "Ductwork cleaning and repair",
@@ -115,29 +112,29 @@ export const shipRepairData = {
     },
   ],
   process: {
-steps: [
+    steps: [
       {
-      title: "Initial Assessment",
-      description:
-        "Our team conducts a thorough inspection to identify the scope of the repair and provide an accurate estimate.",
-    },
-    {
-      title: "Planning & Preparation",
-      description:
-        "We develop a detailed repair plan, procure necessary materials and prepare the work area for efficient execution.",
-    },
-    {
-      title: "Execution",
-      description:
-        "Our skilled technicians perform the repair work with precision and adherence to industry best practices.",
-    },
-    {
-      title: "Quality Control",
-      description:
-        "We conduct rigorous testing and inspection to ensure the repair meets our high standards and your expectations.",
-    },
-],
-},
+        title: "Initial Assessment",
+        description:
+          "Our team conducts a thorough inspection to identify the scope of the repair and provide an accurate estimate.",
+      },
+      {
+        title: "Planning & Preparation",
+        description:
+          "We develop a detailed repair plan, procure necessary materials and prepare the work area for efficient execution.",
+      },
+      {
+        title: "Execution",
+        description:
+          "Our skilled technicians perform the repair work with precision and adherence to industry best practices.",
+      },
+      {
+        title: "Quality Control",
+        description:
+          "We conduct rigorous testing and inspection to ensure the repair meets our high standards and your expectations.",
+      },
+    ],
+  },
   qualityAssurance: {
     description:
       "We are committed to providing the highest quality ship repair services, adhering to strict industry standards and regulations.",
@@ -158,5 +155,5 @@ steps: [
   },
   emergencyServices:
     "Our emergency repair team is available 24/7 to respond to urgent repair needs, minimizing downtime and ensuring the safety of your vessel and crew.",
-  emergencyPhone: "+234 913 9381 685",
+  emergencyPhone: "+234 704 7000 236, +234 903 9113 471",
 };

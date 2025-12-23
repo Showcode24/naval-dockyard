@@ -17,6 +17,99 @@ const sortByNewestDate = (a: Article, b: Article): number =>
 // All articles in one array
 const allArticles: Article[] = [
   {
+    "title":
+      "Nigeria Society of Engineers annual conference highlights Naval Dockyard’s role in engineering the Blue Economy",
+    "slug": "ndl-nse-conference-2025",
+    "excerpt":
+      "Rear Admiral IE Shehu represented Naval Dockyard Limited at the NSE Annual Conference, joining national engineering leaders to discuss the Blue Economy and its impact on Nigeria’s development.",
+    "content":
+      "The Nigeria Society of Engineers (NSE) Annual Conference brought together the nation’s foremost engineering professionals, creating a dynamic platform for dialogue, innovation, and collaboration. Among the distinguished participants was the Admiral Superintendent Naval Dockyard Limited, Rear Admiral IE Shehu, who featured as a key panelist during the high-level sessions.\n\nWith more than 10,000 delegates in attendance, the conference focused on the theme of engineering the Blue Economy for sustainable national growth. Rear Admiral Shehu’s contributions underscored the increasingly critical intersection between naval innovation, maritime security, and economic development.\n\nHis participation highlighted the Nigerian Navy’s expanding influence beyond traditional security roles, demonstrating how defense-led engineering capabilities can drive industrial development, maritime infrastructure growth, and broader national prosperity. The engagement reinforced Naval Dockyard Limited’s commitment to advancing Nigeria’s Blue Economy through technical expertise, capacity building, and strategic partnerships.\n\nThe conference not only celebrated engineering excellence but also reaffirmed the essential role of the Navy in shaping the nation’s maritime future.",
+    "image": "/images/img/nse-01.jpeg",
+    "additionalImages": [
+      "/images/img/nse-02.jpeg",
+      "/images/img/nse-03.jpeg",
+      "/images/img/nse-04.jpeg",
+      "/images/img/nse-05.jpeg",
+      "/images/img/nse-06.jpeg",
+      "/images/img/nse-07.jpeg",
+    ],
+    "date": "December 2, 2025",
+    "author": "Info",
+    "category": "Maritime",
+  },
+
+  {
+    "title":
+      "Naval Dockyard Limited Celebrates Shipping of Stripes for Newly Promoted Officers",
+    "slug": "ndl-shipping-of-stripes-2025",
+    "excerpt":
+      "Naval Dockyard Limited hosted a prestigious ceremony to honour the newly promoted officers, Captain OEA Izilein and Captain O Teniola, as they received their stripes and advanced to the rank of Commodore.",
+    "content":
+      "The Naval Dockyard Limited (NDL) recently staged a remarkable ceremony in honour of two distinguished officers—Captain OEA Izilein and Captain O Teniola—as they were decorated with their new ranks following their promotion to Commodore. The advancement marks a significant milestone in their naval careers, earned through years of dedication, professionalism, and steadfast leadership.\n\nPresiding over the ceremony, the Chief of Naval Staff, Vice Admiral Idi Abbas, applauded the officers for their exemplary service and urged them to continue upholding the high standards that define the Nigerian Navy. He emphasized that their new responsibilities would further strengthen the Service’s leadership capacity and strategic direction.\n\nThe event was graced by the Admiral Superintendent Naval Dockyard Limited, Rear Admiral IE Shehu, senior naval officers, and an enthusiastic gathering of family members, friends, and well-wishers. Their presence heightened the celebratory atmosphere, reflecting pride, unity, and collective achievement.\n\nThe ceremony radiated joy and camaraderie as all in attendance commemorated the officers’ accomplishments. It served not only as a recognition of personal success but also as a testament to NDL’s enduring commitment to excellence, growth, and the continuous development of naval leadership.",
+    "image": "/images/img/stripe-07.png",
+    "additionalImages": [
+      "/images/img/stripe-01.jpg",
+      "/images/img/stripe-02.jpg",
+      "/images/img/stripe-03.jpg",
+      "/images/img/stripe-04.jpg",
+      "/images/img/stripe-05.jpg",
+      "/images/img/stripe-06.jpg",
+      "/images/img/stripe-07.jpg",
+    ],
+    "date": "December 3, 2025",
+    "author": "Info",
+    "category": "Maritime",
+  },
+  {
+    "title":
+      "Naval Dockyard Limited conducts free medical rhapsody as part of the Nigerian Navy 2025 end-of-year activities",
+    "slug": "ndl-medical-rhapsody-2025",
+    "excerpt":
+      "Naval Dockyard Limited delivered a comprehensive free medical outreach at the Oniru Palace, providing essential healthcare services to residents as part of the Nigerian Navy’s 2025 End-of-Year Activities.",
+    "content":
+      "Naval Dockyard Limited (NDL) extended critical healthcare services to the Oniru community through a free Medical Rhapsody held at the Oniru Palace, Victoria Island. The initiative formed a key part of the Nigerian Navy’s 2025 End-of-Year Activities and aligned with ongoing Civil-Military Cooperation (CIMIC) efforts designed to support host communities.\n\nSpeaking on behalf of the Admiral Superintendent Naval Dockyard Limited, Rear Admiral Ibrahim Ele-ojo Shehu, the General Manager Plans, Commodore IU Agwu, highlighted that the medical outreach was structured to offer free medical services, enhance health awareness, and deepen civil-military relations. He noted that the programme underscores the Nigerian Navy’s commitment to fostering goodwill and delivering meaningful, people-focused interventions.\n\nResidents in attendance benefited from free medical consultations, diagnosis and treatment of common ailments, health education covering hypertension, nutrition, preventive care, and lifestyle-related conditions. The outreach also featured the distribution of essential medications and health items to support continued wellness.\n\nThe strong turnout reflected the community’s confidence in the initiative and reinforced the Navy’s longstanding commitment to improving public welfare. The exercise further strengthened mutual trust and showcased Naval Dockyard Limited’s dedication to impactful and sustainable social support.",
+    "image": "/images/img/medical-12.png",
+    "additionalImages": [
+      "/images/img/medical-01.JPG",
+      "/images/img/medical-02.JPG",
+      "/images/img/medical-03.JPG",
+      "/images/img/medical-04.JPG",
+      "/images/img/medical-05.JPG",
+      "/images/img/medical-06.JPG",
+      "/images/img/medical-07.JPG",
+      "/images/img/medical-08.JPG",
+      "/images/img/medical-09.JPG",
+      "/images/img/medical-10.JPG",
+      "/images/img/medical-11.JPG",
+    ],
+    "date": "December 2, 2025",
+    "author": "Info",
+    "category": "Maritime",
+  },
+
+  {
+    "title":
+      "Handing Over of Benin Navy Ship (BNS) MATELOT BRICE KPOMASSE at Naval Dockyard Limited",
+    "slug": "bns-matelot-brice-kpomasse-handover-ndl",
+    "excerpt":
+      "On November 12–13, 2025, Naval Dockyard Limited successfully handed over BNS MATELOT BRICE KPOMASSE to the Benin Navy after comprehensive maintenance and upgrades, marking another milestone in the long-standing partnership between both Navies.",
+    "content":
+      '<p>Naval Dockyard Limited (NDL) successfully conducted the formal handover of the Benin Navy Ship (BNS) MATELOT BRICE KPOMASSE (MBK) on Wednesday, November 12, 2025, with the vessel departing the following day, Thursday, November 13, 2025. This momentous event marked a major milestone in the enduring partnership between the Nigerian Navy and the Republic of Benin Navy, celebrating the completion of extensive maintenance efforts that restored BNS MBK to full operational readiness.</p><p>The project, which spanned several months, involved a series of technical upgrades, refits, and collaborative engineering interventions. Present at the ceremony was the Special Guest of Honour, Chief of Naval Staff of the Benin Navy, Commodore Hounkpatin Dossa, who was represented by the Director of Military Organization and Personnel, Captain Idrissou Mohnamed. Also in attendance were the Chief Host, ASNDL Rear Admiral I.E. Shehu, senior officers from both the Dockyard and the Benin Navy, officers, and guests. All attendees were warmly welcomed by Lieutenant J.R. Atim-Ebim, who served as the Master of Ceremony.</p><p>In his welcome address, the ASNDL expressed his delight at the successful completion of the project, noting that it further strengthens the cooperation between the Nigerian Navy and the Benin Navy. He emphasized that such achievements also advance the Nigerian Navy\'s commitment to nurturing strategic partnerships with African Navies, in alignment with the mission, vision, and strategic directives of the Chief of Naval Staff, Vice Admiral I. Abbas (Admiralty Medal).</p><p>Following this, the Project Coordinator, Captain J.O. Orji, delivered a comprehensive brief outlining the various refits, overhauls, and restoration works carried out on BNS MBK. These included sandblasting, cropping and re-plating of the hull, dye penetrant and magnetic particle testing, main deck restoration, engine room interior refurbishment, overhaul of main engines and generators, gearbox overhauls, repairs of navigation and communication systems, restoration of compartments and living spaces, installation of a new air-conditioning system, overhaul of the bridge console, and sea trials, among several other critical repairs.</p><p>After the technical brief, the representative of the Benin Navy Chief of Naval Staff addressed the gathering. He conveyed the Commodore\'s heartfelt appreciation to the Dockyard for its meticulous work and dedication in restoring BNS MBK to optimal operational condition, highlighting the professionalism and commitment demonstrated throughout the project.</p><h2>Media Coverage & References</h2><p>The successful handover of BNS MATELOT BRICE KPOMASSE received extensive media coverage across reputable national platforms. Detailed reports and analyses can be found via the following sources:</p><ul><li><a href="https://www.vanguardngr.com/2025/11/nigerias-naval-dockyard-completes-third-refit-for-benin-navy-ship/" target="_blank" rel="noopener noreferrer">Vanguard: Nigeria\'s Naval Dockyard completes third refit for Benin Navy ship</a></li><li><a href="https://www.thisdaylive.com/2025/11/13/nigerian-naval-dockyard-completes-overhaul-hands-over-benin-navy-ship/" target="_blank" rel="noopener noreferrer">ThisDay Live: Nigerian Naval Dockyard completes overhaul, hands over Benin Navy ship</a></li><li><a href="https://nationalwire.com.ng/nigerian-navy-hands-over-refitted-ship-to-benin-republic/" target="_blank" rel="noopener noreferrer">National Wire: Nigerian Navy hands over refitted ship to Benin Republic</a></li><li><a href="https://hybridnewsng.com/2025/11/13/matelot-brice-kpomasse-nigerian-navy-hands-over-refit-benin-navy-ship-strengthens-regional-maritime-cooperation/" target="_blank" rel="noopener noreferrer">Hybrid News: Strengthening regional maritime cooperation</a></li><li><a href="https://www.vanguardngr.com/2025/11/african-nations-seek-partnership-with-nigerias-naval-dockyard-for-ship-maintenance/" target="_blank" rel="noopener noreferrer">Vanguard (Feature): African nations seek partnership with Nigeria\'s Naval Dockyard</a></li><li><a href="https://reelzznewzz24.blogspot.com/2025/11/international-standard-practices-our.html" target="_blank" rel="noopener noreferrer">Reelzz News: International standard practices and regional cooperation</a></li><li><a href="https://www.thisdaylive.com/2025/11/14/nigerian-navy-formally-hands-over-refitted-benin-vessel-opens-talk-with-gabon-equatorial-guinea-and-congo-navies/" target="_blank" rel="noopener noreferrer">ThisDay Live (Follow-up Report): Nigerian Navy hands over refitted Benin vessel, opens talks with regional navies</a></li><li><a href="https://thenationonlineng.net/revamped-benin-navy-warship-departs-lagos-on-homeward-voyage/" target="_blank" rel="noopener noreferrer">The Nation: Revamped Benin Navy warship departs Lagos</a></li><li><a href="https://youtu.be/2N0x9za5YnA" target="_blank" rel="noopener noreferrer">Video report</a></li></ul>',
+    "image": "/images/img/bns-mbk-01.jpg",
+    "additionalImages": [
+      "/images/img/bns-mbk-01.jpg",
+      "/images/img/bns-mbk-02.jpg",
+      "/images/img/bns-mbk-03.jpg",
+      "/images/img/bns-mbk-04.jpg",
+      "/images/img/bns-mbk-05.jpg",
+      "/images/img/bns-mbk-06.jpg",
+    ],
+    "date": "November 12–13, 2025",
+    "author": "Info",
+    "category": "Maritime",
+  },
+
+  {
     title:
       "Naval Dockyard Limited Showcases Engineering Prowess at African Chiefs of Defense Conference",
     slug: "ndl-achod-2025-showcase",

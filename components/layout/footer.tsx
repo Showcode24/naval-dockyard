@@ -1,11 +1,19 @@
-"use client"
+"use client";
 
-import Link from "next/link"
-import { Mail, Phone, MapPin, Facebook, Twitter, Linkedin, Instagram } from "lucide-react"
-import { footerLinks } from "@/data/footer"
+import Link from "next/link";
+import {
+  Mail,
+  Phone,
+  MapPin,
+  Facebook,
+  Twitter,
+  Linkedin,
+  Instagram,
+} from "lucide-react";
+import { footerLinks } from "@/data/footer";
 
 export default function Footer() {
-  const currentYear = new Date().getFullYear()
+  const currentYear = new Date().getFullYear();
 
   return (
     <footer className="bg-primary text-primary-foreground">
@@ -18,18 +26,25 @@ export default function Footer() {
               <li className="flex items-start space-x-3">
                 <MapPin className="h-5 w-5 mt-0.5 flex-shrink-0 text-secondary" />
                 <span className="text-sm">
-                  Naval Dockyard Limited, 28, Ahmadu Bello Way, Victoria Island, Lagos, Nigeria
+                  Naval Dockyard Limited, 28, Ahmadu Bello Way, Victoria Island,
+                  Lagos, Nigeria
                 </span>
               </li>
               <li className="flex items-center space-x-3">
                 <Phone className="h-5 w-5 flex-shrink-0 text-secondary" />
-                <a href="tel:+2349139381685" className="text-sm hover:text-secondary transition-colors">
-                  +234 913 9381 685
+                <a
+                  href="tel:+2349139381685"
+                  className="text-sm hover:text-secondary transition-colors"
+                >
+                  +234 704 7000 236, +234 903 9113 471
                 </a>
               </li>
               <li className="flex items-center space-x-3">
                 <Mail className="h-5 w-5 flex-shrink-0 text-secondary" />
-                <a href="mailto:info@navaldockyardltd.com" className="text-sm hover:text-secondary transition-colors">
+                <a
+                  href="mailto:info@navaldockyardltd.com"
+                  className="text-sm hover:text-secondary transition-colors"
+                >
                   info@navaldockyardltd.com
                 </a>
               </li>
@@ -47,7 +62,10 @@ export default function Footer() {
               >
                 <Twitter className="h-5 w-5" />
               </a>
-              <a href="" className="text-secondary hover:text-secondary/80 transition-colors">
+              <a
+                href=""
+                className="text-secondary hover:text-secondary/80 transition-colors"
+              >
                 <Linkedin className="h-5 w-5" />
               </a>
               <a
@@ -138,5 +156,5 @@ export default function Footer() {
         </div>
       </div>
     </footer>
-  )
+  );
 }

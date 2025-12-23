@@ -44,7 +44,7 @@ export const dryDockingData = {
         "/images/img/painting (1).jpg",
         "/images/img/painting (1).jpg",
         "/images/img/painting (1).jpg",
-        "/images/img/painting (1).jpg"
+        "/images/img/painting (1).jpg",
       ],
       capabilities: [
         "Application of anti-corrosion coating systems",
@@ -65,7 +65,7 @@ export const dryDockingData = {
         "Thruster inspection & alignment",
         "Sea chest inspection & cleaning",
         "Cathodic protection system installation and maintenance",
-        "Polishing, balancing, alignment and seal replacement of underwater equipment."
+        "Polishing, balancing, alignment and seal replacement of underwater equipment.",
       ],
     },
     {
@@ -113,8 +113,7 @@ export const dryDockingData = {
         "Depth: 12 meters",
         "Tonnage: 10,000 tons",
       ],
-      capabilities: [
-      ],
+      capabilities: [],
     },
     {
       name: "Twin Dock",
@@ -127,8 +126,7 @@ export const dryDockingData = {
         "Depth: 6 meters",
         "Tonnage: 250 tons",
       ],
-      capabilities: [
-      ],
+      capabilities: [],
     },
   ],
 
@@ -216,5 +214,5 @@ export const dryDockingData = {
   emergencyServices:
     "We understand that vessel emergencies require immediate attention. Our dry dock facilities can be made available for emergency situations with expedited scheduling and 24/7 operations to minimize vessel downtime and merchant impact.",
 
-  emergencyPhone: "+234 913 9381 685",
+  emergencyPhone: "+234 704 7000 236, +234 903 9113 471",
 };

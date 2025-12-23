@@ -46,13 +46,25 @@ export const motorRewindingData = {
       image: "/images/electrical/electrical-image-07.jpeg",
       title: "Hull Maintenance",
     },
+    {
+      image: "/images/electrical/electrical-workshop-0.jpeg",
+      title: "Hull Maintenance",
+    },
+    {
+      image: "/images/electrical/ew-test-bench.jpeg",
+      title: "Hull Maintenance",
+    },
   ],
   overviewImage: "/images/img/electrical-repair.jpg",
   qualityImage: "",
   overview:
     "Our services for rewinding electric motors and generators provide complete repair, maintenance, and rewinding solutions for motors rated up to 650 kW and generators up to 750 kVA. With specialized equipment and skilled technicians, we restore your equipment to peak performance, extending its lifespan and enhancing operational efficiency.",
   keyFeatures: [
+<<<<<<< HEAD
     "Comprehensive motor assessment and diagnostics",
+=======
+    "Comprehensive motor & generator assessment and diagnostics",
+>>>>>>> 2b7670e164e1f72944d7a64a3518733eab627b5b
     "Precision rewinding for motors and generators",
     "Modern testing and quality verification",
     "Preventive maintenance programs",
@@ -60,9 +72,9 @@ export const motorRewindingData = {
   ],
   services: [
     {
-      title: "Motor Rewinding",
+      title: "Motor & Generator Rewinding",
       description:
-        "Complete rewinding services for AC and DC motors of all sizes, from fractional horsepower to large industrial units.",
+        "Complete rewinding services for AC and DC motors, generators from fractional horsepower to large industrial units.",
       // image:
       //   "https://media.istockphoto.com/id/910154416/photo/rewinding-an-electric-motor-african-man-at-work.jpg?s=612x612&w=0&k=20&c=Jaj6BiEjRrcm6xf_H8qOQqWgmp-qMuRan-w8cGzyzDI=",
       capabilities: [
@@ -72,7 +84,7 @@ export const motorRewindingData = {
       ],
     },
     {
-      title: "Motor Repair & Overhaul",
+      title: "Motor, Generator Repair & Overhaul",
       description:
         "Comprehensive repair and overhaul services addressing mechanical and electrical issues in damaged or worn motors.",
       // image:
@@ -114,7 +126,7 @@ export const motorRewindingData = {
       {
         title: "Testing & Verification",
         description:
-          "Rigorous testing to ensure the motor meets or exceeds original performance specifications.",
+          "Rigorous testing to ensure the motor and generator meets original performance specifications.",
       },
     ],
   },
@@ -146,5 +158,5 @@ export const motorRewindingData = {
   },
   emergencyServices:
     "We offer 24/7 emergency motor repair services to minimize downtime in critical applications. Our rapid response team can provide immediate assessment and expedited repair services to get your equipment back in operation quickly.",
-  emergencyPhone: "+234 913 9381 685",
+  emergencyPhone: "+234 704 7000 236, +234 903 9113 471",
 };

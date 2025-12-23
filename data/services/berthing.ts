@@ -1,6 +1,5 @@
 export const berthingData = {
- 
-      heroSlides: [
+  heroSlides: [
     {
       image: "/images/img/Berthing.JPG",
       title: "Main Graving Dock",
@@ -73,29 +72,29 @@ export const berthingData = {
     },
   ],
   process: {
-steps: [
+    steps: [
       {
-      title: "Berthing Request",
-      description:
-        "Simple and efficient process for requesting berthing space and associated services.",
-    },
-    {
-      title: "Arrival Planning",
-      description:
-        "Comprehensive planning for vessel arrival, including berth allocation and service coordination.",
-    },
-    {
-      title: "Berthing Operations",
-      description:
-        "Professional handling of mooring operations and connection to shore services.",
-    },
-    {
-      title: "Ongoing Support",
-      description:
-        "Continuous support throughout the vessel's stay, with regular monitoring and service provision.",
-    },
-]
-},
+        title: "Berthing Request",
+        description:
+          "Simple and efficient process for requesting berthing space and associated services.",
+      },
+      {
+        title: "Arrival Planning",
+        description:
+          "Comprehensive planning for vessel arrival, including berth allocation and service coordination.",
+      },
+      {
+        title: "Berthing Operations",
+        description:
+          "Professional handling of mooring operations and connection to shore services.",
+      },
+      {
+        title: "Ongoing Support",
+        description:
+          "Continuous support throughout the vessel's stay, with regular monitoring and service provision.",
+      },
+    ],
+  },
   qualityAssurance: {
     description:
       "Our Berthing & Jetty Services adhere to the highest standards of safety and operational excellence. We implement rigorous quality control measures throughout our operations to ensure secure and efficient berthing for all vessels.",
@@ -122,9 +121,8 @@ steps: [
       // },
     ],
   },
- 
 
   emergencyServices:
     "We offer priority berthing services for vessels requiring emergency docking or support. Our rapid response team can provide immediate assistance for vessels in distress or requiring urgent services.",
-  emergencyPhone: "+234 913 9381 685",
+  emergencyPhone: "+234 704 7000 236, +234 903 9113 471",
 };
