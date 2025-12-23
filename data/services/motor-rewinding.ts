@@ -60,11 +60,7 @@ export const motorRewindingData = {
   overview:
     "Our services for rewinding electric motors and generators provide complete repair, maintenance, and rewinding solutions for motors rated up to 650 kW and generators up to 750 kVA. With specialized equipment and skilled technicians, we restore your equipment to peak performance, extending its lifespan and enhancing operational efficiency.",
   keyFeatures: [
-<<<<<<< HEAD
-    "Comprehensive motor assessment and diagnostics",
-=======
     "Comprehensive motor & generator assessment and diagnostics",
->>>>>>> 2b7670e164e1f72944d7a64a3518733eab627b5b
     "Precision rewinding for motors and generators",
     "Modern testing and quality verification",
     "Preventive maintenance programs",

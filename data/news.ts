@@ -17,6 +17,41 @@ const sortByNewestDate = (a: Article, b: Article): number =>
 // All articles in one array
 const allArticles: Article[] = [
   {
+  "title": "Naval Dockyard Limited End of Year Celebrations and Award Night 2025 recognizes excellence and outstanding contributions",
+  "slug": "ndl-award-night-2025",
+  "excerpt": "Naval Dockyard Limited held its annual Dinner and Award Night on December 18, 2025, celebrating a productive year while recognizing and rewarding deserving personnel, staff, and partners for their outstanding contributions to the yard's success.",
+  "content": "As part of the end-of-year activities for 2025, Naval Dockyard Limited held a prestigious Dinner and Award Night on December 18, 2025. The occasion served as a social function to unwind from a very busy and productive business year, while recognizing and rewarding excellence among deserving personnel, staff, and partners of the yard.\n\nThe programme aligns with the philosophy of the Chief of the Naval Staff, Vice Admiral Idi Abbas (Admiralty Medal), who sincerely believes in recognizing and rewarding excellence. This commitment to acknowledging outstanding performance has become a cornerstone of the Nigerian Navy's approach to personnel motivation and organizational development.\n\nThe dress theme for the evening was National Traditional wears and outfits, creating a vibrant display of Nigeria's rich cultural heritage. Guests were treated to a diverse menu featuring several local and international cuisines, ensuring a memorable culinary experience for all attendees.\n\nThe highlight of the evening was the award ceremony honoring deserving individuals who have served the yard with distinction. Awards were presented to staff who have distinguished themselves in character and productivity across various departments, celebrating their exceptional contributions to Naval Dockyard Limited's success.\n\nThe occasion was graced by distinguished personalities from both the military and private sectors. The Special Guest of Honour, Air Vice Marshal IN ILO, delivered an inspiring address in which he expressed surprise, happiness, and amazement at the level of work being carried out at NDL. He encouraged everyone to continue giving their best for the growth of the yard, reinforcing the importance of sustained excellence and dedication.\n\nIt was a joyous occasion filled with celebration, camaraderie, and abundant refreshments, as attendees enjoyed the festive atmosphere and reflected on a year of remarkable achievements.",
+  "image": "/images/img/award-night-01.JPG",
+  "additionalImages": [
+    "/images/img/award-night-02.JPG",
+    "/images/img/award-night-03.JPG",
+    "/images/img/award-night-04.JPG",
+    "/images/img/award-night-05.JPG",
+    "/images/img/award-night-06.JPG"
+  ],
+  "date": "December 18, 2025",
+  "author": "Info",
+  "category": "Events"
+},
+  {
+  "title": "Admiral Superintendent Naval Dockyard Limited Novelty Volleyball Match celebrates sportsmanship and teamwork",
+  "slug": "ndl-novelty-volleyball-match-2025",
+  "excerpt": "The Naval Dockyard Limited Spikers emerged victorious in an exciting novelty volleyball match against the Dodan Warriors, as part of end-of-year activities aimed at fostering team spirit, mental sharpness, and overall well-being.",
+  "content": "As part of the end-of-year activities for 2025, Naval Dockyard Limited hosted a thrilling Novelty Volleyball Match on December 17, 2025, which was played and enjoyed with great enthusiasm, fellowship, and sportsmanship between the Naval Dockyard Limited Spikers Team and the Dodan Warriors.\n\nThe match began with an inspiring opening remark from the Admiral Superintendent Naval Dockyard Limited, Rear Admiral IE Shehu. Following his address, the athletes were warmly greeted with handshakes from the ASNDL and other senior officers present, lifting the team spirit of the athletes and setting an encouraging tone for the competition.\n\nThe competition was designed to foster strong team spirit, enhance mental sharpness and alertness, and promote overall health and well-being among participants. It was also tailored to the vision of the Admiral Superintendent to celebrate sportsmanship and teamwork, thereby strengthening the bonds that unite all participants and athletes.\n\nThe volleyball match delivered an exciting finish, ending in triumph for the NDL Spikers as champions, who secured victory with two straight wins over the Dodan Warriors. The dominant performance showcased the dedication, discipline, and athletic prowess of the winning team.\n\nA vote of thanks was given by Commodore OA Teniola, who served as Chairman of the Planning Committee. The event concluded on a high note, celebrating athleticism, mutual support, team spirit, discipline, and passion. The occasion was commemorated with a group photograph featuring all players, match officials, senior officers, and the ASNDL, capturing the camaraderie and unity that defined this memorable sporting event.",
+  "image": "/images/img/admiralty-cup-01.jpeg",
+  "additionalImages": [
+    "/images/img/admiralty-cup-02.jpeg",
+    "/images/img/admiralty-cup-03.jpeg",
+    "/images/img/admiralty-cup-04.jpeg",
+    "/images/img/admiralty-cup-05.jpeg",
+    "/images/img/admiralty-cup-06.jpeg",
+    "/images/img/admiralty-cup-07.jpeg"
+  ],
+  "date": "December 17, 2025",
+  "author": "Info",
+  "category": "Sports"
+},
+  {
     "title":
       "Nigeria Society of Engineers annual conference highlights Naval Dockyard’s role in engineering the Blue Economy",
     "slug": "ndl-nse-conference-2025",
