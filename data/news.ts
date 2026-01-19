@@ -17,6 +17,22 @@ const sortByNewestDate = (a: Article, b: Article): number =>
 // All articles in one array
 const allArticles: Article[] = [
   {
+  "title": "Flag Officer Commanding Western Naval Command Pays Courtesy Visit to Naval Dockyard Limited",
+  "slug": "foc-western-naval-command-courtesy-visit-ndl-2026",
+  "excerpt": "The Flag Officer Commanding Western Naval Command, Rear Admiral Abubakar Abdulahi Mustapha, paid a courtesy visit to the Admiral Superintendent, Naval Dockyard Limited, on January 8, 2026, aimed at strengthening institutional collaboration and enhancing operational capabilities.",
+  "content": "The Flag Officer Commanding Western Naval Command, Rear Admiral Abubakar Abdulahi Mustapha GSS, psc+, MSc, MA, USNI, mni, paid a courtesy visit to the Admiral Superintendent, Naval Dockyard Limited, on Thursday, January 8, 2026.\n\nThe visit was part of ongoing efforts to strengthen the existing professional relationship between the Western Naval Command and Naval Dockyard Limited. During the engagement, discussions focused on fostering closer collaboration to enhance operational efficiency, maintenance support, and overall naval capabilities.\n\nRear Admiral Mustapha emphasized the strategic importance of Naval Dockyard Limited to the Nigerian Navy, particularly in supporting fleet readiness and sustaining maritime operations within the Western Naval Command’s area of responsibility.\n\nThe Admiral Superintendent, Naval Dockyard Limited, expressed appreciation for the visit and reaffirmed the Dockyard’s commitment to providing timely, high-quality technical support and services in line with the Navy’s operational objectives.\n\nThe courtesy call further reinforced the shared commitment of both institutions to deepening cooperation, strengthening capacity, and advancing the Nigerian Navy’s mission readiness.",
+  "image": "/images/img/wnc-courtesy-visit-01.JPG",
+  "additionalImages": [
+    "/images/img/wnc-courtesy-visit-02.JPG",
+    "/images/img/wnc-courtesy-visit-03.JPG",
+    "/images/img/wnc-courtesy-visit-04.JPG"
+  ],
+  "date": "January 8, 2026",
+  "author": "Info",
+  "category": "Official Visits"
+},
+
+  {
   "title": "Naval Dockyard Limited End of Year Celebrations and Award Night 2025 recognizes excellence and outstanding contributions",
   "slug": "ndl-award-night-2025",
   "excerpt": "Naval Dockyard Limited held its annual Dinner and Award Night on December 18, 2025, celebrating a productive year while recognizing and rewarding deserving personnel, staff, and partners for their outstanding contributions to the yard's success.",
