@@ -17,6 +17,23 @@ const sortByNewestDate = (a: Article, b: Article): number =>
 // All articles in one array
 const allArticles: Article[] = [
   {
+  "title": "Commandant, Nigerian Armed Forces Resettlement Centre Pays Courtesy Visit to Naval Dockyard Limited",
+  "slug": "nafrc-commandant-courtesy-visit-ndl-2026",
+  "excerpt": "The Commandant of the Nigerian Armed Forces Resettlement Centre (NAFRC), Oshodi, Air Vice Marshal Nnaemeke Ignatius Ilo, paid a courtesy visit to Naval Dockyard Limited on January 23, 2026, to strengthen ties and explore areas of institutional collaboration.",
+  "content": "The Commandant of the Nigerian Armed Forces Resettlement Centre (NAFRC), Oshodi, Air Vice Marshal Nnaemeke Ignatius Ilo, paid a courtesy visit to Naval Dockyard Limited (NDL) on Friday, January 23, 2026.\n\nThe visit provided an opportunity for familiarization and constructive engagement between both institutions, with discussions centered on identifying potential areas of collaboration. Emphasis was placed on fostering a strong working relationship that would be mutually beneficial.\n\nIn his remarks, Air Vice Marshal Ilo underscored the importance of inter-agency cooperation and expressed NAFRC’s keen interest in partnering with Naval Dockyard Limited. He highlighted the potential of leveraging NDL’s engineering expertise and technical services to support the training and resettlement objectives of the Centre.\n\nThe management of Naval Dockyard Limited welcomed the Commandant and reiterated the Dockyard’s readiness to collaborate in areas aligned with its core competencies, particularly in engineering support and technical capacity development.\n\nThe courtesy visit reinforced the shared commitment of both institutions to collaboration, capacity building, and the effective utilization of technical expertise in support of national defence and resettlement initiatives.",
+  "image": "/images/img/nafrc-courtesy-visit-01.JPG",
+  "additionalImages": [
+    "/images/img/nafrc-courtesy-visit-02.JPG",
+    "/images/img/nafrc-courtesy-visit-03.JPG",
+    "/images/img/nafrc-courtesy-visit-04.JPG",
+    "/images/img/nafrc-courtesy-visit-05.JPG"
+  ],
+  "date": "January 23, 2026",
+  "author": "Info",
+  "category": "Official Visits"
+},
+
+  {
   "title": "Flag Officer Commanding Western Naval Command Pays Courtesy Visit to Naval Dockyard Limited",
   "slug": "foc-western-naval-command-courtesy-visit-ndl-2026",
   "excerpt": "The Flag Officer Commanding Western Naval Command, Rear Admiral Abubakar Abdulahi Mustapha, paid a courtesy visit to the Admiral Superintendent, Naval Dockyard Limited, on January 8, 2026, aimed at strengthening institutional collaboration and enhancing operational capabilities.",
