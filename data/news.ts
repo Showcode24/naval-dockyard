@@ -25,13 +25,14 @@ const allArticles: Article[] = [
   "additionalImages": [
     "/images/img/wnc-courtesy-visit-02.JPG",
     "/images/img/wnc-courtesy-visit-03.JPG",
-    "/images/img/wnc-courtesy-visit-04.JPG"
+    "/images/img/wnc-courtesy-visit-04.JPG",
+    "/images/img/wnc-courtesy-visit-05.JPG",
+    "/images/img/wnc-courtesy-visit-06.JPG"
   ],
   "date": "January 8, 2026",
   "author": "Info",
   "category": "Official Visits"
 },
-
   {
   "title": "Naval Dockyard Limited End of Year Celebrations and Award Night 2025 recognizes excellence and outstanding contributions",
   "slug": "ndl-award-night-2025",
@@ -88,7 +89,6 @@ const allArticles: Article[] = [
     "author": "Info",
     "category": "Maritime",
   },
-
   {
     "title":
       "Naval Dockyard Limited Celebrates Shipping of Stripes for Newly Promoted Officers",
