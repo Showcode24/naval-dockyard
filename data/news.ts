@@ -17,6 +17,24 @@ const sortByNewestDate = (a: Article, b: Article): number =>
 // All articles in one array
 const allArticles: Article[] = [
   {
+  "title": "Naval Dockyard Limited Hosts 55th Pakistan Navy Staff Course Delegation",
+  "slug": "55th-pakistan-navy-staff-course-visit-ndl-2026",
+  "excerpt": "Naval Dockyard Limited hosted the delegation of the 55th Pakistan Navy Staff Course on 5 February 2026, as part of activities aimed at fostering professional engagement and strengthening strategic partnerships in maritime operations and engineering.",
+  "content": "Naval Dockyard Limited (NDL) hosted the delegation of the 55th Pakistan Navy Staff Course on Wednesday, 5 February 2026, in what was described as a proud and significant engagement.\n\nThe visit featured structured briefs, guided tours, and detailed insights into the operations and activities of the Dockyard. These engagements provided the delegation with a comprehensive understanding of NDL’s core functions, capabilities, and contributions to maritime engineering and operations.\n\nDuring the interaction, emphasis was placed on the Dockyard’s commitment to excellence, innovation, and operational efficiency in support of naval and maritime requirements. The delegation was taken through key areas of the yard, offering first-hand exposure to ongoing projects and technical processes.\n\nThe visit further served as a platform for professional exchange and mutual understanding, reinforcing strategic partnerships and strengthening ties between Naval Dockyard Limited and the Pakistan Navy.",
+  "image": "/images/img/pakistan-navy-staff-course-visit-01.jpeg",
+  "additionalImages": [
+    "/images/img/pakistan-navy-staff-course-visit-02.jpeg",
+    "/images/img/pakistan-navy-staff-course-visit-03.jpeg",
+    "/images/img/pakistan-navy-staff-course-visit-04.jpeg",
+    "/images/img/pakistan-navy-staff-course-visit-05.jpeg",
+    "/images/img/pakistan-navy-staff-course-visit-06.jpeg",
+  ],
+  "date": "February 5, 2026",
+  "author": "Info",
+  "category": "Official Visits"
+},
+
+  {
   "title": "Commandant, Nigerian Armed Forces Resettlement Centre Pays Courtesy Visit to Naval Dockyard Limited",
   "slug": "nafrc-commandant-courtesy-visit-ndl-2026",
   "excerpt": "The Commandant of the Nigerian Armed Forces Resettlement Centre (NAFRC), Oshodi, Air Vice Marshal Nnaemeke Ignatius Ilo, paid a courtesy visit to Naval Dockyard Limited on January 23, 2026, to strengthen ties and explore areas of institutional collaboration.",
