@@ -71,7 +71,7 @@ export default function JobDetailPage() {
 
     try {
       // Convert the File to base64 before sending via JSON.
-      // A File object cannot be serialized to JSON directly — it becomes {}
+      // A File object cannot be serialized to JSON directly — it becomes empty{}
       let resumePayload = null;
       if (formData.resume) {
         const arrayBuffer = await formData.resume.arrayBuffer();
