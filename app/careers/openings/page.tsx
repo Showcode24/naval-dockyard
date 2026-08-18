@@ -7,7 +7,7 @@ import { jobOpeningsData } from "@/data/careers/openings"
 import { Input } from "@/components/ui/input"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 import { Badge } from "@/components/ui/badge"
-import { Search, MapPin, Briefcase, Clock, ChevronRight } from "lucide-react"
+import { Search, MapPin, Briefcase, Clock, CalendarClock, ChevronRight } from "lucide-react"
 import AnimatedHero from "@/components/ui/animated-hero"
 
 export default function JobOpeningsPage() {
@@ -134,6 +134,12 @@ export default function JobOpeningsPage() {
                             <Clock className="h-4 w-4 mr-2" />
                             Posted {job.postedDate}
                           </div>
+                          {job.deadline && (
+                            <div className="flex items-center">
+                              <CalendarClock className="h-4 w-4 mr-2" />
+                              Deadline: {job.deadline}
+                            </div>
+                          )}
                         </div>
 
                         <p className="text-muted-foreground mb-6">{job.description}</p>
@@ -203,8 +209,6 @@ export default function JobOpeningsPage() {
     </>
   )
 }
-
-
 
 
 

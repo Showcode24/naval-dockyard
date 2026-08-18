@@ -1,41 +1,57 @@
-"use client"
+"use client";
 
-import type React from "react"
+import type React from "react";
 
-import { useState } from "react"
-import { Button } from "@/components/ui/button"
-import { Input } from "@/components/ui/input"
-import { Textarea } from "@/components/ui/textarea"
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
-import { Label } from "@/components/ui/label"
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
-import { contactData } from "@/data/contact"
-import { MapPin, Phone, Mail, Clock, CheckCircle2, Ship, FileText, Calendar, Loader2 } from "lucide-react"
-import { submitContactForm } from "@/lib/actions"
-import { useToast } from "@/components/ui/use-toast"
-import { collection, addDoc } from "firebase/firestore"
-import { db } from "@/firebaseClient"
+import { useState } from "react";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
+import { Label } from "@/components/ui/label";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { contactData } from "@/data/contact";
+import {
+  MapPin,
+  Phone,
+  Mail,
+  Clock,
+  CheckCircle2,
+  Ship,
+  FileText,
+  Calendar,
+  Loader2,
+} from "lucide-react";
+import { submitContactForm } from "@/lib/actions";
+import { useToast } from "@/components/ui/use-toast";
+import { collection, addDoc } from "firebase/firestore";
+import { db } from "@/firebaseClient";
 
-type TabType = "quote" | "support" | "info"
+type TabType = "quote" | "support" | "info";
 
 interface FormState {
-  name: string
-  email: string
-  phone: string
-  company: string
-  serviceType: string
-  vesselType: string
-  vesselLocation: string
-  projectTimeline: string
-  message: string
-  projectId: string
-  issueType: string
-  issueDetails: string
+  name: string;
+  email: string;
+  phone: string;
+  company: string;
+  serviceType: string;
+  vesselType: string;
+  vesselLocation: string;
+  projectTimeline: string;
+  message: string;
+  projectId: string;
+  issueType: string;
+  issueDetails: string;
 }
 
 export default function ContactPage() {
-  const { toast } = useToast()
-  const [activeTab, setActiveTab] = useState<TabType>("quote")
+  const { toast } = useToast();
+  const [activeTab, setActiveTab] = useState<TabType>("quote");
 
   const [formState, setFormState] = useState<FormState>({
     name: "",
@@ -50,34 +66,46 @@ export default function ContactPage() {
     projectId: "",
     issueType: "",
     issueDetails: "",
-  })
+  });
 
-  const [isSubmitted, setIsSubmitted] = useState(false)
-  const [isSubmitting, setIsSubmitting] = useState(false)
-  const [error, setError] = useState<string | null>(null)
+  const [isSubmitted, setIsSubmitted] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [error, setError] = useState<string | null>(null);
 
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
-    const { name, value } = e.target
-    setFormState((prev) => ({ ...prev, [name]: value }))
-  }
+  const handleChange = (
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
+  ) => {
+    const { name, value } = e.target;
+    setFormState((prev) => ({ ...prev, [name]: value }));
+  };
 
   const handleSelectChange = (field: keyof FormState, value: string) => {
-    setFormState((prev) => ({ ...prev, [field]: value }))
-  }
+    setFormState((prev) => ({ ...prev, [field]: value }));
+  };
 
   const handleTabChange = (value: string) => {
-    setActiveTab(value as TabType)
-    setIsSubmitted(false)
-    setError(null)
-  }
+    setActiveTab(value as TabType);
+    setIsSubmitted(false);
+    setError(null);
+  };
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
-    e.preventDefault()
-    setIsSubmitting(true)
-    setError("")
+    e.preventDefault();
+    setIsSubmitting(true);
+    setError("");
 
     try {
-      const { name, email, phone, company, serviceType, vesselType, vesselLocation, projectTimeline, message } = formState
+      const {
+        name,
+        email,
+        phone,
+        company,
+        serviceType,
+        vesselType,
+        vesselLocation,
+        projectTimeline,
+        message,
+      } = formState;
 
       //  Step 1: Save to Firestore (instead of Supabase)
       await addDoc(collection(db, "quote_requests"), {
@@ -94,7 +122,7 @@ export default function ContactPage() {
         issueType: formState.issueType,
         issueDetails: formState.issueDetails,
         createdAt: new Date().toISOString(),
-      })
+      });
 
       // Step 2: Send email notification via server action
       const emailResult = await submitContactForm({
@@ -110,7 +138,7 @@ export default function ContactPage() {
         projectId: formState.projectId,
         issueType: formState.issueType,
         issueDetails: formState.issueDetails,
-      })
+      });
 
       if (!emailResult.success) {
         toast({
@@ -118,10 +146,10 @@ export default function ContactPage() {
           description:
             "Your request was saved, but we couldn't send a confirmation email. Our team will still contact you shortly.",
           variant: "default",
-        })
+        });
       }
 
-      setIsSubmitted(true)
+      setIsSubmitted(true);
       // Reset form
       setFormState({
         name: "",
@@ -136,15 +164,14 @@ export default function ContactPage() {
         projectId: "",
         issueType: "",
         issueDetails: "",
-      })
+      });
     } catch (err) {
-      console.error("Error submitting form:", err)
-      setError("An unexpected error occurred.")
+      console.error("Error submitting form:", err);
+      setError("An unexpected error occurred.");
     } finally {
-      setIsSubmitting(false)
+      setIsSubmitting(false);
     }
-  }
-
+  };
 
   return (
     <>
@@ -155,7 +182,8 @@ export default function ContactPage() {
           <div className="max-w-3xl">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">Contact Us</h1>
             <p className="text-xl text-gray-200">
-              Get in touch with our team for service inquiries, quotes, or support
+              Get in touch with our team for service inquiries, quotes, or
+              support
             </p>
           </div>
         </div>
@@ -163,7 +191,11 @@ export default function ContactPage() {
 
       <section className="py-16 md:py-24">
         <div className="container mx-auto px-4">
-          <Tabs defaultValue="quote" className="mb-12" onValueChange={handleTabChange}>
+          <Tabs
+            defaultValue="quote"
+            className="mb-12"
+            onValueChange={handleTabChange}
+          >
             <div className="flex justify-center mb-8">
               <TabsList className="grid grid-cols-3 w-full max-w-md">
                 <TabsTrigger value="quote">Get a Quote</TabsTrigger>
@@ -177,8 +209,9 @@ export default function ContactPage() {
                 <div className="lg:col-span-1">
                   <h2 className="text-3xl font-bold mb-6">Request a Quote</h2>
                   <p className="text-muted-foreground mb-8">
-                    Fill out the form to receive a detailed quote for your vessel repair, maintenance, or engineering
-                    needs. Our team will respond within 24 hours.
+                    Fill out the form to receive a detailed quote for your
+                    vessel repair, maintenance, or engineering needs. Our team
+                    will respond within 24 hours.
                   </p>
 
                   <div className="space-y-6">
@@ -199,8 +232,8 @@ export default function ContactPage() {
                       <div>
                         <h3 className="font-medium">What to Include</h3>
                         <p className="text-muted-foreground text-sm mt-1">
-                          For the most accurate quote, please include vessel details, scope of work and preferred
-                          timeline.
+                          For the most accurate quote, please include vessel
+                          details, scope of work and preferred timeline.
                         </p>
                       </div>
                     </div>
@@ -225,17 +258,24 @@ export default function ContactPage() {
                       <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
                         <CheckCircle2 className="w-8 h-8 text-primary" />
                       </div>
-                      <h3 className="text-2xl font-bold mb-4">Quote Request Sent!</h3>
+                      <h3 className="text-2xl font-bold mb-4">
+                        Quote Request Sent!
+                      </h3>
                       <p className="text-muted-foreground max-w-md mb-6">
-                        Thank you for contacting Naval Dockyard. Our team will review your project requirements and get
-                        back to you with a detailed quote within 24-48 hours. We've sent a confirmation email to your
-                        inbox.
+                        Thank you for contacting Naval Dockyard. Our team will
+                        review your project requirements and get back to you
+                        with a detailed quote within 24-48 hours. We've sent a
+                        confirmation email to your inbox.
                       </p>
-                      <Button onClick={() => setIsSubmitted(false)}>Submit Another Request</Button>
+                      <Button onClick={() => setIsSubmitted(false)}>
+                        Submit Another Request
+                      </Button>
                     </div>
                   ) : (
                     <>
-                      <h2 className="text-2xl font-bold mb-6">Service Quote Request</h2>
+                      <h2 className="text-2xl font-bold mb-6">
+                        Service Quote Request
+                      </h2>
                       {error && (
                         <div className="bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded mb-6">
                           {error}
@@ -282,7 +322,9 @@ export default function ContactPage() {
                             />
                           </div>
                           <div className="space-y-2">
-                            <Label htmlFor="company">Company/Organization</Label>
+                            <Label htmlFor="company">
+                              Company/Organization
+                            </Label>
                             <Input
                               id="company"
                               name="company"
@@ -298,18 +340,22 @@ export default function ContactPage() {
                             <Label htmlFor="serviceType">Service Type*</Label>
                             <Select
                               value={formState.serviceType}
-                              onValueChange={(value) => handleSelectChange("serviceType", value)}
+                              onValueChange={(value) =>
+                                handleSelectChange("serviceType", value)
+                              }
                               required
                             >
                               <SelectTrigger id="serviceType">
                                 <SelectValue placeholder="Select a service type" />
                               </SelectTrigger>
                               <SelectContent>
-                                {contactData.serviceTypes.map((service, index) => (
-                                  <SelectItem key={index} value={service}>
-                                    {service}
-                                  </SelectItem>
-                                ))}
+                                {contactData.serviceTypes.map(
+                                  (service, index) => (
+                                    <SelectItem key={index} value={service}>
+                                      {service}
+                                    </SelectItem>
+                                  )
+                                )}
                               </SelectContent>
                             </Select>
                           </div>
@@ -317,7 +363,9 @@ export default function ContactPage() {
                             <Label htmlFor="vesselType">Vessel Type*</Label>
                             <Select
                               value={formState.vesselType}
-                              onValueChange={(value) => handleSelectChange("vesselType", value)}
+                              onValueChange={(value) =>
+                                handleSelectChange("vesselType", value)
+                              }
                               required
                             >
                               <SelectTrigger id="vesselType">
@@ -333,33 +381,39 @@ export default function ContactPage() {
                             </Select>
                           </div>
                         </div>
-                                                  <div className="space-y-2">
-                            <Label htmlFor="phone">Vessel Location*</Label>
-                            <Input
-                              id="vesselLocation"
-                              name="vesselLocation"
-                              value={formState.vesselLocation}
-                              onChange={handleChange}
-                              placeholder="Enter your Vessel's location"
-                              required
-                            />
-                          </div>
                         <div className="space-y-2">
-                          <Label htmlFor="projectTimeline">Project Timeline*</Label>
+                          <Label htmlFor="phone">Vessel Location*</Label>
+                          <Input
+                            id="vesselLocation"
+                            name="vesselLocation"
+                            value={formState.vesselLocation}
+                            onChange={handleChange}
+                            placeholder="Enter your Vessel's location"
+                            required
+                          />
+                        </div>
+                        <div className="space-y-2">
+                          <Label htmlFor="projectTimeline">
+                            Project Timeline*
+                          </Label>
                           <Select
                             value={formState.projectTimeline}
-                            onValueChange={(value) => handleSelectChange("projectTimeline", value)}
+                            onValueChange={(value) =>
+                              handleSelectChange("projectTimeline", value)
+                            }
                             required
                           >
                             <SelectTrigger id="projectTimeline">
                               <SelectValue placeholder="Select timeline" />
                             </SelectTrigger>
                             <SelectContent>
-                              {contactData.projectTimelines.map((timeline, index) => (
-                                <SelectItem key={index} value={timeline}>
-                                  {timeline}
-                                </SelectItem>
-                              ))}
+                              {contactData.projectTimelines.map(
+                                (timeline, index) => (
+                                  <SelectItem key={index} value={timeline}>
+                                    {timeline}
+                                  </SelectItem>
+                                )
+                              )}
                             </SelectContent>
                           </Select>
                         </div>
@@ -377,10 +431,15 @@ export default function ContactPage() {
                           />
                         </div>
 
-                        <Button type="submit" className="w-full md:w-auto" disabled={isSubmitting}>
+                        <Button
+                          type="submit"
+                          className="w-full md:w-auto"
+                          disabled={isSubmitting}
+                        >
                           {isSubmitting ? (
                             <>
-                              <Loader2 className="mr-2 h-4 w-4 animate-spin" /> Sending...
+                              <Loader2 className="mr-2 h-4 w-4 animate-spin" />{" "}
+                              Sending...
                             </>
                           ) : (
                             "Request Quote"
@@ -398,8 +457,8 @@ export default function ContactPage() {
                 <div className="lg:col-span-1">
                   <h2 className="text-3xl font-bold mb-6">Support</h2>
                   <p className="text-muted-foreground mb-8">
-                    Need assistance with an ongoing project or have technical questions? Our support team is ready to
-                    help.
+                    Need assistance with an ongoing project or have technical
+                    questions? Our support team is ready to help.
                   </p>
 
                   <div className="space-y-6">
@@ -409,8 +468,6 @@ export default function ContactPage() {
                         <h3 className="font-medium">Phone Support</h3>
                         <p className="text-muted-foreground">
                           Main: {contactData.phone}
-                          <br />
-                          Emergency: {contactData.emergencyPhone}
                         </p>
                       </div>
                     </div>
@@ -421,8 +478,6 @@ export default function ContactPage() {
                         <h3 className="font-medium">Email Support</h3>
                         <p className="text-muted-foreground">
                           General: {contactData.email}
-                          <br />
-                          Technical: {contactData.serviceEmail}
                         </p>
                       </div>
                     </div>
@@ -431,8 +486,12 @@ export default function ContactPage() {
                       <Clock className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
                       <div>
                         <h3 className="font-medium">Support Hours</h3>
-                        <p className="text-muted-foreground">{contactData.hours}</p>
-                        <p className="text-xs text-muted-foreground mt-1">Emergency support available 24/7</p>
+                        <p className="text-muted-foreground">
+                          {contactData.hours}
+                        </p>
+                        <p className="text-xs text-muted-foreground mt-1">
+                          Emergency support available 24/7
+                        </p>
                       </div>
                     </div>
                   </div>
@@ -445,16 +504,24 @@ export default function ContactPage() {
                         <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
                           <CheckCircle2 className="w-8 h-8 text-primary" />
                         </div>
-                        <h3 className="text-2xl font-bold mb-4">Support Request Received!</h3>
+                        <h3 className="text-2xl font-bold mb-4">
+                          Support Request Received!
+                        </h3>
                         <p className="text-muted-foreground max-w-md mb-6">
-                          Thank you for contacting our support team. We'll review your request and respond as quickly as
-                          possible. A confirmation email has been sent to your inbox.
+                          Thank you for contacting our support team. We'll
+                          review your request and respond as quickly as
+                          possible. A confirmation email has been sent to your
+                          inbox.
                         </p>
-                        <Button onClick={() => setIsSubmitted(false)}>Submit Another Request</Button>
+                        <Button onClick={() => setIsSubmitted(false)}>
+                          Submit Another Request
+                        </Button>
                       </div>
                     ) : (
                       <>
-                        <h2 className="text-2xl font-bold mb-6">Technical Support Request</h2>
+                        <h2 className="text-2xl font-bold mb-6">
+                          Technical Support Request
+                        </h2>
                         {error && (
                           <div className="bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded mb-6">
                             {error}
@@ -516,17 +583,27 @@ export default function ContactPage() {
                             <Label htmlFor="serviceType">Issue Type*</Label>
                             <Select
                               value={formState.serviceType}
-                              onValueChange={(value) => handleSelectChange("serviceType", value)}
+                              onValueChange={(value) =>
+                                handleSelectChange("serviceType", value)
+                              }
                               required
                             >
                               <SelectTrigger id="serviceType">
                                 <SelectValue placeholder="Select issue type" />
                               </SelectTrigger>
                               <SelectContent>
-                                <SelectItem value="technical">Technical Issue</SelectItem>
-                                <SelectItem value="billing">Billing Question</SelectItem>
-                                <SelectItem value="scheduling">Scheduling</SelectItem>
-                                <SelectItem value="quality">Quality Concern</SelectItem>
+                                <SelectItem value="technical">
+                                  Technical Issue
+                                </SelectItem>
+                                <SelectItem value="billing">
+                                  Billing Question
+                                </SelectItem>
+                                <SelectItem value="scheduling">
+                                  Scheduling
+                                </SelectItem>
+                                <SelectItem value="quality">
+                                  Quality Concern
+                                </SelectItem>
                                 <SelectItem value="other">Other</SelectItem>
                               </SelectContent>
                             </Select>
@@ -545,10 +622,15 @@ export default function ContactPage() {
                             />
                           </div>
 
-                          <Button type="submit" className="w-full md:w-auto" disabled={isSubmitting}>
+                          <Button
+                            type="submit"
+                            className="w-full md:w-auto"
+                            disabled={isSubmitting}
+                          >
                             {isSubmitting ? (
                               <>
-                                <Loader2 className="mr-2 h-4 w-4 animate-spin" /> Sending...
+                                <Loader2 className="mr-2 h-4 w-4 animate-spin" />{" "}
+                                Sending...
                               </>
                             ) : (
                               "Submit Support Request"
@@ -565,9 +647,12 @@ export default function ContactPage() {
             <TabsContent value="info">
               <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
                 <div className="lg:col-span-1">
-                  <h2 className="text-3xl font-bold mb-6">Contact Information</h2>
+                  <h2 className="text-3xl font-bold mb-6">
+                    Contact Information
+                  </h2>
                   <p className="text-muted-foreground mb-8">
-                    For general inquiries, directions, or information about our services, use the contact details below.
+                    For general inquiries, directions, or information about our
+                    services, use the contact details below.
                   </p>
 
                   <div className="space-y-6">
@@ -575,7 +660,9 @@ export default function ContactPage() {
                       <MapPin className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
                       <div>
                         <h3 className="font-medium">Dockyard Location</h3>
-                        <p className="text-muted-foreground">{contactData.address}</p>
+                        <p className="text-muted-foreground">
+                          {contactData.address}
+                        </p>
                       </div>
                     </div>
 
@@ -583,10 +670,12 @@ export default function ContactPage() {
                       <Phone className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
                       <div>
                         <h3 className="font-medium">Phone</h3>
-                        <p className="text-muted-foreground">{contactData.phone}</p>
-                        <p className="text-xs text-muted-foreground mt-1">
-                          For emergency support: {contactData.emergencyPhone}
+                        <p className="text-muted-foreground">
+                          {contactData.phone}
                         </p>
+                        {/* <p className="text-xs text-muted-foreground mt-1">
+                          For emergency support: {contactData.emergencyPhone}
+                        </p> */}
                       </div>
                     </div>
 
@@ -594,10 +683,12 @@ export default function ContactPage() {
                       <Mail className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
                       <div>
                         <h3 className="font-medium">Email</h3>
-                        <p className="text-muted-foreground">{contactData.email}</p>
-                        <p className="text-xs text-muted-foreground mt-1">
-                          For service inquiries: {contactData.serviceEmail}
+                        <p className="text-muted-foreground">
+                          {contactData.email}
                         </p>
+                        {/* <p className="text-xs text-muted-foreground mt-1">
+                          For service inquiries: {contactData.serviceEmail}
+                        </p> */}
                       </div>
                     </div>
 
@@ -605,8 +696,12 @@ export default function ContactPage() {
                       <Clock className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
                       <div>
                         <h3 className="font-medium">Operating Hours</h3>
-                        <p className="text-muted-foreground">{contactData.hours}</p>
-                        <p className="text-xs text-muted-foreground mt-1">Emergency support available 24/7</p>
+                        <p className="text-muted-foreground">
+                          {contactData.hours}
+                        </p>
+                        <p className="text-xs text-muted-foreground mt-1">
+                          Emergency support available 24/7
+                        </p>
                       </div>
                     </div>
                   </div>
@@ -619,16 +714,23 @@ export default function ContactPage() {
                         <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
                           <CheckCircle2 className="w-8 h-8 text-primary" />
                         </div>
-                        <h3 className="text-2xl font-bold mb-4">Message Sent!</h3>
+                        <h3 className="text-2xl font-bold mb-4">
+                          Message Sent!
+                        </h3>
                         <p className="text-muted-foreground max-w-md mb-6">
-                          Thank you for your message. Our team will get back to you within 24 hours. A confirmation
-                          email has been sent to your inbox.
+                          Thank you for your message. Our team will get back to
+                          you within 24 hours. A confirmation email has been
+                          sent to your inbox.
                         </p>
-                        <Button onClick={() => setIsSubmitted(false)}>Send Another Message</Button>
+                        <Button onClick={() => setIsSubmitted(false)}>
+                          Send Another Message
+                        </Button>
                       </div>
                     ) : (
                       <>
-                        <h2 className="text-2xl font-bold mb-6">General Inquiry</h2>
+                        <h2 className="text-2xl font-bold mb-6">
+                          General Inquiry
+                        </h2>
                         {error && (
                           <div className="bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded mb-6">
                             {error}
@@ -687,10 +789,15 @@ export default function ContactPage() {
                             />
                           </div>
 
-                          <Button type="submit" className="w-full md:w-auto" disabled={isSubmitting}>
+                          <Button
+                            type="submit"
+                            className="w-full md:w-auto"
+                            disabled={isSubmitting}
+                          >
                             {isSubmitting ? (
                               <>
-                                <Loader2 className="mr-2 h-4 w-4 animate-spin" /> Sending...
+                                <Loader2 className="mr-2 h-4 w-4 animate-spin" />{" "}
+                                Sending...
                               </>
                             ) : (
                               "Send Message"
@@ -706,7 +813,9 @@ export default function ContactPage() {
           </Tabs>
 
           <div className="mt-16">
-            <h2 className="text-2xl font-bold mb-8 text-center">Our Locations</h2>
+            <h2 className="text-2xl font-bold mb-8 text-center">
+              Our Locations
+            </h2>
             <div className="rounded-lg overflow-hidden shadow-lg h-[400px]">
               <iframe
                 src="https://www.google.com/maps?q=Naval+Dockyard+Limited+Lagos+Nigeria&output=embed"
@@ -731,8 +840,8 @@ export default function ContactPage() {
                 Lagos, Nigeria
               </p>
               <p className="text-sm text-muted-foreground">
-                Our primary facility for ship repair and maintenance, including dry dock services and engineering
-                support.
+                Our primary facility for ship repair and maintenance, including
+                dry dock services and engineering support.
               </p>
             </div>
             {/* <div className="bg-background p-6 rounded-lg shadow-md border border-border">
@@ -766,5 +875,5 @@ export default function ContactPage() {
         </div>
       </section>
     </>
-  )
+  );
 }
