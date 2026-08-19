@@ -13,7 +13,7 @@ export const leadershipData = {
       position: "General Manager Plans",
       bio:
         "The General Manager Plans oversees all planning and strategic aspects of our facilities. With extensive experience in maritime planning and operations, the General Manager ensures maximum efficiency while maintaining our high quality standards.",
-      // image: "/images/executives/gm-plans-02.png",
+      image: "/images/executives/gm-plans-02.png",
     },
     {
       name: "Captain CO Obute",
