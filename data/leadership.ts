@@ -13,7 +13,7 @@ export const leadershipData = {
       position: "General Manager Plans",
       bio:
         "The General Manager Plans oversees all planning and strategic aspects of our facilities. With extensive experience in maritime planning and operations, the General Manager ensures maximum efficiency while maintaining our high quality standards.",
-      image: "/images/executives/gm-plans-02.png",
+      image: "/images/executives/gm-plans-03.png",
     },
     {
       name: "Captain CO Obute",
@@ -29,13 +29,6 @@ export const leadershipData = {
         "The General Manager Sea Trial ensures all vessels meet rigorous performance standards before delivery. The General Manager’s leadership has been crucial to maintaining our reputation for excellence.",
       image: "/images/executives/sea-trial.png",
     },
-    // {
-    //   name: "Captain O Teniola",
-    //   position: "General Manager Arsenal",
-    //   bio:
-    //     "The General Manager Arsenal oversees all aspects of naval weaponry and defense systems integration. The General Manager’s extensive background in naval armaments ensures our vessels are equipped with state-of-the-art defense capabilities.",
-    //   image: "/images/executives/gm-arsnal-02.png",
-    // },
     {
       name: "Captain MW Gana",
       position: "General Manager Yard Services",
@@ -56,14 +49,6 @@ export const leadershipData = {
     //   bio:
     //     "The General Manager Special Projects oversees the execution of high-impact initiatives and specialized programs critical to the dockyard’s strategic development. The General Manager’s leadership and project management skills drive innovation and ensure the successful delivery of complex naval undertakings.",
     //   image: "/images/executives/gm-special-services-02.png",
-    // },
-    // {
-    //   name: "Captain CO Obute",
-    //   position:
-    //     "Deputy General Manager Production & Project Coordinator SDB IV & V",
-    //   bio:
-    //     "The Deputy General Manager provides vital support in overseeing production operations and managing key strategic projects. The Deputy General Manager’s technical expertise and leadership ensure timely execution and uphold our high standards of quality and efficiency.",
-    //   image: "/images/executives/obute.png",
     // },
   ],
 };
