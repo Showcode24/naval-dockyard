@@ -132,6 +132,7 @@ export default function ContactPage() {
         company,
         serviceType,
         vesselType,
+        vesselLocation,
         projectTimeline,
         message,
         tabType: activeTab,

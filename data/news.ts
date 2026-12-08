@@ -11,8 +11,15 @@ type Article = {
   category: string;
 };
 
+// Parses dates such as "September 3, 2025" and ranges such as "November 12–13, 2025"
+// (a range sorts by its first day). Unparseable dates sort last instead of breaking the sort.
+export const parseArticleDate = (date: string): number => {
+  const time = new Date(date.replace(/(\d+)\s*[–-]\s*\d+/, "$1")).getTime();
+  return Number.isNaN(time) ? 0 : time;
+};
+
 const sortByNewestDate = (a: Article, b: Article): number =>
-  new Date(b.date).getTime() - new Date(a.date).getTime();
+  parseArticleDate(b.date) - parseArticleDate(a.date);
 
 // All articles in one array
 const allArticles: Article[] = [
@@ -132,7 +139,7 @@ const allArticles: Article[] = [
       "Naval Dockyard Limited hosted a prestigious ceremony to honour the newly promoted officers, Captain OEA Izilein and Captain O Teniola, as they received their stripes and advanced to the rank of Commodore.",
     "content":
       "The Naval Dockyard Limited (NDL) recently staged a remarkable ceremony in honour of two distinguished officers—Captain OEA Izilein and Captain O Teniola—as they were decorated with their new ranks following their promotion to Commodore. The advancement marks a significant milestone in their naval careers, earned through years of dedication, professionalism, and steadfast leadership.\n\nPresiding over the ceremony, the Chief of Naval Staff, Vice Admiral Idi Abbas, applauded the officers for their exemplary service and urged them to continue upholding the high standards that define the Nigerian Navy. He emphasized that their new responsibilities would further strengthen the Service’s leadership capacity and strategic direction.\n\nThe event was graced by the Admiral Superintendent Naval Dockyard Limited, Rear Admiral IE Shehu, senior naval officers, and an enthusiastic gathering of family members, friends, and well-wishers. Their presence heightened the celebratory atmosphere, reflecting pride, unity, and collective achievement.\n\nThe ceremony radiated joy and camaraderie as all in attendance commemorated the officers’ accomplishments. It served not only as a recognition of personal success but also as a testament to NDL’s enduring commitment to excellence, growth, and the continuous development of naval leadership.",
-    "image": "/images/img/stripe-07.png",
+    "image": "/images/img/stripe-07.jpg",
     "additionalImages": [
       "/images/img/stripe-01.jpg",
       "/images/img/stripe-02.jpg",
@@ -154,7 +161,7 @@ const allArticles: Article[] = [
       "Naval Dockyard Limited delivered a comprehensive free medical outreach at the Oniru Palace, providing essential healthcare services to residents as part of the Nigerian Navy’s 2025 End-of-Year Activities.",
     "content":
       "Naval Dockyard Limited (NDL) extended critical healthcare services to the Oniru community through a free Medical Rhapsody held at the Oniru Palace, Victoria Island. The initiative formed a key part of the Nigerian Navy’s 2025 End-of-Year Activities and aligned with ongoing Civil-Military Cooperation (CIMIC) efforts designed to support host communities.\n\nSpeaking on behalf of the Admiral Superintendent Naval Dockyard Limited, Rear Admiral Ibrahim Ele-ojo Shehu, the General Manager Plans, Commodore IU Agwu, highlighted that the medical outreach was structured to offer free medical services, enhance health awareness, and deepen civil-military relations. He noted that the programme underscores the Nigerian Navy’s commitment to fostering goodwill and delivering meaningful, people-focused interventions.\n\nResidents in attendance benefited from free medical consultations, diagnosis and treatment of common ailments, health education covering hypertension, nutrition, preventive care, and lifestyle-related conditions. The outreach also featured the distribution of essential medications and health items to support continued wellness.\n\nThe strong turnout reflected the community’s confidence in the initiative and reinforced the Navy’s longstanding commitment to improving public welfare. The exercise further strengthened mutual trust and showcased Naval Dockyard Limited’s dedication to impactful and sustainable social support.",
-    "image": "/images/img/medical-12.png",
+    "image": "/images/img/medical-12.JPG",
     "additionalImages": [
       "/images/img/medical-01.JPG",
       "/images/img/medical-02.JPG",
@@ -223,12 +230,12 @@ const allArticles: Article[] = [
       "On September 3, 2025, Naval Dockyard Limited flawlessly undocked MV Ajemisan and MV United Trader (now renamed Fiyoubo) following extensive repairs and maintenance.",
     content:
       "On Wednesday, September 3, 2025, Naval Dockyard Limited (NDL) carried out the simultaneous undocking of two merchant vessels—the MV Ajemisan and the MV United Trader (now renamed Fiyoubo). This event marked the successful completion of extensive repairs and comprehensive maintenance for both ships.\n\nThe scope of work included a complete interior overhaul, meticulous engine servicing and repairs, and thorough hull cleaning and repainting, among other critical tasks. These transformations restored the vessels to pristine condition, ensuring they returned to service in peak operational state.\n\nThe entire procedure was executed with impeccable precision, expert coordination, and zero errors—demonstrating NDL’s growing expertise and capacity in marine engineering. This achievement underscores Naval Dockyard Limited’s vital role in supporting the maritime industry and reinforces its reputation as a hub for technical excellence and operational reliability.",
-    image: "/images/mv-ajemisan-unitedtrader/undocking-01.JPG",
+    image: "/images/news/undocking-01.jpeg",
     additionalImages: [
-      "/images/mv-ajemisan-unitedtrader/undocking-02.JPG",
-      "/images/mv-ajemisan-unitedtrader/undocking-03.JPG",
-      "/images/mv-ajemisan-unitedtrader/undocking-04.JPG",
-      "/images/mv-ajemisan-unitedtrader/undocking-05.JPG",
+      "/images/news/undocking-02.jpeg",
+      "/images/news/undocking-03.jpeg",
+      "/images/news/undocking-04.jpeg",
+      "/images/news/undocking-05.jpeg",
     ],
     date: "September 3, 2025",
     author: "Info",
@@ -880,8 +887,8 @@ const allArticles: Article[] = [
       "/images/cas/cas-07.PNG",
       "/images/cas/cas-08.PNG",
       "/images/cas/cas-09.PNG",
-      "/images/cas/ca-10.PNG",
-      "/images/cas/ca-11.PNG",
+      "/images/cas/cas-10.PNG",
+      "/images/cas/cas-11.PNG",
     ],
     date: "March 1, 2025",
     author: "Info",
@@ -1013,8 +1020,8 @@ const getFeaturedArticles = (limit = 10): Article[] => {
   const featured = allArticles.filter(
     (article) =>
       importantCategories.includes(article.category) ||
-      new Date(article.date) >
-        new Date(Date.now() - 2 * 365 * 24 * 60 * 60 * 1000),
+      parseArticleDate(article.date) >
+        Date.now() - 2 * 365 * 24 * 60 * 60 * 1000,
   );
   return featured.slice(0, limit);
 };

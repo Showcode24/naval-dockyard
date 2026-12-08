@@ -63,7 +63,7 @@ export default function TenderDetailPage() {
 
   return (
     <>
-      <section className="pt-32 pb-16 bg-[url('/contact-us.jpg')] bg-cover bg-center text-white relative">
+      <section className="pt-32 pb-16 bg-[url('/images/img/contact-us.jpg')] bg-cover bg-center text-white relative">
         <div className="absolute inset-0 bg-black/70 z-0"></div>
         <div className="container mx-auto relative z-10 px-4">
           <div className="max-w-4xl">

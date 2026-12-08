@@ -29,7 +29,7 @@
 //       <AnimatedHero
 //         title="Offshore & Oil & Gas Support"
 //         subtitle="Specialized services for offshore platforms, subsea infrastructure and related marine equipment"
-//         backgroundImage="/contact-us.jpg"
+//         backgroundImage="/images/img/contact-us.jpg"
 //       />
 
 //       <section className="py-16 md:py-24">
@@ -286,3 +286,10 @@
 //   )
 // }
 
+
+// The offshore page above is disabled; return a proper 404 instead of crashing with a 500.
+import { notFound } from "next/navigation"
+
+export default function OffshoreServicePage() {
+  notFound()
+}

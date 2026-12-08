@@ -9,7 +9,7 @@ export default function NewsPage() {
       <AnimatedHero
         title="News & Updates"
         subtitle="Stay informed about the latest developments at Naval Dockyard"
-        backgroundImage="/contact-us.jpg"
+        backgroundImage="/images/img/contact-us.jpg"
       />
 
       <Suspense fallback={<NewsLoadingSkeleton />}>

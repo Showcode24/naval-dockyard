@@ -53,7 +53,7 @@ export const fabricationData = {
       title: "Metal Fabrication",
       description:
         "Design and fabrication of metal components, structures and systems for marine applications, tailored to specific vessel requirements.",
-      image: "/images/fabrication/fabrication-01.webp",
+      image: "/images/Fabrication/fabrication-01.webp",
       capabilities: [
         "Precision cutting and forming",
         "Hull and structural components",
@@ -67,7 +67,7 @@ export const fabricationData = {
       title: "Welding & Structural Engineering",
       description:
         "Specialized welding services for all marine metals, including aluminum, steel and exotic alloys, with full structural engineering capabilities.",
-      image: "/images/fabrication/fabrication-02.webp",
+      image: "/images/Fabrication/fabrication-02.webp",
       capabilities: [
         "Structural analysis and design",
         "Certified welders, welding machines and procedures for all marine applications and materials",
@@ -80,7 +80,7 @@ export const fabricationData = {
       title: "Pipe Fitting and Fabrication",
       description:
         "Manufacturing and installation of complex piping systems for all vessel applications, including fuel, water, hydraulic and specialized systems.",
-      image: "/images/fabrication/fabrication-03.webp",
+      image: "/images/Fabrication/fabrication-03.webp",
       capabilities: [
         "Pipe fabrication in various materials",
         "Complex piping system design",
@@ -93,7 +93,7 @@ export const fabricationData = {
       title: "Precision Machining",
       description:
         "Machining services for high-precision components, ensuring exact specifications for critical parts used in marine applications.",
-      image: "/images/fabrication/fabrication-04.webp",
+      image: "/images/Fabrication/fabrication-04.webp",
       capabilities: [
         "Precision milling, drilling and turning",
         "Multi-axis machining for complex geometries",
@@ -105,7 +105,7 @@ export const fabricationData = {
       title: "Mechanical System Integration",
       description:
         "Design, fabrication and installation of integrated mechanical systems, ensuring proper function and compatibility with existing vessel systems.",
-      image: "/images/fabrication/fabrication-06.webp",
+      image: "/images/Fabrication/fabrication-06.webp",
       capabilities: [
         "Propulsion system components",
         "Hydraulic system integration",
@@ -116,14 +116,14 @@ export const fabricationData = {
     },
   ],
 
-  heroImage: "/images/fabrication/fabrication-hero.webp",
+  heroImage: "/images/Fabrication/fabrication-hero.webp",
   // overviewImage: [
-  //   "/images/fabrication/fabrication-06.webp",
-  //   "/images/fabrication/painting-1.JPG",
-  //   "/images/fabrication/painting-2.JPG",
-  //   "/images/fabrication/fabrication-12.webp",
-  //   "/images/fabrication/fabrication-07.webp",
-  //   "/images/fabrication/fabrication-08.webp",
+  //   "/images/Fabrication/fabrication-06.webp",
+  //   "/images/Fabrication/painting-1.JPG",
+  //   "/images/Fabrication/painting-2.JPG",
+  //   "/images/Fabrication/fabrication-12.webp",
+  //   "/images/Fabrication/fabrication-07.webp",
+  //   "/images/Fabrication/fabrication-08.webp",
   // ],
   qualityImage: "",
 

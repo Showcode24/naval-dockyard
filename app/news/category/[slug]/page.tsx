@@ -9,6 +9,6 @@ export function generateStaticParams() {
   }))
 }
 
-export default function NewsCategoryPage({ params }: { params: { slug: string } }) {
-  return <NewsCategoryPageClient params={params} />
+export default async function NewsCategoryPage({ params }: { params: Promise<{ slug: string }> }) {
+  return <NewsCategoryPageClient params={await params} />
 }

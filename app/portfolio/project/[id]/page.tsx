@@ -17,7 +17,7 @@ export function generateStaticParams() {
   return [...militaryProjects, ...commercialProjects]
 }
 
-export default function ProjectDetailPage({ params }: { params: { id: string } }) {
-  return <ProjectDetailPageClient params={params} />
+export default async function ProjectDetailPage({ params }: { params: Promise<{ id: string }> }) {
+  return <ProjectDetailPageClient params={await params} />
 }
 

@@ -10,6 +10,7 @@ interface FormData {
   company?: string;
   serviceType?: string;
   vesselType?: string;
+  vesselLocation?: string;
   projectTimeline?: string;
   message: string;
   tabType: "quote" | "support" | "info";

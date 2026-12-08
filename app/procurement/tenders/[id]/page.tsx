@@ -9,6 +9,6 @@ export function generateStaticParams() {
   }))
 }
 
-export default function TenderDetailPage({ params }: { params: { id: string } }) {
-  return <TenderDetailPageClient params={params} />
+export default function TenderDetailPage() {
+  return <TenderDetailPageClient />
 }

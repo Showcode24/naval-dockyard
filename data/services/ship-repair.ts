@@ -72,7 +72,7 @@ export const shipRepairData = {
       title: "Electrical Systems Repair",
       description:
         "Diagnosis and repair of electrical systems, ensuring safe and efficient operation of all onboard equipment.",
-      image: "/images/fabrication/fabrication-01.webp",
+      image: "/images/Fabrication/fabrication-01.webp",
       capabilities: [
         "Maintenance and repairs of switch gears & bus bar",
         "Alternator and motor rewinding",
@@ -82,7 +82,7 @@ export const shipRepairData = {
       title: "Pipe fabrication and Networking",
       description:
         "Installation repair and maintenance of piping systems including hydraulic, cooling and fuel lines, to prevent leaks and ensure optimal performance.",
-      image: "/images/fabrication/fabrication-09.webp",
+      image: "/images/Fabrication/fabrication-09.webp",
       capabilities: [
         "Pipe welding and fabrication",
         "Valve overhaul and pressure testing",
@@ -92,7 +92,7 @@ export const shipRepairData = {
       title: "Navigation & Communication Systems",
       description:
         "Maintenance and repair of navigation and communication systems to ensure safe and reliable vessel operation.",
-      image: "/images/fabrication/fabrication-02.webp",
+      image: "/images/Fabrication/fabrication-02.webp",
       capabilities: [
         "Radar and GPS repairs",
         "Radio and satellite communication repairs",
@@ -103,7 +103,7 @@ export const shipRepairData = {
       title: "HVAC Systems Repair",
       description:
         "Repair and maintenance of heating, ventilation and air conditioning systems to ensure crew comfort and equipment reliability.",
-      image: "/images/fabrication/fabrication-10.webp",
+      image: "/images/Fabrication/fabrication-10.webp",
       capabilities: [
         "Refrigeration system repairs",
         "Ductwork cleaning and repair",

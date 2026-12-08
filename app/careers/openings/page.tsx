@@ -3,7 +3,7 @@
 import { useState } from "react"
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
-import { jobOpeningsData } from "@/data/careers/openings"
+import { jobOpeningsData, isJobClosed } from "@/data/careers/openings"
 import { Input } from "@/components/ui/input"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 import { Badge } from "@/components/ui/badge"
@@ -40,7 +40,7 @@ export default function JobOpeningsPage() {
       <AnimatedHero
         title="Job Openings"
         subtitle="Join our team of skilled professionals in the maritime industry"
-        backgroundImage="/contact-us.jpg"
+        backgroundImage="/images/img/contact-us.jpg"
       />
 
       <section className="py-16 md:py-24">
@@ -116,9 +116,10 @@ export default function JobOpeningsPage() {
                       <div key={index} className="bg-background p-6 rounded-lg shadow-sm border border-border">
                         <div className="flex flex-col md:flex-row md:items-center justify-between mb-4">
                           <h3 className="text-2xl font-bold">{job.title}</h3>
-                          <Badge variant={job.type === "Full-time" ? "default" : "secondary"} className="mt-2 md:mt-0">
-                            {job.type}
-                          </Badge>
+                          <div className="flex gap-2 mt-2 md:mt-0">
+                            {isJobClosed(job) && <Badge variant="destructive">Applications closed</Badge>}
+                            <Badge variant={job.type === "Full-time" ? "default" : "secondary"}>{job.type}</Badge>
+                          </div>
                         </div>
 
                         <div className="flex flex-wrap gap-y-2 gap-x-4 mb-4 text-sm text-muted-foreground">
@@ -265,10 +266,10 @@ export default function JobOpeningsPage() {
 //       <AnimatedHero
 //         title="Job Openings"
 //         subtitle="Join our team of skilled professionals in the maritime industry"
-//         backgroundImage="/contact-us.jpg"
+//         backgroundImage="/images/img/contact-us.jpg"
 //       />
 
-//       {/* <section className="pt-32 pb-16 bg-[url('/contact-us.jpg')] bg-cover bg-center text-white relative">
+//       {/* <section className="pt-32 pb-16 bg-[url('/images/img/contact-us.jpg')] bg-cover bg-center text-white relative">
 //         <div className="absolute inset-0 bg-black/70 z-0"></div>
 //         <div className="container mx-auto page-header-content">
 //           <div className="max-w-3xl">

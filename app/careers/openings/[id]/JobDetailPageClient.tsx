@@ -5,7 +5,7 @@ import type React from "react";
 import { useParams, notFound } from "next/navigation";
 import { useState } from "react";
 import Link from "next/link";
-import { jobOpeningsData } from "@/data/careers/openings";
+import { jobOpeningsData, isJobClosed } from "@/data/careers/openings";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import {
@@ -48,9 +48,32 @@ export default function JobDetailPage() {
     resume: null as File | null,
   });
 
+  const shareJob = (
+    network: "facebook" | "twitter" | "linkedin" | "whatsapp" | "email",
+  ) => {
+    const url = encodeURIComponent(window.location.href);
+    const text = encodeURIComponent(
+      `${job?.title ?? "Job opening"} at Naval Dockyard Limited`,
+    );
+    const links = {
+      facebook: `https://www.facebook.com/sharer/sharer.php?u=${url}`,
+      twitter: `https://twitter.com/intent/tweet?url=${url}&text=${text}`,
+      linkedin: `https://www.linkedin.com/sharing/share-offsite/?url=${url}`,
+      whatsapp: `https://wa.me/?text=${text}%20${url}`,
+      email: `mailto:?subject=${text}&body=${url}`,
+    };
+    if (network === "email") {
+      window.location.href = links.email;
+    } else {
+      window.open(links[network], "_blank", "noopener,noreferrer");
+    }
+  };
+
   if (!job) {
     notFound();
   }
+
+  const closed = isJobClosed(job);
 
   const handleInputChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
@@ -60,9 +83,21 @@ export default function JobDetailPage() {
   };
 
   const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    if (e.target.files && e.target.files[0]) {
-      setFormData((prev) => ({ ...prev, resume: e.target.files![0] }));
+    const file = e.target.files?.[0];
+    if (!file) return;
+    // The CV is sent base64-encoded in a JSON body, and hosting limits request bodies to ~4.5 MB.
+    const maxBytes = 3 * 1024 * 1024;
+    if (file.size > maxBytes) {
+      e.target.value = "";
+      setFormData((prev) => ({ ...prev, resume: null }));
+      toast({
+        title: "File too large",
+        description: "Please upload a CV smaller than 3 MB.",
+        variant: "destructive",
+      });
+      return;
     }
+    setFormData((prev) => ({ ...prev, resume: file }));
   };
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -130,7 +165,7 @@ export default function JobDetailPage() {
 
   return (
     <>
-      <section className="pt-32 pb-16 bg-[url('/contact-us.jpg')] bg-cover bg-center text-white relative">
+      <section className="pt-32 pb-16 bg-[url('/images/img/contact-us.jpg')] bg-cover bg-center text-white relative">
         <div className="absolute inset-0 bg-black/70 z-0"></div>
         <div className="container mx-auto relative z-10 px-4">
           <div className="max-w-4xl">
@@ -246,7 +281,7 @@ export default function JobDetailPage() {
                   </ul>
 
                   {/* Application Method */}
-                  {job.applicationMethod && (
+                  {job.applicationMethod && !closed && (
                     <>
                       <h3 className="text-xl font-bold mb-4">How to Apply</h3>
                       <div className="bg-muted rounded-lg p-5 mb-8 space-y-3">
@@ -321,12 +356,23 @@ export default function JobDetailPage() {
                 <CardHeader>
                   <CardTitle>Apply for this Position</CardTitle>
                   <CardDescription>
-                    Fill out the form below to apply for the {job.title}{" "}
-                    position
+                    {closed
+                      ? `Applications for the ${job.title} position closed on ${job.deadline}.`
+                      : `Fill out the form below to apply for the ${job.title} position`}
                   </CardDescription>
                 </CardHeader>
                 <CardContent>
-                  {isSubmitted ? (
+                  {closed ? (
+                    <div className="flex flex-col items-center text-center py-6 gap-4">
+                      <p className="text-muted-foreground">
+                        This position is no longer accepting applications.
+                        Please check our other openings.
+                      </p>
+                      <Button asChild variant="outline">
+                        <Link href="/careers/openings">View all openings</Link>
+                      </Button>
+                    </div>
+                  ) : isSubmitted ? (
                     <div className="flex flex-col items-center text-center py-6 gap-4">
                       <div className="bg-green-100 rounded-full p-4">
                         <CheckCircle className="h-10 w-10 text-green-600" />
@@ -383,7 +429,7 @@ export default function JobDetailPage() {
                           <Input
                             id="phone"
                             name="phone"
-                            placeholder="+1 (555) 123-4567"
+                            placeholder="+234 800 000 0000"
                             required
                             value={formData.phone}
                             onChange={handleInputChange}
@@ -400,7 +446,7 @@ export default function JobDetailPage() {
                               <Upload className="h-5 w-5" />
                               {formData.resume
                                 ? formData.resume.name
-                                : "Upload your resume (PDF, DOC, DOCX)"}
+                                : "Upload your resume (PDF, DOC, DOCX, max 3 MB)"}
                             </Label>
                             <Input
                               id="resume"
@@ -449,6 +495,9 @@ export default function JobDetailPage() {
                       variant="outline"
                       size="icon"
                       className="rounded-full"
+                      aria-label="Share on Facebook"
+                      title="Share on Facebook"
+                      onClick={() => shareJob("facebook")}
                     >
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
@@ -464,6 +513,9 @@ export default function JobDetailPage() {
                       variant="outline"
                       size="icon"
                       className="rounded-full"
+                      aria-label="Share on X (Twitter)"
+                      title="Share on X (Twitter)"
+                      onClick={() => shareJob("twitter")}
                     >
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
@@ -479,6 +531,9 @@ export default function JobDetailPage() {
                       variant="outline"
                       size="icon"
                       className="rounded-full"
+                      aria-label="Share on LinkedIn"
+                      title="Share on LinkedIn"
+                      onClick={() => shareJob("linkedin")}
                     >
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
@@ -494,6 +549,9 @@ export default function JobDetailPage() {
                       variant="outline"
                       size="icon"
                       className="rounded-full"
+                      aria-label="Share on WhatsApp"
+                      title="Share on WhatsApp"
+                      onClick={() => shareJob("whatsapp")}
                     >
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
@@ -509,16 +567,11 @@ export default function JobDetailPage() {
                       variant="outline"
                       size="icon"
                       className="rounded-full"
+                      aria-label="Share by email"
+                      title="Share by email"
+                      onClick={() => shareJob("email")}
                     >
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="16"
-                        height="16"
-                        fill="currentColor"
-                        viewBox="0 0 16 16"
-                      >
-                        <path d="M15.545 6.558a9.42 9.42 0 0 1 .139 1.626c0 2.434-.87 4.492-2.384 5.885h.002C11.978 15.292 10.158 16 8 16A8 8 0 1 1 8 0a7.689 7.689 0 0 1 5.352 2.082l-2.284 2.284A4.347 4.347 0 0 0 8 3.166c-2.087 0-3.86 1.408-4.492 3.304a4.792 4.792 0 0 0 0 3.063h.003c.635 1.893 2.405 3.301 4.492 3.301 1.078 0 2.004-.276 2.722-.764h-.003a3.702 3.702 0 0 0 1.599-2.431H8v-3.08h7.545z" />
-                      </svg>
+                      <Mail className="h-4 w-4" />
                     </Button>
                   </div>
                 </CardContent>

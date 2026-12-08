@@ -8,8 +8,16 @@ interface JobOpening {
   postedDate: string;
   deadline: string;
   description: string;
-  responsiblities: string[];
+  responsibilities?: string[];
+  qualifications?: string[];
+  experience?: string[];
   requirements: string[];
+  applicationMethod?: {
+    email: string;
+    subject: string;
+    phoneNumbers: string[];
+    note?: string;
+  };
 }
 
 // Define the structure of the job openings data
@@ -93,3 +101,11 @@ export const jobOpeningsData: JobOpeningsDataType = {
 //     "Job offer and onboarding",
 //   ],
 
+
+// A job is closed once its deadline day has fully passed. Jobs without a parseable deadline stay open.
+export const isJobClosed = (job: { deadline?: string }): boolean => {
+  if (!job.deadline) return false;
+  const deadline = new Date(job.deadline).getTime();
+  if (Number.isNaN(deadline)) return false;
+  return Date.now() > deadline + 24 * 60 * 60 * 1000;
+};

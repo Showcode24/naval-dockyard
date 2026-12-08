@@ -79,8 +79,8 @@ export default function ProcurementPage() {
             </div>
             <div className="relative rounded-lg overflow-hidden shadow-xl">
               <Image
-                src="/images/procurement/supplier-meeting.jpg"
-                alt="Supplier Meeting"
+                src="/images/facilities/facilities-01.webp"
+                alt="Naval Dockyard facilities"
                 width={600}
                 height={400}
                 className="w-full h-auto"

@@ -9,7 +9,7 @@ export default function Stats() {
   const [counters, setCounters] = useState(statsData.map(() => 0))
   const sectionRef = useRef<HTMLDivElement>(null)
   const isInView = useInView(sectionRef, { once: true, amount: 0.3 })
-  const animationRef = useRef<number[]>(Array(statsData.length).fill(0))
+  const animationRef = useRef<number>(0)
 
   useEffect(() => {
     if (!isInView) return

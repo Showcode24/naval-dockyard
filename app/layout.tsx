@@ -6,6 +6,7 @@ import Navbar from "@/components/layout/navbar"
 import Footer from "@/components/layout/footer"
 import { ThemeProvider } from "@/components/theme-provider"
 import PreLoader from "@/components/ui/preloader"
+import { Toaster } from "@/components/ui/toaster"
 import { Suspense } from "react"
 import { Analytics } from '@vercel/analytics/next';
 // import VisitorInfoPopup from "@/components/visitor-info-popup"
@@ -61,6 +62,7 @@ export default function RootLayout({
             <main className="flex-1">{children}</main>
             <Footer />
           </div>
+          <Toaster />
         </ThemeProvider>
         <Analytics />
       </body>

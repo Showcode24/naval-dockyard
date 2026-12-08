@@ -17,7 +17,7 @@ interface AnimatedHeroProps {
 export default function AnimatedHero({
   title,
   subtitle,
-  backgroundImage = "/contact-us.jpg",
+  backgroundImage = "/images/img/contact-us.jpg",
   className = "pt-32 pb-16",
   maxWidth = "max-w-3xl",
   shapeCount = 20,

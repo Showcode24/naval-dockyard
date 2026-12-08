@@ -13,10 +13,10 @@ export default function MilitaryPortfolioPage() {
       <AnimatedHero
         title="Military Projects"
         subtitle="Our portfolio of military and merchant vessels projects showcasing our expertise in defense and maritime sector work"
-        backgroundImage="/contact-us.jpg"
+        backgroundImage="/images/img/contact-us.jpg"
       />
 
-      {/* <section className="pt-32 pb-16 bg-[url('/contact-us.jpg')] bg-cover bg-center text-white relative">
+      {/* <section className="pt-32 pb-16 bg-[url('/images/img/contact-us.jpg')] bg-cover bg-center text-white relative">
         <div className="absolute inset-0 bg-black/70 z-0"></div>
         <div className="container mx-auto page-header-content">
           <div className="max-w-3xl">

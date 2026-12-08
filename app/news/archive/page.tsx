@@ -1,28 +1,41 @@
+"use client"
+
+import { useMemo, useState } from "react"
 import Image from "next/image"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { newsData } from "@/data/news"
+import { newsData, parseArticleDate } from "@/data/news"
 import { User, ArrowLeft, Search } from "lucide-react"
 import { Input } from "@/components/ui/input"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 
 export default function NewsArchivePage() {
-  // Combine all articles for the archive
-  const allArticles = [
-    ...newsData.featuredArticles,
-    ...newsData.recentArticles,
-    ...newsData.pressReleases.map((release) => ({
-      ...release,
-      category: "Press Release",
-    })),
-  ]
+  const [query, setQuery] = useState("")
+  const [category, setCategory] = useState("all")
+  const [sortBy, setSortBy] = useState("newest")
 
-  // Sort by date (newest first)
-  const sortedArticles = [...allArticles].sort((a, b) => {
-    const dateA = new Date(a.date.split(",")[0])
-    const dateB = new Date(b.date.split(",")[0])
-    return dateB.getTime() - dateA.getTime()
-  })
+  // Every article (allArticles has no duplicates), filtered and sorted by the controls above the list.
+  const sortedArticles = useMemo(() => {
+    const q = query.trim().toLowerCase()
+    const filtered = newsData.allArticles.filter((article) => {
+      const categorySlug = article.category.toLowerCase().replace(/\s+/g, "-")
+      if (category !== "all" && categorySlug !== category) return false
+      if (!q) return true
+      return `${article.title} ${article.excerpt} ${article.category}`.toLowerCase().includes(q)
+    })
+    return [...filtered].sort((a, b) => {
+      switch (sortBy) {
+        case "oldest":
+          return parseArticleDate(a.date) - parseArticleDate(b.date)
+        case "a-z":
+          return a.title.localeCompare(b.title)
+        case "z-a":
+          return b.title.localeCompare(a.title)
+        default:
+          return parseArticleDate(b.date) - parseArticleDate(a.date)
+      }
+    })
+  }, [query, category, sortBy])
 
   return (
     <>
@@ -46,11 +59,17 @@ export default function NewsArchivePage() {
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                 <div className="relative">
                   <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 text-muted-foreground" />
-                  <Input placeholder="Search articles..." className="pl-10" />
+                  <Input
+                    placeholder="Search articles..."
+                    aria-label="Search articles"
+                    className="pl-10"
+                    value={query}
+                    onChange={(e) => setQuery(e.target.value)}
+                  />
                 </div>
 
-                <Select>
-                  <SelectTrigger>
+                <Select value={category} onValueChange={setCategory}>
+                  <SelectTrigger aria-label="Filter by category">
                     <SelectValue placeholder="Filter by category" />
                   </SelectTrigger>
                   <SelectContent>
@@ -60,12 +79,11 @@ export default function NewsArchivePage() {
                         {category.name}
                       </SelectItem>
                     ))}
-                    <SelectItem value="press-release">Press Releases</SelectItem>
                   </SelectContent>
                 </Select>
 
-                <Select>
-                  <SelectTrigger>
+                <Select value={sortBy} onValueChange={setSortBy}>
+                  <SelectTrigger aria-label="Sort articles">
                     <SelectValue placeholder="Sort by" />
                   </SelectTrigger>
                   <SelectContent>
@@ -78,9 +96,29 @@ export default function NewsArchivePage() {
               </div>
             </div>
 
+            <p className="text-sm text-muted-foreground mb-6" aria-live="polite">
+              Showing {sortedArticles.length} of {newsData.allArticles.length} articles
+            </p>
+
+            {sortedArticles.length === 0 && (
+              <div className="text-center py-16 text-muted-foreground">
+                No articles match your search.{" "}
+                <button
+                  type="button"
+                  className="text-primary hover:underline"
+                  onClick={() => {
+                    setQuery("")
+                    setCategory("all")
+                  }}
+                >
+                  Clear filters
+                </button>
+              </div>
+            )}
+
             <div className="space-y-8">
-              {sortedArticles.map((article, index) => (
-                <div key={index} className="bg-background rounded-lg overflow-hidden shadow-md border border-border">
+              {sortedArticles.map((article) => (
+                <div key={article.slug} className="bg-background rounded-lg overflow-hidden shadow-md border border-border">
                   <div className="grid grid-cols-1 md:grid-cols-3">
                     {"image" in article && article.image ? (
                       <div className="relative h-64 md:h-auto">
@@ -138,25 +176,6 @@ export default function NewsArchivePage() {
               ))}
             </div>
 
-            <div className="flex justify-center mt-12">
-              <div className="flex space-x-2">
-                <Button variant="outline" size="icon" disabled>
-                  <ArrowLeft className="h-4 w-4" />
-                </Button>
-                <Button variant="outline" size="sm" className="px-4">
-                  1
-                </Button>
-                <Button variant="outline" size="sm" className="px-4">
-                  2
-                </Button>
-                <Button variant="outline" size="sm" className="px-4">
-                  3
-                </Button>
-                <Button variant="outline" size="icon">
-                  <ArrowLeft className="h-4 w-4 transform rotate-180" />
-                </Button>
-              </div>
-            </div>
           </div>
         </div>
       </section>

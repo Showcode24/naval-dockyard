@@ -9,7 +9,7 @@ export function generateStaticParams() {
   }))
 }
 
-export default function BidSubmissionPage({ params }: { params: { id: string } }) {
-  return <BidSubmissionPageClient params={params} />
+export default function BidSubmissionPage() {
+  return <BidSubmissionPageClient />
 }
 

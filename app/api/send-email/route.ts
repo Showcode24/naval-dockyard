@@ -24,6 +24,13 @@ export async function POST(req: NextRequest) {
       tabType,
     } = body;
 
+    if (!name || !email || !message) {
+      return NextResponse.json(
+        { error: "Name, email and message are required" },
+        { status: 400 },
+      );
+    }
+
     // Send confirmation email to the user with ALL required props
     const userEmailHtml = await render(
       ConfirmationEmail({
@@ -46,7 +53,8 @@ export async function POST(req: NextRequest) {
     });
 
     if (userEmailInfo.error) {
-      return NextResponse.json({ error: userEmailInfo.error });
+      console.error("Failed to send user email:", userEmailInfo.error);
+      return NextResponse.json({ error: userEmailInfo.error }, { status: 502 });
     }
 
     console.log("User email sent successfully:", userEmailInfo.data?.id);
@@ -76,7 +84,8 @@ export async function POST(req: NextRequest) {
     });
 
     if (adminEmailInfo.error) {
-      return NextResponse.json({ error: adminEmailInfo.error });
+      console.error("Failed to send admin email:", adminEmailInfo.error);
+      return NextResponse.json({ error: adminEmailInfo.error }, { status: 502 });
     }
 
     console.log("Admin email sent successfully:", adminEmailInfo.data?.id);
@@ -88,7 +97,10 @@ export async function POST(req: NextRequest) {
     });
   } catch (error) {
     console.error("Error in email API:", error);
-    return NextResponse.json({ error: error.message || "Unknown error" });
+    return NextResponse.json(
+      { error: error instanceof Error ? error.message : "Unknown error" },
+      { status: 500 },
+    );
   }
 }
 

@@ -84,7 +84,7 @@ export default function LeadershipPage() {
       <AnimatedHero
         title="Management Team"
         subtitle="Meet the experienced professionals guiding Naval Dockyard"
-        backgroundImage="/contact-us.jpg"
+        backgroundImage="/images/img/contact-us.jpg"
       />
 
       <section className="py-16 md:py-24">

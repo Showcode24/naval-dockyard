@@ -8,7 +8,7 @@ interface CarouselSlide {
   image: string
   title: string
   subtitle?: string
-  description: string
+  description?: string
 }
 
 interface HeroSectionProps {

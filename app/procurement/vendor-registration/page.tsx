@@ -478,9 +478,9 @@ export default function VendorRegistrationPage() {
       <AnimatedHero
         title="Vendor Registration"
         subtitle="Register as a supplier or contractor for Naval Dockyard"
-        backgroundImage="/contact-us.jpg"
+        backgroundImage="/images/img/contact-us.jpg"
       />
-      {/* <section className="pt-32 pb-16 bg-[url('/contact-us.jpg')] bg-cover bg-center text-white relative">
+      {/* <section className="pt-32 pb-16 bg-[url('/images/img/contact-us.jpg')] bg-cover bg-center text-white relative">
         <div className="absolute inset-0 bg-black/70 z-0"></div>
         <div className="container mx-auto page-header-content">
           <div className="max-w-3xl">

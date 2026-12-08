@@ -19,14 +19,8 @@ export default function NewsCategoryPage({
   }
 
   // Filter articles by category
-  const articles = [
-    ...newsData.featuredArticles,
-    ...newsData.recentArticles,
-  ].filter(
-    (article) =>
-      "category" in article &&
-      article.category &&
-      article.category.toLowerCase() === category.name.toLowerCase()
+  const articles = newsData.allArticles.filter(
+    (article) => article.category.toLowerCase() === category.name.toLowerCase()
   );
 
   return (
@@ -180,7 +174,7 @@ export default function NewsCategoryPage({
                   department:
                 </p>
                 <ul className="space-y-2 mb-6">
-                  <li>Email: info@navaldockyard.com</li>
+                  <li>Email: info@navaldockyardltd.com</li>
                   <li>Phone: +234 704 7000 236, +234 903 9113 471</li>
                 </ul>
                 <Button variant="secondary" asChild>

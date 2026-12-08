@@ -12,17 +12,20 @@ import AnimatedHero from "@/components/ui/animated-hero"
 
 export default function VendorPortalPage() {
   const [isLoggingIn, setIsLoggingIn] = useState(false)
+  const [notice, setNotice] = useState<string | null>(null)
 
-  const handleSubmit = (e) => {
+  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault()
     setIsLoggingIn(true)
+    setNotice(null)
 
-    // Simulate login attempt
+    // There is no portal backend yet, so tell the vendor instead of failing silently.
     setTimeout(() => {
       setIsLoggingIn(false)
-      // In a real application, this would redirect to the portal dashboard
-      // or show an error message
-    }, 1500)
+      setNotice(
+        "Online portal sign-in is not available yet. Please contact our procurement team at info@navaldockyardltd.com for assistance with your vendor account.",
+      )
+    }, 800)
   }
 
   return (
@@ -30,10 +33,10 @@ export default function VendorPortalPage() {
       <AnimatedHero
         title="Vendor Portal"
         subtitle="Access the secure vendor management portal"
-        backgroundImage="/contact-us.jpg"
+        backgroundImage="/images/img/contact-us.jpg"
       />
 
-      {/* <section className="pt-32 pb-16 bg-[url('/contact-us.jpg')] bg-cover bg-center text-white relative">
+      {/* <section className="pt-32 pb-16 bg-[url('/images/img/contact-us.jpg')] bg-cover bg-center text-white relative">
         <div className="absolute inset-0 bg-black/70 z-0"></div>
         <div className="container mx-auto page-header-content">
           <div className="max-w-3xl">
@@ -69,11 +72,17 @@ export default function VendorPortalPage() {
                           Remember me
                         </Label>
                       </div>
-                      <Link href="/procurement/portal/reset-password" className="text-sm text-primary hover:underline">
+                      <Link href="/contact" className="text-sm text-primary hover:underline">
                         Forgot password?
                       </Link>
                     </div>
                   </div>
+
+                  {notice && (
+                    <p role="status" className="mb-4 rounded-md border border-primary/30 bg-primary/5 p-3 text-sm">
+                      {notice}
+                    </p>
+                  )}
 
                   <Button type="submit" className="w-full" disabled={isLoggingIn}>
                     {isLoggingIn ? "Logging in..." : "Login to Portal"}
@@ -145,7 +154,7 @@ export default function VendorPortalPage() {
 
             <div className="text-center mt-8">
               <Button variant="outline" asChild>
-                <Link href="/procurement/portal/help">View All FAQs</Link>
+                <Link href="/procurement/faq">View All FAQs</Link>
               </Button>
             </div>
           </div>

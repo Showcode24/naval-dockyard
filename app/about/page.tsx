@@ -35,8 +35,8 @@ export default function AboutPage() {
             </div>
             <div className="relative rounded-lg overflow-hidden shadow-xl">
               <Image
-                src="/images/about/dockyard-aerial.jpg"
-                alt="Naval Dockyard Aerial View"
+                src="/images/img/twin-dock.JPG"
+                alt="Naval Dockyard twin docks"
                 width={600}
                 height={400}
                 className="w-full h-auto"
