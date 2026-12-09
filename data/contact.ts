@@ -1,3 +1,5 @@
+//Contact Data Page
+
 export const contactData = {
   address:
     "Naval Dockyard Limited, 28, Ahmadu Bello Way, Victoria Island, Lagos, Nigeria",
