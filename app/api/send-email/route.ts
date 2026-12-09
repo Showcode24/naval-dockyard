@@ -4,12 +4,21 @@ import { render } from "@react-email/render";
 import ConfirmationEmail from "@/app/email/confirmation-email";
 import AdminNotificationEmail from "@/app/email/admin-notification-email";
 
-const resend = new Resend(process.env.RESEND_API_KEY);
 const adminEmail = process.env.ADMIN_EMAIL || "admin@navaldockyard.com";
 const fromEmail = process.env.FROM_EMAIL || "contact@yourdomain.com";
 
 export async function POST(req: NextRequest) {
   try {
+    // Create the client per request so the build does not need RESEND_API_KEY.
+    if (!process.env.RESEND_API_KEY) {
+      console.error("RESEND_API_KEY is not set");
+      return NextResponse.json(
+        { error: "Email service is not configured" },
+        { status: 500 },
+      );
+    }
+    const resend = new Resend(process.env.RESEND_API_KEY);
+
     const body = await req.json();
     const {
       name,
